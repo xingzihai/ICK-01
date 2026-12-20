@@ -1,62 +1,100 @@
 # ICK-01
 
-**A reloadable inference accelerator, starting with the projection operator.**
+**A reloadable inference accelerator in SystemVerilog, starting with the matrix projections inside a transformer.**
 
-[简体中文](README.zh-CN.md) · [Run the RTL](community/README.md) · [Design notes](docs/pipe.md) · [Results](results/pipe_summary.json) · [Licensing](LICENSING.md)
+[简体中文](README.zh-CN.md) · [Try the scheduler](#try-the-scheduler) · [Simulate the RTL](community/README.md) · [Pick a task](#pick-a-task) · [Licensing](LICENSING.md)
 
-How much work can a chip do with a weight tile before fetching it again? ICK-01 explores that question with an eight-cluster SystemVerilog array, a host-side model format and a set of reproducible experiments. Each cluster keeps two weight tiles in writable SRAM, reuses one across up to eight token positions and can preload the next. Activations are stored once and broadcast to selected clusters.
+One token arrives. Only one of eight compute clusters needs it. **Why are wires on the other side of the chip still switching?**
 
-**Research status · v0.9** — The isolated projection block passes three global-route timing estimates. The eight-cluster top still fails routing and timing. There is no fabricated silicon, measured system power or demonstrated cost or energy advantage over a GPU.
+ICK-01 stores the input once and broadcasts it to the clusters. Sharing saves memory, but driving long wires costs energy even when most clusters sit idle. In [v0.10](docs/spine.md) we split the broadcast into east and west branches so the unused half could stay quiet. The new design reproduced all **8,096 FP32 outputs**. It also made the chip much harder to route.
 
-## v0.10 · Eight-cluster routing and low-load broadcast
+A hobbyist with no professional chip design background started ICK-01 with extensive AI assistance. The most useful contribution now is an independent check. You can question a number, trace a signal or show where a test misses a failure.
 
-The [split-bus experiment](docs/spine.md) separates command capture from slot reservation and gates the two physical halves of the array. The lower-buffer variant reproduced all 8,096 FP32 outputs at one extra cycle per wave. Estimated distribution energy for one cluster and one token fell from 761.88 to 345.72 nJ. Full occupancy cost rose 2.7% and routing overflow increased from 10,748 to 105,753. The original topology remains the physical baseline. On that topology alone, increasing the routing budget from five to nine iterations reduced overflow to 9,962. Timing still fails at all three corners.
+**Research prototype.** All six eight-cluster layouts still have routing overflow and fail timing at all three tested corners. No silicon has been fabricated. System power is unmeasured, and a cost or energy advantage over GPUs remains unproven.
 
-[New RTL](rtl/ick_spine_array.sv) · [Six-run congestion map](results/spine_grid.html) · [Evidence](results/spine.json) · [Reproduction](docs/spine_reproduce.md) · [Replica selection](ick/spine.py)
+## What did the quieter wires cost?
 
-Run `make spine-report` to verify the stored results and offline visualization. The diagram and tables below describe the v0.9 reference.
+| v0.10 comparison | [Original array](rtl/ick_pipe_array.sv) · `control` | [Split bus](rtl/ick_spine_array.sv) · `compact` |
+| --- | ---: | ---: |
+| Estimated distribution energy, 1 cluster × 1 token (job 12) | 761.88 nJ | 345.72 nJ |
+| Estimated distribution energy, 8 clusters × 8 tokens (job 0) | 4,422.72 nJ | 4,542.37 nJ |
+| Cycles per unstalled wave | 4,142 | 4,143 |
+| Top-level global routing overflow, 5 iterations | 10,748 | 105,753 |
 
-![Eight clusters share an A8 activation store. Each has two W6 slots and two projection engines with FP32 output.](docs/assets/ick-architecture.svg)
+At light load the estimate fell **54.6%**. At full load it rose **2.7%**. The estimate uses signal transitions and wire and load capacitance at 1.20 V. It excludes clocks, SRAM, compute and internal gate losses. Placement and buffering also changed, so these runs cannot isolate the effect of the gates alone.
 
-## Run the first experiment
+**We kept the original topology as the physical baseline.** The router needed more tracks than were available. Giving it nine iterations on the same placement reduced overflow to 9,962. Open the [six-run map](results/spine_grid.html) locally to see where congestion remains. Compare the [run data](results/spine.json) with the [experiment notes](docs/spine.md).
 
-From the repository root on Ubuntu 24.04 with Python 3 and Icarus Verilog installed, run
+## Try the scheduler
+
+Two tasks need different clusters. The first can run only on cluster 0. The second has identical weights already loaded on 2 and 4. Which copy keeps the east branch quiet?
+
+From the repository root, run this in a shell with Python 3. No packages, model or hardware tools required.
+
+```sh
+python3 - <<'PY'
+import json
+from pathlib import Path
+from ick.spine import assign_resident
+
+runs = json.loads(Path("results/spine.json").read_text())["summary"]["runs"]
+cost = runs["compact"]["profile_nJ"][12]
+for second in [(1 << 2) | (1 << 4), 1 << 2, 1 << 0]:
+    print(assign_resident([1 << 0, second], cost["west"], cost["east"]))
+PY
+```
+
+Each bit names an eligible cluster. The [host scheduler](ick/spine.py) uses job 12's branch costs for this example. It can only choose among existing copies.
+
+| Second task can use | Expected output | Why |
+| --- | --- | --- |
+| 2 or 4 | `{'mask': 17, 'lanes': [0, 4]}` | 0 and 4 are both west. |
+| 2 only | `{'mask': 5, 'lanes': [0, 2]}` | Both branches must switch on. |
+| 0 only | `None` | The two tasks cannot share a cluster in this wave. |
+
+## Simulate a circuit
+
+With [Python 3 and Icarus Verilog](community/README.md) installed, run the [four-lane FP32 reduction pipeline](rtl/ick_pipe_reduce.sv) from the repository root.
 
 ```sh
 python3 community/smoke.py
 ```
 
-The test compares the [actual four-lane FP32 reduction RTL](rtl/ick_pipe_reduce.sv) to an independent integer reference over 17,331 cycles. The final line should say `PASS  21 resets and 845 expected fp_error pulses matched.` The test deliberately exercises non-finite results. It needs no model, GPU, PDK or Python packages.
+```text
+REDUCE_OK cycles=17331 groups=2068 rows=54 errors=845
+PASS  21 resets and 845 expected fp_error pulses matched.
+```
 
-| What to try next | What it tells you |
+**Why does a passing test report 845 errors?** The [reference](tools/pipe_reduce.py) deliberately generates non-finite results. The [testbench](tests/pipe_reduce_tb.sv) checks the exact cycle of every error pulse, including stalls and resets in the trace. This tests one operator. Full-array replay requires [additional inputs](docs/spine_reproduce.md).
+
+## Pick a task
+
+| Starting point | A useful first contribution |
 | --- | --- |
-| [Installation and test guide](community/README.md) | Hand-check an input, run `make check` and read the expected skip. |
-| [Host demo](ick/demo.py) · `make demo` | Load synthetic model A, switch to B, then roll back to A and compare results. |
-| [Offline summary](results/pipe_summary.json) · `make pipe-report` | Check source fingerprints and recorded results without rerunning place and route. |
-| [Physical experiments](docs/development.md#v09-八簇本地控制与流水) | Rebuild with separately obtained tools and process data. `make pipe-artifacts` requires additional local evidence. |
+| [Setup guide](community/README.md) | Try a clean install. Report the first missing step with OS, tool versions and a corrected command. |
+| [Python tests](tests/test_spine.py) | Extend the two-task check to one tricky three-task case. Enumerate valid assignments by hand and compare the minimum branch cost with the scheduler's choice. |
+| [Control testbench](tests/spine_control_tb.sv) | Trace a weight write that collides with a command. Show the cycle when the write is accepted, or a short sequence that would accept it twice. |
+| [Routing map](results/spine_grid.html) | Compare the first two layouts (5 and 9 iterations). Find a spot where vertical overflow rises despite lower overall congestion. Give the coordinates and both counts. Each map has its own color scale. |
 
-## What the array does
+[Claim a task or report a mismatch](CONTRIBUTING.md) in English or Chinese. A small counterexample is useful on its own. Reports and discussion need no contributor agreement.
 
-The [array](rtl/ick_pipe_array.sv) processes signed 6-bit weights and 8-bit activations in groups of 128. Each of 16 engines computes integer dot products, applies two scales, and accumulates FP32 in a fixed order. A command reserves output space. Selected clusters drain independently under backpressure and commit as a group. A failed or reset command has no committed output.
+## Inside the array
 
-Only working tiles reside in volatile SRAM. A host can change model data without changing the silicon. A full model still needs external storage and data movement. This array implements projections. End-to-end attention, serving and a production memory system remain open work.
+![v0.9 reference array with shared A8 activations, two writable W6 slots per cluster and 16 projection engines](docs/assets/ick-architecture.svg)
 
-## What has been demonstrated
+Each cluster can reuse one weight tile for up to eight token positions while loading the next into its second SRAM slot. Each engine takes groups of 128 signed 6-bit weights and 8-bit activations, computes integer dot products, applies two scales and accumulates in FP32 in a fixed order. Clusters can drain independently under backpressure. Only `group_commit` confirms the result. Discard uncommitted outputs on error or reset.
 
-| v0.9 evidence | Result | Boundary |
-| --- | --- | --- |
-| [Eight-cluster RTL](docs/pipe_bench.md) | 8,096 FP32 values matched bit for bit across 18 commands | One unstalled wave took 4,142 cycles. This is a kernel latency. |
-| [IHP SG13G2 study](docs/pipe.md) | 100 single-port SRAM macros, 840 KiB physical capacity | Hierarchical layout with an 82.127 mm² top outline. |
-| [Timing at 10 ns](docs/pipe.md) | Slow corner setup / hold of +0.715 / +0.129 ns for one engine and −18.000 / −6.982 ns for the top | Global routing estimates. Top-level overflow is 10,753 units. |
-| [Distribution](results/pipe_bus.json) and [local switching](docs/pipe_energy.md) | Estimated distribution energy fell 30.4% at full occupancy but rose 98.9% for one token on one cluster versus v0.8 | Local engine charging also rose 32.9%. These estimates cover different components. |
+The host can reload volatile SRAM when models change. Try `make demo` to [switch synthetic models from A to B and back](ick/demo.py). The full model still needs external storage and transfers. End-to-end attention, serving and a production memory system remain open.
 
-To inspect the [congestion map](results/pipe_congestion.html), open the downloaded HTML locally. The [Chinese engineering log](HISTORY.zh-CN.md) preserves earlier designs and assumptions. Current gaps include detailed routing, extracted timing, power integrity, DRC/LVS, independent reproduction and silicon measurements. See the [candidate notes](community/RELEASE.md) for scope.
+### Check the evidence
 
-## Help test a hypothesis
+- **Functional replay.** [18 commands](docs/pipe_bench.md) include a Qwen3-8B first-layer query projection. [v0.10](docs/spine.md) matched v0.9 bit for bit in Verilator. Icarus cross-checked 640 of those values. The cycle counts above cover the kernel only.
+- **Physical limits.** [v0.9 on IHP SG13G2](docs/pipe.md) used 100 SRAM macros, 840 KiB and an 82.127 mm² outline. At 10 ns the isolated engine passed three global-route timing estimates. Slow-corner setup / hold slack was +0.715 / +0.129 ns for the engine and −18.000 / −6.982 ns for the top. That historical run had 10,753 overflow units. The v0.10 rerun had 10,748. Detailed routing, extracted timing, power integrity, DRC/LVS and independent physical reproduction remain open.
+- **Earlier trade-offs.** From v0.8 to v0.9, estimated [distribution energy](results/pipe_bus.json) fell 30.4% at full load and rose 98.9% for one cluster and one token. [Local engine charging](docs/pipe_energy.md) rose 32.9% under a separate accounting method.
 
-Try reducing activation-macro pin congestion while holding the top outline fixed, or gate unused broadcast branches and report the one-token **and** full-occupancy costs. A reproducible counterexample is welcome. This project began as an AI-assisted study by a non-specialist. Independent engineering review is especially valuable.
+After [setup](community/README.md), run `make check` for offline regressions and `make pipe-report spine-report` to verify [stored results](results/pipe_summary.json) and maps. These report targets do not rerun layout. [Rebuilding v0.9](docs/development.md#v09-八簇本地控制与流水) and [v0.10](docs/spine_reproduce.md) requires separate tools, process data and local artifacts.
 
-[Contributing](CONTRIBUTING.md) · [Security reporting](SECURITY.md) · [Third-party inputs](THIRD_PARTY.md)
+[Earlier map](results/pipe_congestion.html) · [Engineering history in Chinese](HISTORY.zh-CN.md) · [v0.9 candidate scope](community/RELEASE.md) · [Security reporting](SECURITY.md) · [Third-party inputs](THIRD_PARTY.md)
 
 ## Use and licensing
 
