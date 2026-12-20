@@ -1,0 +1,71 @@
+version = 1
+
+# Keep the verified RTL and evidence byte-identical. Each file has one assignment.
+# Review new generators individually. See LICENSING.md for scope.
+
+# Hardware designs, testbenches, physical constraints and design generators.
+[[annotations]]
+path = [
+    "rtl/*.sv", "formal/*.sv", "constraints/*.tcl", "constraints/*.sdc", "tests/*.sv",
+    "tests/*.svh", "tools/array_buffer.py", "tools/array_sta.py", "tools/compact_store.py",
+    "tools/edge_boundary.py", "tools/edge_control.py", "tools/edge_decode.py",
+    "tools/edge_store.py", "tools/physical07.py", "tools/physical07_road.py",
+    "tools/pipe_abstract.py", "tools/pipe_lean.py", "tools/pipe_map.py", "tools/pipe_reduce.py",
+    "tools/pipe_relay.py", "tools/pipe_weight.py", "tools/shared_control.py",
+    "tools/shared_corridor.py", "tools/shared_direct_sta.py", "tools/shared_fabric.py",
+    "tools/shared_power.py", "tools/shared_route.py", "tools/shared_route_sta.py",
+    "tools/silicon_abstract.py", "tools/silicon_map.py", "tools/silicon_rtl.py",
+    "tools/silicon_rtl_source.py", "tools/silicon_selective.py", "tools/silicon_wbank.py",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "ICK-01 contributors"
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+# Standalone software, software tests, input manifests and build infrastructure.
+[[annotations]]
+path = [
+    ".gitattributes", ".gitignore", "Makefile", "explore.py", "split_memory.py", "requirements.txt",
+    "requirements-models.txt", "ick/*.py", "tests/*.py", "configs/*.json", "community/*.py",
+    "community/source-files.txt", ".github/workflows/*.yml", ".github/ISSUE_TEMPLATE/*.yml",
+    "tools/array_bench.py", "tools/array_dispatch.py", "tools/array_fixtures.py",
+    "tools/array_layout.py", "tools/array_map.py", "tools/array_multicast.py",
+    "tools/array_report.py", "tools/array_rtl.py", "tools/array_schedule.py",
+    "tools/check_dot_scale.py", "tools/check_fadd.py", "tools/check_fmul.py",
+    "tools/decode_schedule.py", "tools/edge_annotation.py", "tools/edge_bench.py",
+    "tools/edge_common.py", "tools/edge_gate.py", "tools/edge_layout.py", "tools/edge_map.py",
+    "tools/edge_pad_rc.py", "tools/edge_padding_energy.py", "tools/edge_pdn.py",
+    "tools/edge_rc_energy.py", "tools/edge_release.py", "tools/edge_report.py",
+    "tools/edge_schedule.py", "tools/edge_source.py", "tools/isolation_energy.py",
+    "tools/logic.py", "tools/models.py", "tools/multicast_formal.py", "tools/pe_bench.py",
+    "tools/pe_fixtures.py", "tools/pe_layout.py", "tools/pe_precision.py", "tools/pe_report.py",
+    "tools/pe_synth.py", "tools/pe_traffic.py", "tools/physical07_verify.py",
+    "tools/pipe_bench.py", "tools/pipe_bus.py", "tools/pipe_congestion.py",
+    "tools/pipe_energy.py", "tools/pipe_flow.py", "tools/pipe_release.py",
+    "tools/pipe_report.py", "tools/projection.py", "tools/projection_activity.cpp",
+    "tools/projection_activity.py", "tools/projection_budget.py", "tools/projection_faults.py",
+    "tools/projection_fixtures.py", "tools/projection_formal.py", "tools/projection_report.py",
+    "tools/projection_rtl.py", "tools/projection_sta.py", "tools/projection_synth.py",
+    "tools/quality.py", "tools/replay.py", "tools/shared_admission.py", "tools/shared_bench.py",
+    "tools/shared_budget.py", "tools/shared_common.py", "tools/shared_energy.py",
+    "tools/shared_fixtures.py", "tools/shared_formal.py", "tools/shared_map.py",
+    "tools/shared_pins.py", "tools/shared_relay.py", "tools/shared_report.py",
+    "tools/shared_schedule.py", "tools/silicon_bank.py", "tools/silicon_bank_power.py",
+    "tools/silicon_capacity.py", "tools/silicon_delta.py", "tools/silicon_energy.py",
+    "tools/silicon_flow.py", "tools/silicon_grid.py", "tools/silicon_grid_ir.py",
+    "tools/silicon_layout.py", "tools/silicon_links.py", "tools/silicon_pdk.py",
+    "tools/silicon_power.py", "tools/silicon_release.py", "tools/silicon_report.py",
+    "tools/tile_sim.py", "tools/weight_formal.py", "tools/weight_store.py",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "ICK-01 contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Documentation, artwork, probe text and reports, to the extent rights subsist.
+[[annotations]]
+path = [
+    "*.md", "docs/*.md", "docs/assets/*.svg", "community/*.md", ".github/*.md",
+    "examples/probe.txt", "results/*.json", "results/*.csv", "results/*.html",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "ICK-01 contributors"
+SPDX-License-Identifier = "CC-BY-4.0"

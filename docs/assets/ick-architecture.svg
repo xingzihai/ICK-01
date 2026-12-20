@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 800 652" width="800" height="652" role="img" aria-labelledby="title desc"
+     font-family="Arial, Helvetica, sans-serif" fill="#f1f6ff">
+  <title id="title">ICK-01 v0.9 RTL projection array</title>
+  <desc id="desc">Twenty shared SRAM macros broadcast A8 activations for one to eight tokens to
+    eight lanes. Each lane selects a local W6 slot, with five SRAM macros per slot. Two projection
+    engines reuse the weights across token positions 0–3 and 4–7. All selected lanes must check
+    the first row before publishing FP32 results. They drain independently. On success the group
+    commits after the last selected lane drains.</desc>
+  <defs>
+    <g id="bank">
+      <rect width="9" height="10" rx="1.5"/>
+      <rect x="13" width="9" height="10" rx="1.5"/>
+      <rect x="26" width="9" height="10" rx="1.5"/>
+      <rect x="39" width="9" height="10" rx="1.5"/>
+    </g>
+    <g id="slot">
+      <rect width="91" height="75" rx="8" fill="#392d24" stroke="#ac7742" stroke-width="1.5"/>
+      <use xlink:href="#bank" x="15" y="48" fill="#ffba6b"/>
+      <rect x="67" y="48" width="9" height="10" rx="1.5" fill="#ffe1ae"/>
+    </g>
+    <g id="lane">
+      <path d="M0 0v13" stroke="#4ae1cc" stroke-width="3"/>
+      <path d="M-7 11H7L0 21Z" fill="#4ae1cc"/>
+      <rect x="-40" y="22" width="80" height="56" rx="8" fill="#192c43" stroke="#54728f" stroke-width="1.6"/>
+      <rect x="-22" y="64" width="20" height="5" rx="1" fill="#b2a6ff"/>
+      <rect x="2" y="64" width="20" height="5" rx="1" fill="#b2a6ff"/>
+    </g>
+    <g id="right">
+      <path d="M-12 -7L0 0L-12 7Z"/>
+    </g>
+    <g id="step" fill="none" stroke="#8ea7c3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 0H39M31 -8L39 0L31 8"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="652" rx="18" fill="#0b1626"/>
+  <!-- Header -->
+  <g transform="translate(32 24)">
+    <path d="M0 0h8v32H0zM13 0h8v32h-8z" fill="#4ae1cc"/>
+    <path d="M26 0h8v12h-8z" fill="#ffba6b"/>
+    <path d="M26 17h8v15h-8z" fill="#b2a6ff"/>
+  </g>
+  <text x="83" y="52" font-size="34" font-weight="bold">ICK-01</text>
+  <path d="M219 23v34" stroke="#43607c" stroke-width="2"/>
+  <text x="242" y="51" font-size="30" font-weight="bold">Projection array</text>
+  <text x="768" y="49" font-size="23" text-anchor="end" fill="#b7cbe2" font-family="DejaVu Sans Mono, Consolas, monospace">v0.9 RTL</text>
+
+  <!-- One activation store. Sixteen data macros and four scale macros. -->
+  <rect x="31" y="82" width="738" height="91" rx="11" fill="#0d343b" stroke="#389d96" stroke-width="2"/>
+  <g transform="translate(54 95)" fill="#4ae1cc">
+    <use xlink:href="#bank"/>
+    <use xlink:href="#bank" y="14"/>
+    <use xlink:href="#bank" y="28"/>
+    <use xlink:href="#bank" y="42"/>
+    <use xlink:href="#bank" y="56" fill="#c2fff7"/>
+  </g>
+  <text x="124" y="122" font-size="27" font-weight="bold" fill="#76f4df">Shared A8 activations</text>
+  <text x="124" y="152" font-size="22" fill="#d0f7f4">20 SRAM macros</text>
+  <path d="M497 101v53" stroke="#397875" stroke-width="2"/>
+  <text x="632" y="122" font-size="25" font-weight="bold" text-anchor="middle">Broadcast</text>
+  <text x="632" y="152" font-size="22" text-anchor="middle" fill="#d0f7f4">1–8 tokens</text>
+  <path d="M400 174v17M71 191H729" fill="none" stroke="#4ae1cc" stroke-width="3"/>
+  <circle cx="400" cy="191" r="4.5" fill="#4ae1cc"/>
+  <g transform="translate(0 191)" font-size="25" font-family="DejaVu Sans Mono, Consolas, monospace" font-weight="bold" text-anchor="middle">
+    <use xlink:href="#lane" x="71"/><text x="71" y="56">L0</text>
+    <use xlink:href="#lane" x="165"/><text x="165" y="56">L1</text>
+    <use xlink:href="#lane" x="259"/><text x="259" y="56">L2</text>
+    <use xlink:href="#lane" x="353"/><text x="353" y="56">L3</text>
+    <use xlink:href="#lane" x="447"/><text x="447" y="56">L4</text>
+    <use xlink:href="#lane" x="541"/><text x="541" y="56">L5</text>
+    <use xlink:href="#lane" x="635"/><text x="635" y="56">L6</text>
+    <use xlink:href="#lane" x="729"/><text x="729" y="56">L7</text>
+  </g>
+
+  <!-- Each lane issues a local weight read and captures both halves of the activation bus. -->
+  <g text-anchor="middle">
+    <path d="M31 302H276M524 302H769" stroke="#405972" stroke-width="2"/>
+    <text x="400" y="310" font-size="25" font-weight="bold">Inside each lane</text>
+    <rect x="31" y="333" width="238" height="179" rx="12" fill="#251f1f" stroke="#b27c45" stroke-width="2"/>
+    <text x="150" y="368" font-size="23" font-weight="bold" fill="#ffbf75">Local W6 weights</text>
+    <use xlink:href="#slot" x="50" y="383"/>
+    <use xlink:href="#slot" x="159" y="383"/>
+    <g font-size="22" font-weight="bold">
+      <text x="96" y="415">Slot 0</text>
+      <text x="205" y="415">Slot 1</text>
+    </g>
+    <text x="150" y="492" font-size="21" fill="#ffdaa9">5 SRAMs per slot</text>
+
+    <g fill="#ffba6b">
+      <path d="M269 422H298M356 381H298V479H356" fill="none" stroke="#ffba6b" stroke-width="3"/>
+      <circle cx="298" cy="422" r="5"/>
+      <use xlink:href="#right" x="365" y="381"/>
+      <use xlink:href="#right" x="365" y="479"/>
+    </g>
+    <g fill="#4ae1cc">
+      <text x="329" y="347" font-size="22" font-weight="bold">A8</text>
+      <path d="M329 353V463H356M329 365H356" fill="none" stroke="#0b1626" stroke-width="10"/>
+      <path d="M329 353V463H356M329 365H356" fill="none" stroke="#4ae1cc" stroke-width="3"/>
+      <use xlink:href="#right" x="365" y="365"/>
+      <use xlink:href="#right" x="365" y="463"/>
+    </g>
+    <g fill="#232342" stroke="#8d80da" stroke-width="2">
+      <rect x="367" y="333" width="179" height="81" rx="10"/>
+      <rect x="367" y="431" width="179" height="81" rx="10"/>
+    </g>
+    <g font-size="25" font-weight="bold" fill="#d0c9ff">
+      <text x="456" y="366">PE 0</text>
+      <text x="456" y="464">PE 1</text>
+    </g>
+    <g font-size="22">
+      <text x="456" y="395">Tokens 0–3</text>
+      <text x="456" y="493">Tokens 4–7</text>
+    </g>
+    <g fill="#b2a6ff">
+      <path d="M547 374H575V472H547M575 423H600" fill="none" stroke="#b2a6ff" stroke-width="3"/>
+      <use xlink:href="#right" x="611" y="423"/>
+    </g>
+    <rect x="613" y="362" width="156" height="121" rx="10" fill="#192c43" stroke="#54728f" stroke-width="2"/>
+    <text x="691" y="401" font-size="26" font-weight="bold">FP32</text>
+    <text x="691" y="431" font-size="22">16 rows</text>
+    <path d="M650 448h82M650 456h82M650 464h82" stroke="#b2a6ff" stroke-width="3"/>
+
+    <!-- Successful command, selected lanes only. -->
+    <path d="M31 548H276M524 548H769" stroke="#405972" stroke-width="2"/>
+    <text x="400" y="556" font-size="25" font-weight="bold">Selected lanes</text>
+    <g font-size="24" font-weight="bold" fill="#c9dfff">
+      <text x="138" y="593">Barrier</text>
+      <text x="400" y="593">Publish</text>
+      <text x="662" y="593">Group commit</text>
+    </g>
+    <use xlink:href="#step" x="248" y="585"/>
+    <use xlink:href="#step" x="513" y="585"/>
+    <g font-size="20" fill="#c2d5e7">
+      <text x="138" y="623">First rows checked</text>
+      <text x="400" y="623">Drain independently</text>
+      <text x="662" y="623">All lanes drained</text>
+    </g>
+  </g>
+</svg>

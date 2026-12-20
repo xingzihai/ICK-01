@@ -1,0 +1,29 @@
+name: 设计讨论 / Design discussion
+description: 提出问题、改进方案或验证思路。Ask a question or propose a design or test.
+title: "[Design] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        仅分享可公开的资料。安全漏洞请遵循 [SECURITY.md](https://github.com/xingzihai/ICK-01/blob/main/SECURITY.md)。
+
+        Share only material cleared for publication. For vulnerabilities, follow the security policy above.
+  - type: input
+    id: scope
+    attributes:
+      label: 模块、文件或主题 / Module, file or topic
+      placeholder: rtl/ick_pipe_lane.sv
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 问题或建议 / Question or proposal
+      description: 当前行为如何？希望解决什么问题？What happens today and what would you like to resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: evaluation
+    attributes:
+      label: 验证方法 / How to test the idea
+      description: 可列出基线、指标和可能的代价。Suggest a baseline, metrics and potential trade-offs.

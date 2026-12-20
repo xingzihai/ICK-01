@@ -1,0 +1,16 @@
+name: Request a private channel / 申请私密沟通
+description: Contact request only. 仅请求与维护者联系，勿披露细节。
+title: "[Contact] Request a private channel"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Treat this request as public.** Only ask for a private channel. Do not describe the issue or include any personal data.
+        **请按公开信息处理。** 只申请与维护者私下联系，不要介绍问题或留下个人信息。
+  - type: checkboxes
+    id: contact
+    attributes:
+      label: Contact / 联系
+      options:
+        - label: Please arrange a private channel with me. 请维护者与我建立私密沟通渠道。
+          required: true

@@ -1,0 +1,31 @@
+ICK-01 license notice
+
+For the original material in this distribution, each applicable rights
+holder offers the rights they control under the following terms, as
+assigned by path in REUSE.toml.
+
+* Hardware design sources, including HDL, hardware testbenches, formal
+  properties, constraints and designated design generators
+  CERN Open Hardware Licence Version 2 - Strongly Reciprocal, version 2 only
+  SPDX identifier CERN-OHL-S-2.0
+  See LICENSES/CERN-OHL-S-2.0.txt.
+
+* Standalone software, host tools, and software tests
+  Apache License, Version 2.0
+  SPDX identifier Apache-2.0
+  See LICENSES/Apache-2.0.txt.
+
+* Documentation, illustrations, and published results where protectable
+  Creative Commons Attribution 4.0 International
+  SPDX identifier CC-BY-4.0
+  See LICENSES/CC-BY-4.0.txt.
+
+These grants apply to their respective materials. They are not a choice
+of three licenses for the same file. The license texts themselves and
+external materials retain their own terms. Original notices and rights in
+incorporated material continue to apply. No warranty or endorsement is
+given. See the applicable license for the full terms and disclaimers.
+
+See LICENSING.md and THIRD_PARTY.md for guidance. An alternative license
+requires a separate agreement with the relevant rights holders. No such
+agreement or payment is required to exercise the rights granted above.

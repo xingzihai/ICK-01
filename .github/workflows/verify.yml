@@ -1,0 +1,37 @@
+name: Verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check release metadata and file inventory
+        run: /usr/bin/python3 community/check_release.py
+
+      - name: Install simulation and test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends make iverilog yosys python3-numpy python3-scipy
+
+      - name: Simulate the v0.9 FP32 reduction pipeline with the Python standard library
+        run: /usr/bin/python3 -S community/smoke.py
+
+      - name: Run unit tests, tile RTL, synthesis checks and the model switching demo
+        run: make PYTHON=/usr/bin/python3 check
+
+      - name: Check the v0.9 evidence and published summary
+        run: |
+          make PYTHON=/usr/bin/python3 pipe-report
+          git diff --exit-code -- results

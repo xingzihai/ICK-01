@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞报告 / Security reporting
+    url: https://github.com/xingzihai/ICK-01/blob/main/SECURITY.md
+    about: 请按安全政策私下报告漏洞。Follow SECURITY.md to report vulnerabilities privately.

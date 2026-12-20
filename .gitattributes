@@ -1,0 +1,4 @@
+# Preserve the byte hashes used by the experiment reports on every checkout.
+* text=auto eol=lf
+# Python's original CSV exports use CRLF. Keep those bytes intact.
+results/*.csv -text

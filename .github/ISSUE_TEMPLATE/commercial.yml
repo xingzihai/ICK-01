@@ -1,0 +1,33 @@
+name: 商业授权咨询 / Commercial licensing
+description: 仅限非敏感的公开咨询。Public, non-sensitive inquiries only.
+title: "[Licensing] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **此咨询完全公开，提交不代表获得授权或授权承诺。** 请勿填写邮箱、个人信息、报价或保密内容，也不要上传 PDK、模型、合同或其他附件。
+
+        **This inquiry is public. Submission neither grants nor promises a license.** Omit email addresses, personal data, pricing and confidential details. Do not attach PDKs, models, contracts or other files.
+
+        安全漏洞请遵循 [SECURITY.md](https://github.com/xingzihai/ICK-01/blob/main/SECURITY.md)。For vulnerabilities, follow the linked security policy.
+  - type: input
+    id: organization
+    attributes:
+      label: 组织公开名称 / Public organization name
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: 组织官网或联系页 / Organization homepage or contact page
+      description: 请提供便于维护人联系的公开网址。Use a public URL where maintainers can contact your organization.
+      placeholder: https://example.org/contact
+    validations:
+      required: true
+  - type: input
+    id: interest
+    attributes:
+      label: 关注的模块或问题 / Component or question
+      description: 请用一句可公开的话概述。Use one sentence suitable for public posting.
+    validations:
+      required: true

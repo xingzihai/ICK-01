@@ -1,0 +1,40 @@
+name: 复现问题 / Reproduction issue
+description: 报告运行失败或结果差异。Report a failed run or a result mismatch.
+title: "[Repro] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        此处公开。请隐去个人路径与凭证，不要上传 PDK 或模型。安全漏洞请遵循 [SECURITY.md](https://github.com/xingzihai/ICK-01/blob/main/SECURITY.md)。
+
+        This issue is public. Redact personal paths and credentials. Omit PDKs and models. For vulnerabilities, follow the security policy above.
+  - type: input
+    id: revision
+    attributes:
+      label: 提交或版本 / Commit or release
+      placeholder: git rev-parse HEAD
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 操作系统及工具版本 / OS and tool versions
+      description: 如涉及物理实现，请注明工艺角。Include the process corner for physical runs.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 最小复现命令 / Minimal commands
+      description: 如有随机种子，请一并提供。Include the seed if applicable.
+      placeholder: make pipe-report
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: mismatch
+    attributes:
+      label: 预期与实际结果 / Expected and observed results
+      description: 请给出首个差异或首条错误，数值带单位。Include the first mismatch or error and any relevant units.
+    validations:
+      required: true

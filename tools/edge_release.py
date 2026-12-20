@@ -13,14 +13,9 @@ def result(name):
 
 
 def source():
-    for filename in ('README.md','.gitignore','Makefile','requirements.txt','requirements-models.txt',
-                     'explore.py','split_memory.py'):
-        yield ROOT/filename
-    extensions={'.py','.sv','.svh','.md','.txt','.json','.csv','.cpp','.sdc','.tcl','.html'}
-    for folder in ('configs','docs','examples','ick','results','rtl','tests','tools','constraints','formal'):
-        for path in sorted((ROOT/folder).rglob('*')):
-            if path.is_file() and '__pycache__' not in path.parts and path.suffix in extensions:
-                yield path
+    """Shared source inventory for the v0.7, v0.8 and v0.9 packers."""
+    from community.check_release import check
+    yield from check()
 
 
 def physical():
