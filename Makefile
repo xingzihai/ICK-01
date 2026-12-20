@@ -381,3 +381,19 @@ pipe-release: pipe-report
 	$(PYTHON) -m tools.pipe_release
 pipe-artifacts:
 	$(PYTHON) -m tools.pipe_release --verify
+
+# v0.10 eight-cluster top study. Reuse frozen v0.9 child placements.
+.PHONY: spine-bench spine-flow spine-collect spine-report spine-artifacts
+spine-bench: silicon-pdk
+	$(PYTHON) -m tools.spine_bench
+spine-flow:
+	OPENROAD="$(OPENROAD)" $(PYTHON) -m tools.spine_flow all
+spine-collect:
+	$(PYTHON) -m tools.spine_report --collect
+	$(PYTHON) -m tools.spine_grid --collect --openroad "$(OPENROAD)"
+spine-report:
+	$(PYTHON) -m tools.spine_report
+	$(PYTHON) -m tools.spine_grid
+spine-artifacts:
+	$(PYTHON) -m tools.spine_report --artifacts
+	$(PYTHON) -m tools.spine_grid --artifacts

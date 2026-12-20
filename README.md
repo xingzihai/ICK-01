@@ -8,6 +8,14 @@ How much work can a chip do with a weight tile before fetching it again? ICK-01 
 
 **Research status · v0.9** — The isolated projection block passes three global-route timing estimates. The eight-cluster top still fails routing and timing. There is no fabricated silicon, measured system power or demonstrated cost or energy advantage over a GPU.
 
+## v0.10 · Eight-cluster routing and low-load broadcast
+
+The [split-bus experiment](docs/spine.md) separates command capture from slot reservation and gates the two physical halves of the array. The lower-buffer variant reproduced all 8,096 FP32 outputs at one extra cycle per wave. Estimated distribution energy for one cluster and one token fell from 761.88 to 345.72 nJ. Full occupancy cost rose 2.7% and routing overflow increased from 10,748 to 105,753. The original topology remains the physical baseline. On that topology alone, increasing the routing budget from five to nine iterations reduced overflow to 9,962. Timing still fails at all three corners.
+
+[New RTL](rtl/ick_spine_array.sv) · [Six-run congestion map](results/spine_grid.html) · [Evidence](results/spine.json) · [Reproduction](docs/spine_reproduce.md) · [Replica selection](ick/spine.py)
+
+Run `make spine-report` to verify the stored results and offline visualization. The diagram and tables below describe the v0.9 reference.
+
 ![Eight clusters share an A8 activation store. Each has two W6 slots and two projection engines with FP32 output.](docs/assets/ick-architecture.svg)
 
 ## Run the first experiment

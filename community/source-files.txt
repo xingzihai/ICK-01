@@ -74,6 +74,9 @@ constraints/silicon_pvt.tcl
 constraints/silicon_refined.tcl
 constraints/silicon_route.tcl
 constraints/silicon_wbank.tcl
+constraints/spine_eco.tcl
+constraints/spine_paths.tcl
+constraints/spine_route.tcl
 docs/array.md
 docs/array_fixtures.md
 docs/array_schedule.md
@@ -129,6 +132,8 @@ docs/silicon_power.md
 docs/silicon_rtl.md
 docs/silicon_selective.md
 docs/silicon_wbank.md
+docs/spine.md
+docs/spine_reproduce.md
 docs/validation.md
 docs/weight_formal.md
 docs/weight_store.md
@@ -145,6 +150,7 @@ ick/demo.py
 ick/image.py
 ick/quant.py
 ick/runtime.py
+ick/spine.py
 ick/w6.py
 requirements-models.txt
 requirements.txt
@@ -277,6 +283,9 @@ results/silicon_rtl.json
 results/silicon_selective.json
 results/silicon_summary.json
 results/silicon_wbank.json
+results/spine.json
+results/spine_grid.html
+results/spine_grid.json
 results/split.json
 results/split6.json
 results/sweep.csv
@@ -314,6 +323,7 @@ rtl/ick_silicon_compact_store.sv
 rtl/ick_silicon_selective_store.sv
 rtl/ick_silicon_wbank.sv
 rtl/ick_silicon_weight_store.sv
+rtl/ick_spine_array.sv
 rtl/ick_tile.sv
 rtl/ick_weight_multicast.sv
 rtl/ick_weight_store.sv
@@ -359,6 +369,7 @@ tests/shared_tb.sv
 tests/silicon_bank_tb.sv
 tests/silicon_rtl_macro_tb.sv
 tests/silicon_selective_tb.sv
+tests/spine_control_tb.sv
 tests/tb.sv
 tests/test_array_bench.py
 tests/test_array_buffer.py
@@ -391,6 +402,7 @@ tests/test_silicon_bank.py
 tests/test_silicon_flow.py
 tests/test_silicon_grid.py
 tests/test_silicon_power.py
+tests/test_spine.py
 tests/test_split.py
 tests/test_w6.py
 tests/tile_tb.sv
@@ -508,6 +520,11 @@ tools/silicon_rtl.py
 tools/silicon_rtl_source.py
 tools/silicon_selective.py
 tools/silicon_wbank.py
+tools/spine_bench.py
+tools/spine_energy.py
+tools/spine_flow.py
+tools/spine_grid.py
+tools/spine_report.py
 tools/tile_sim.py
 tools/weight_formal.py
 tools/weight_store.py

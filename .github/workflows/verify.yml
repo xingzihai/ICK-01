@@ -31,7 +31,7 @@ jobs:
       - name: Run unit tests, tile RTL, synthesis checks and the model switching demo
         run: make PYTHON=/usr/bin/python3 check
 
-      - name: Check the v0.9 evidence and published summary
+      - name: Check v0.9 and v0.10 evidence, routing maps and summaries
         run: |
-          make PYTHON=/usr/bin/python3 pipe-report
+          make PYTHON=/usr/bin/python3 pipe-report spine-report
           git diff --exit-code -- results

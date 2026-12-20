@@ -6,6 +6,7 @@ version = 1
 # Hardware designs, testbenches, physical constraints and design generators.
 [[annotations]]
 path = [
+    "tools/spine_flow.py", "tools/spine_bench.py",
     "rtl/*.sv", "formal/*.sv", "constraints/*.tcl", "constraints/*.sdc", "tests/*.sv",
     "tests/*.svh", "tools/array_buffer.py", "tools/array_sta.py", "tools/compact_store.py",
     "tools/edge_boundary.py", "tools/edge_control.py", "tools/edge_decode.py",
@@ -24,6 +25,7 @@ SPDX-License-Identifier = "CERN-OHL-S-2.0"
 # Standalone software, software tests, input manifests and build infrastructure.
 [[annotations]]
 path = [
+    "tools/spine_grid.py", "tools/spine_energy.py", "tools/spine_report.py",
     ".gitattributes", ".gitignore", "Makefile", "explore.py", "split_memory.py", "requirements.txt",
     "requirements-models.txt", "ick/*.py", "tests/*.py", "configs/*.json", "community/*.py",
     "community/source-files.txt", ".github/workflows/*.yml", ".github/ISSUE_TEMPLATE/*.yml",
