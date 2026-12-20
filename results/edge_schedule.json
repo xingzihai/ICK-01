@@ -1,0 +1,192 @@
+{
+  "script_sha256": "1a49e62e98ee99f7656b0dde51f1b8f393d7f76d99e491dd054c1e6899204fd1",
+  "baseline_ms": 1060.72006,
+  "baseline_activation_B": 934315008,
+  "prefill": [
+    {
+      "policy": "linear",
+      "ports": 4,
+      "stall_per_wave": 0,
+      "cycles": 281846647,
+      "modeled_ms": 1127.386588,
+      "activation_source_B": 57302615040,
+      "loads": 1695745,
+      "hits": 1186,
+      "activation_multiplier": 61.331151217042205,
+      "weight_source_B": 5794324480,
+      "commands": 1696931,
+      "extra_activation_B": 56368300032,
+      "fill_bandwidth_GBps": 50.827831065167864,
+      "output_staging_B": 131072
+    },
+    {
+      "policy": "barrier",
+      "ports": 4,
+      "stall_per_wave": 0,
+      "cycles": 348827311,
+      "modeled_ms": 1395.309244,
+      "activation_source_B": 43210540032,
+      "loads": 1278721,
+      "hits": 418210,
+      "activation_multiplier": 46.24836341278166,
+      "weight_source_B": 5794324480,
+      "commands": 1696931,
+      "extra_activation_B": 42276225024,
+      "fill_bandwidth_GBps": 30.968432422999125,
+      "output_staging_B": 131072
+    },
+    {
+      "policy": "reverse",
+      "ports": 4,
+      "stall_per_wave": 0,
+      "cycles": 281789623,
+      "modeled_ms": 1127.158492,
+      "activation_source_B": 43210540032,
+      "loads": 1278721,
+      "hits": 418210,
+      "activation_multiplier": 46.24836341278166,
+      "weight_source_B": 5794324480,
+      "commands": 1696931,
+      "extra_activation_B": 42276225024,
+      "fill_bandwidth_GBps": 38.33581553853032,
+      "output_staging_B": 131072
+    },
+    {
+      "policy": "reverse",
+      "ports": 2,
+      "stall_per_wave": 0,
+      "cycles": 295772599,
+      "modeled_ms": 1183.090396,
+      "activation_source_B": 43210540032,
+      "loads": 1278721,
+      "hits": 418210,
+      "activation_multiplier": 46.24836341278166,
+      "weight_source_B": 5794324480,
+      "commands": 1696931,
+      "extra_activation_B": 42276225024,
+      "fill_bandwidth_GBps": 36.52344755573521,
+      "output_staging_B": 131072
+    },
+    {
+      "policy": "reverse",
+      "ports": 1,
+      "stall_per_wave": 0,
+      "cycles": 384641263,
+      "modeled_ms": 1538.565052,
+      "activation_source_B": 43210540032,
+      "loads": 1278721,
+      "hits": 418210,
+      "activation_multiplier": 46.24836341278166,
+      "weight_source_B": 5794324480,
+      "commands": 1696931,
+      "extra_activation_B": 42276225024,
+      "fill_bandwidth_GBps": 28.08496135787699,
+      "output_staging_B": 131072
+    },
+    {
+      "policy": "reverse",
+      "ports": 4,
+      "stall_per_wave": 128,
+      "cycles": 285443639,
+      "modeled_ms": 1141.774556,
+      "activation_source_B": 43210540032,
+      "loads": 1278721,
+      "hits": 418210,
+      "activation_multiplier": 46.24836341278166,
+      "weight_source_B": 5794324480,
+      "commands": 1696931,
+      "extra_activation_B": 42276225024,
+      "fill_bandwidth_GBps": 37.845071783155056,
+      "output_staging_B": 131072
+    }
+  ],
+  "additional_uJ_per_pJ_per_extra_byte": 42276.225024,
+  "decode_ms": 37.86364,
+  "decode_local_B": 6717440,
+  "prefill_local_B": 26869760,
+  "includes_attention_math": false,
+  "examples": [
+    {
+      "allowed": [
+        17,
+        34
+      ],
+      "assignment": {
+        "mask": 3,
+        "lanes": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "allowed": [
+        17,
+        1
+      ],
+      "assignment": {
+        "mask": 17,
+        "lanes": [
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "allowed": [
+        1,
+        16
+      ],
+      "assignment": {
+        "mask": 17,
+        "lanes": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "allowed": [
+        1,
+        1
+      ],
+      "assignment": null
+    },
+    {
+      "allowed": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "assignment": {
+        "mask": 15,
+        "lanes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "allowed": [
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "assignment": {
+        "mask": 31,
+        "lanes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    }
+  ]
+}

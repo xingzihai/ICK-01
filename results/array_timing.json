@@ -1,0 +1,1789 @@
+{
+  "opensta": "2.0.17",
+  "netlist_sha256": "fbad16eb91cd92229fa2700f48e329f15cd3ac21d2ca1c1f9e2a2a63698f91b0",
+  "rtl_sha256": "d18acf91ab150895f87a06ffa79a06b4dd2bce2c43482a32ad123ef3838a397a",
+  "normalized_sha256": "20437686265d86498f5679ffb8c84d9513d4bbcacc82150abcbf0f8447b7a808",
+  "split_tail_mask_assignments": 1,
+  "sdc_sha256": "26a4849357af9330dee9d7559721c5398cebd8c31777aa7ac5be0881b97cb10c",
+  "tcl_sha256": "1468126f8eff6bbe77934294c8af06af70ea056b945fb2fc659d069fe4b883b1",
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "macro_sha256": {
+    "fakeram45_1024x32": "713385b60a8e3b0268525b6f5b8ebfcf546f7ff4da2270c13c8b26feb9eb3418",
+    "fakeram45_256x16": "1226b624618d90376b0af26ed788adcfe8e8a57e78e2c10b3583f656f7a039e0",
+    "fakeram45_128x256": "768fff11c01f97f6385b5512cd48bf6891765caa73f1c6bada12f3044b8284a0"
+  },
+  "conditions": "typical, 1.10 V, 25 C, ideal clock, default 5K_hvratio_1_1 wire load, no SPEF",
+  "non_clock_inputs": 1661,
+  "outputs": 388,
+  "macros": 61,
+  "constant_endpoints": {
+    "mask_bits": 2112,
+    "outputs": [
+      "a_fault[3]",
+      "fault[6]",
+      "fault[7]",
+      "out_mask[0]",
+      "w_fault[3]"
+    ]
+  },
+  "runs": [
+    {
+      "period_ns": 4.0,
+      "setup": {
+        "slack_ns": 0.4583072,
+        "met": true,
+        "start": "_156108_/Q",
+        "end": "_155979_/D",
+        "endpoints": 9690,
+        "violating_endpoints": 0,
+        "endpoint_tns_ns": 0
+      },
+      "hold": {
+        "slack_ns": 3.31e-05,
+        "met": true,
+        "start": "a_data[0]",
+        "end": "activation_ram.slice[0].code_ram/wd_in[0]",
+        "endpoints": 9690,
+        "violating_endpoints": 0,
+        "endpoint_tns_ns": 0
+      },
+      "tns_ns": 0.0,
+      "slew_report_empty": false,
+      "slew_violating_pins": 134,
+      "slew_violating_nets": 14,
+      "slew_nets": [
+        {
+          "net": "activation_ram.wr",
+          "driver": "_080280_/Z",
+          "cell": "BUF_X1",
+          "limit_fF": 60.6537,
+          "load_fF": 214.302384,
+          "pins": 43,
+          "worst": {
+            "pin": "activation_ram.scale_ram/we_in",
+            "limit_ns": 0.227,
+            "actual_ns": 0.7377596,
+            "slack_ns": -0.5107596
+          }
+        },
+        {
+          "net": "_006519_",
+          "driver": "_153292_/ZN",
+          "cell": "NAND2_X1",
+          "limit_fF": 59.3567,
+          "load_fF": 183.422477,
+          "pins": 33,
+          "worst": {
+            "pin": "activation_ram.slice[0].code_ram/ce_in",
+            "limit_ns": 0.227,
+            "actual_ns": 0.6369355,
+            "slack_ns": -0.4099355
+          }
+        },
+        {
+          "net": "activation_ram.addr[3]",
+          "driver": "_154802_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154802_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4354181,
+            "slack_ns": -0.2368831
+          }
+        },
+        {
+          "net": "activation_ram.addr[4]",
+          "driver": "_154803_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154803_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4354181,
+            "slack_ns": -0.2368831
+          }
+        },
+        {
+          "net": "activation_ram.addr[5]",
+          "driver": "_154804_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154804_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4354181,
+            "slack_ns": -0.2368831
+          }
+        },
+        {
+          "net": "activation_ram.addr[6]",
+          "driver": "_154805_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154805_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4354181,
+            "slack_ns": -0.2368831
+          }
+        },
+        {
+          "net": "activation_ram.addr[7]",
+          "driver": "_154806_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154806_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4354181,
+            "slack_ns": -0.2368831
+          }
+        },
+        {
+          "net": "activation_ram.addr[9]",
+          "driver": "_154808_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154808_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4351877,
+            "slack_ns": -0.2366527
+          }
+        },
+        {
+          "net": "activation_ram.addr[8]",
+          "driver": "_154807_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154807_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4351876,
+            "slack_ns": -0.2366526
+          }
+        },
+        {
+          "net": "activation_ram.addr[0]",
+          "driver": "_154799_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 183.422477,
+          "pins": 1,
+          "worst": {
+            "pin": "_154799_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4219781,
+            "slack_ns": -0.2234432
+          }
+        },
+        {
+          "net": "activation_ram.addr[1]",
+          "driver": "_154800_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 183.422477,
+          "pins": 1,
+          "worst": {
+            "pin": "_154800_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4219781,
+            "slack_ns": -0.2234432
+          }
+        },
+        {
+          "net": "activation_ram.addr[2]",
+          "driver": "_154801_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 183.422477,
+          "pins": 1,
+          "worst": {
+            "pin": "_154801_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4219781,
+            "slack_ns": -0.2234432
+          }
+        },
+        {
+          "net": "weights_ram.bank[0].wr",
+          "driver": "_153285_/Z",
+          "cell": "BUF_X1",
+          "limit_fF": 60.6537,
+          "load_fF": 102.718953,
+          "pins": 24,
+          "worst": {
+            "pin": "weights_ram.bank[0].page[0].slice[0].u/we_in",
+            "limit_ns": 0.227,
+            "actual_ns": 0.3556325,
+            "slack_ns": -0.1286325
+          }
+        },
+        {
+          "net": "weights_ram.bank[1].wr",
+          "driver": "_153274_/Z",
+          "cell": "BUF_X1",
+          "limit_fF": 60.6537,
+          "load_fF": 102.718953,
+          "pins": 24,
+          "worst": {
+            "pin": "weights_ram.bank[1].page[0].slice[0].u/we_in",
+            "limit_ns": 0.227,
+            "actual_ns": 0.3556325,
+            "slack_ns": -0.1286325
+          }
+        }
+      ],
+      "max_capacitance": {
+        "checked": 89943,
+        "unconnected": 0,
+        "violations": 41,
+        "drivers": [
+          {
+            "net": "activation_ram.wr",
+            "driver": "_080280_/Z",
+            "cell": "BUF_X1",
+            "limit_fF": 60.6537,
+            "load_fF": 214.302384
+          },
+          {
+            "net": "weights_ram.bank[1].wr",
+            "driver": "_153274_/Z",
+            "cell": "BUF_X1",
+            "limit_fF": 60.6537,
+            "load_fF": 102.718953
+          },
+          {
+            "net": "weights_ram.bank[0].wr",
+            "driver": "_153285_/Z",
+            "cell": "BUF_X1",
+            "limit_fF": 60.6537,
+            "load_fF": 102.718953
+          },
+          {
+            "net": "weights_ram.bank[1].addr[0]",
+            "driver": "_153536_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[1].addr[1]",
+            "driver": "_153537_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[1].addr[2]",
+            "driver": "_153538_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[1].addr[3]",
+            "driver": "_153539_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[4]",
+            "driver": "_153540_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[5]",
+            "driver": "_153541_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[6]",
+            "driver": "_153542_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[7]",
+            "driver": "_153543_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[8]",
+            "driver": "_153544_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[9]",
+            "driver": "_153545_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[0]",
+            "driver": "_153546_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[0].addr[1]",
+            "driver": "_153547_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[0].addr[2]",
+            "driver": "_153548_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[0].addr[3]",
+            "driver": "_153549_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[4]",
+            "driver": "_153550_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[5]",
+            "driver": "_153551_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[6]",
+            "driver": "_153552_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[7]",
+            "driver": "_153553_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[8]",
+            "driver": "_153554_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[9]",
+            "driver": "_153555_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "activation_ram.addr[0]",
+            "driver": "_154799_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 183.422477
+          },
+          {
+            "net": "activation_ram.addr[1]",
+            "driver": "_154800_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 183.422477
+          },
+          {
+            "net": "activation_ram.addr[2]",
+            "driver": "_154801_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 183.422477
+          },
+          {
+            "net": "activation_ram.addr[3]",
+            "driver": "_154802_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[4]",
+            "driver": "_154803_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[5]",
+            "driver": "_154804_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[6]",
+            "driver": "_154805_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[7]",
+            "driver": "_154806_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[8]",
+            "driver": "_154807_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[9]",
+            "driver": "_154808_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "_017667_",
+            "driver": "_092025_/ZN",
+            "cell": "NOR4_X1",
+            "limit_fF": 10.4713,
+            "load_fF": 15.7967
+          },
+          {
+            "net": "_050168_",
+            "driver": "_126537_/ZN",
+            "cell": "NOR4_X1",
+            "limit_fF": 10.4713,
+            "load_fF": 15.7967
+          },
+          {
+            "net": "_073195_",
+            "driver": "_152604_/ZN",
+            "cell": "NOR3_X1",
+            "limit_fF": 16.0217,
+            "load_fF": 18.185909
+          },
+          {
+            "net": "_006527_",
+            "driver": "_153278_/ZN",
+            "cell": "NOR3_X1",
+            "limit_fF": 16.0217,
+            "load_fF": 16.146466
+          },
+          {
+            "net": "_006525_",
+            "driver": "_153280_/ZN",
+            "cell": "NOR3_X1",
+            "limit_fF": 16.0217,
+            "load_fF": 16.146466
+          },
+          {
+            "net": "_006523_",
+            "driver": "_153289_/ZN",
+            "cell": "NOR3_X1",
+            "limit_fF": 16.0217,
+            "load_fF": 16.146466
+          },
+          {
+            "net": "_006521_",
+            "driver": "_153291_/ZN",
+            "cell": "NOR3_X1",
+            "limit_fF": 16.0217,
+            "load_fF": 16.146466
+          },
+          {
+            "net": "_006519_",
+            "driver": "_153292_/ZN",
+            "cell": "NAND2_X1",
+            "limit_fF": 59.3567,
+            "load_fF": 183.422477
+          }
+        ]
+      },
+      "min_period": {
+        "pin": "activation_ram.scale_ram/clk",
+        "required_ns": 0.293,
+        "slack_ns": 3.707,
+        "met": true
+      },
+      "min_pulse_width_report": null,
+      "diagnostics": [
+        "Warning: There are 2117 unconstrained endpoints."
+      ],
+      "dynamic_unconstrained": 0,
+      "macro_transition_audit": {
+        "limit_ns": 0.227,
+        "signals": {
+          "ram_read": {
+            "checked": 2112,
+            "worst_pin": "activation_ram.slice[20].code_ram/rd_out[0]",
+            "worst_ns": 0.0104626,
+            "over_default": 0,
+            "absent_from_native_violations": 0
+          },
+          "ram_write": {
+            "checked": 2112,
+            "worst_pin": "activation_ram.scale_ram/wd_in[0]",
+            "worst_ns": 0.075,
+            "over_default": 0,
+            "absent_from_native_violations": 0
+          },
+          "ram_address": {
+            "checked": 599,
+            "worst_pin": "activation_ram.scale_ram/addr_in[0]",
+            "worst_ns": 0.6531272,
+            "over_default": 595,
+            "absent_from_native_violations": 595
+          },
+          "ram_we": {
+            "checked": 61,
+            "worst_pin": "activation_ram.scale_ram/we_in",
+            "worst_ns": 0.7377596,
+            "over_default": 61,
+            "absent_from_native_violations": 0
+          },
+          "ram_ce": {
+            "checked": 61,
+            "worst_pin": "activation_ram.slice[0].code_ram/ce_in",
+            "worst_ns": 0.6369354,
+            "over_default": 32,
+            "absent_from_native_violations": 0
+          }
+        }
+      },
+      "by_pin_group": {
+        "inputs": {
+          "pins": 1661,
+          "setup": {
+            "worst_ns": 1.5105583,
+            "pin": "a_count[2]",
+            "violating_pins": 0
+          },
+          "hold": {
+            "worst_ns": 3.31e-05,
+            "pin": "a_data[0]",
+            "violating_pins": 0
+          }
+        },
+        "ram_read": {
+          "pins": 2112,
+          "setup": {
+            "worst_ns": 0.6005995,
+            "pin": "weights_ram.bank[1].page[1].slice[2].u/rd_out[29]",
+            "violating_pins": 0
+          },
+          "hold": {
+            "worst_ns": 0.2997962,
+            "pin": "activation_ram.scale_ram/rd_out[107]",
+            "violating_pins": 0
+          }
+        },
+        "ram_write": {
+          "pins": 2112,
+          "setup": {
+            "worst_ns": 2.806519,
+            "pin": "activation_ram.scale_ram/wd_in[192]",
+            "violating_pins": 0
+          },
+          "hold": {
+            "worst_ns": 3.31e-05,
+            "pin": "activation_ram.slice[0].code_ram/wd_in[0]",
+            "violating_pins": 0
+          }
+        },
+        "ram_address": {
+          "pins": 599,
+          "setup": {
+            "worst_ns": 1.5105586,
+            "pin": "activation_ram.scale_ram/addr_in[0]",
+            "violating_pins": 0
+          },
+          "hold": {
+            "worst_ns": 0.100184,
+            "pin": "weights_ram.bank[0].sc[0].u/addr_in[7]",
+            "violating_pins": 0
+          }
+        },
+        "ram_we": {
+          "pins": 61,
+          "setup": {
+            "worst_ns": 2.0268072,
+            "pin": "activation_ram.scale_ram/we_in",
+            "violating_pins": 0
+          },
+          "hold": {
+            "worst_ns": 0.2159215,
+            "pin": "weights_ram.bank[1].page[0].slice[0].u/we_in",
+            "violating_pins": 0
+          }
+        },
+        "ram_ce": {
+          "pins": 61,
+          "setup": {
+            "worst_ns": 2.0779845,
+            "pin": "weights_ram.bank[0].page[0].slice[0].u/ce_in",
+            "violating_pins": 0
+          },
+          "hold": {
+            "worst_ns": 0.0721793,
+            "pin": "activation_ram.scale_ram/ce_in",
+            "violating_pins": 0
+          }
+        },
+        "dff_d": {
+          "pins": 6474,
+          "setup": {
+            "worst_ns": 0.4583072,
+            "pin": "_155979_/D",
+            "violating_pins": 0
+          },
+          "hold": {
+            "worst_ns": 0.0621577,
+            "pin": "_156032_/D",
+            "violating_pins": 0
+          }
+        },
+        "outputs": {
+          "pins": 383,
+          "setup": {
+            "worst_ns": 2.1127788,
+            "pin": "w_ready",
+            "violating_pins": 0
+          },
+          "hold": {
+            "worst_ns": 0.0250557,
+            "pin": "out_row[0]",
+            "violating_pins": 0
+          }
+        }
+      },
+      "ram_by_type": {
+        "fakeram45_128x256": {
+          "ram_read": {
+            "pins": 256,
+            "setup": {
+              "worst_ns": 2.7354354,
+              "pin": "activation_ram.scale_ram/rd_out[235]",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.2997962,
+              "pin": "activation_ram.scale_ram/rd_out[107]",
+              "violating_pins": 0
+            }
+          },
+          "ram_write": {
+            "pins": 256,
+            "setup": {
+              "worst_ns": 2.806519,
+              "pin": "activation_ram.scale_ram/wd_in[192]",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 3.76e-05,
+              "pin": "activation_ram.scale_ram/wd_in[0]",
+              "violating_pins": 0
+            }
+          },
+          "ram_address": {
+            "pins": 7,
+            "setup": {
+              "worst_ns": 1.5105586,
+              "pin": "activation_ram.scale_ram/addr_in[0]",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.3126576,
+              "pin": "activation_ram.scale_ram/addr_in[3]",
+              "violating_pins": 0
+            }
+          },
+          "ram_we": {
+            "pins": 1,
+            "setup": {
+              "worst_ns": 2.0268072,
+              "pin": "activation_ram.scale_ram/we_in",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.4331625,
+              "pin": "activation_ram.scale_ram/we_in",
+              "violating_pins": 0
+            }
+          },
+          "ram_ce": {
+            "pins": 1,
+            "setup": {
+              "worst_ns": 2.469307,
+              "pin": "activation_ram.scale_ram/ce_in",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.0721793,
+              "pin": "activation_ram.scale_ram/ce_in",
+              "violating_pins": 0
+            }
+          }
+        },
+        "fakeram45_1024x32": {
+          "ram_read": {
+            "pins": 1792,
+            "setup": {
+              "worst_ns": 0.6005995,
+              "pin": "weights_ram.bank[1].page[1].slice[2].u/rd_out[29]",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.454419,
+              "pin": "activation_ram.slice[24].code_ram/rd_out[0]",
+              "violating_pins": 0
+            }
+          },
+          "ram_write": {
+            "pins": 1792,
+            "setup": {
+              "worst_ns": 2.806519,
+              "pin": "activation_ram.slice[24].code_ram/wd_in[0]",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 3.31e-05,
+              "pin": "activation_ram.slice[0].code_ram/wd_in[0]",
+              "violating_pins": 0
+            }
+          },
+          "ram_address": {
+            "pins": 560,
+            "setup": {
+              "worst_ns": 1.5105586,
+              "pin": "activation_ram.slice[0].code_ram/addr_in[3]",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.1753124,
+              "pin": "weights_ram.bank[0].page[0].slice[0].u/addr_in[8]",
+              "violating_pins": 0
+            }
+          },
+          "ram_we": {
+            "pins": 56,
+            "setup": {
+              "worst_ns": 2.0268072,
+              "pin": "activation_ram.slice[0].code_ram/we_in",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.2159215,
+              "pin": "weights_ram.bank[1].page[0].slice[0].u/we_in",
+              "violating_pins": 0
+            }
+          },
+          "ram_ce": {
+            "pins": 56,
+            "setup": {
+              "worst_ns": 2.0779845,
+              "pin": "weights_ram.bank[0].page[0].slice[0].u/ce_in",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.1129148,
+              "pin": "weights_ram.bank[0].page[0].slice[0].u/ce_in",
+              "violating_pins": 0
+            }
+          }
+        },
+        "fakeram45_256x16": {
+          "ram_read": {
+            "pins": 64,
+            "setup": {
+              "worst_ns": 2.7603442,
+              "pin": "weights_ram.bank[1].sc[1].u/rd_out[14]",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.3104086,
+              "pin": "weights_ram.bank[1].sc[1].u/rd_out[3]",
+              "violating_pins": 0
+            }
+          },
+          "ram_write": {
+            "pins": 64,
+            "setup": {
+              "worst_ns": 3.4499519,
+              "pin": "weights_ram.bank[0].sc[0].u/wd_in[10]",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 4.61e-05,
+              "pin": "weights_ram.bank[0].sc[0].u/wd_in[0]",
+              "violating_pins": 0
+            }
+          },
+          "ram_address": {
+            "pins": 32,
+            "setup": {
+              "worst_ns": 1.8214865,
+              "pin": "weights_ram.bank[0].sc[0].u/addr_in[0]",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.100184,
+              "pin": "weights_ram.bank[0].sc[0].u/addr_in[7]",
+              "violating_pins": 0
+            }
+          },
+          "ram_we": {
+            "pins": 4,
+            "setup": {
+              "worst_ns": 2.062837,
+              "pin": "weights_ram.bank[0].sc[0].u/we_in",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.2159215,
+              "pin": "weights_ram.bank[1].sc[0].u/we_in",
+              "violating_pins": 0
+            }
+          },
+          "ram_ce": {
+            "pins": 4,
+            "setup": {
+              "worst_ns": 2.1893527,
+              "pin": "weights_ram.bank[0].sc[1].u/ce_in",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 0.0781456,
+              "pin": "weights_ram.bank[0].sc[0].u/ce_in",
+              "violating_pins": 0
+            }
+          }
+        }
+      },
+      "passes_screen": false
+    },
+    {
+      "period_ns": 1.0,
+      "setup": {
+        "slack_ns": -2.5416927,
+        "met": false,
+        "start": "_156108_/Q",
+        "end": "_155979_/D",
+        "endpoints": 9690,
+        "violating_endpoints": 7699,
+        "endpoint_tns_ns": -3039.913585
+      },
+      "hold": {
+        "slack_ns": 3.31e-05,
+        "met": true,
+        "start": "a_data[0]",
+        "end": "activation_ram.slice[0].code_ram/wd_in[0]",
+        "endpoints": 9690,
+        "violating_endpoints": 0,
+        "endpoint_tns_ns": 0
+      },
+      "tns_ns": -3039.9228516,
+      "slew_report_empty": false,
+      "slew_violating_pins": 134,
+      "slew_violating_nets": 14,
+      "slew_nets": [
+        {
+          "net": "activation_ram.wr",
+          "driver": "_080280_/Z",
+          "cell": "BUF_X1",
+          "limit_fF": 60.6537,
+          "load_fF": 214.302384,
+          "pins": 43,
+          "worst": {
+            "pin": "activation_ram.scale_ram/we_in",
+            "limit_ns": 0.227,
+            "actual_ns": 0.7377596,
+            "slack_ns": -0.5107596
+          }
+        },
+        {
+          "net": "_006519_",
+          "driver": "_153292_/ZN",
+          "cell": "NAND2_X1",
+          "limit_fF": 59.3567,
+          "load_fF": 183.422477,
+          "pins": 33,
+          "worst": {
+            "pin": "activation_ram.slice[0].code_ram/ce_in",
+            "limit_ns": 0.227,
+            "actual_ns": 0.6369355,
+            "slack_ns": -0.4099355
+          }
+        },
+        {
+          "net": "activation_ram.addr[3]",
+          "driver": "_154802_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154802_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4354181,
+            "slack_ns": -0.2368831
+          }
+        },
+        {
+          "net": "activation_ram.addr[4]",
+          "driver": "_154803_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154803_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4354181,
+            "slack_ns": -0.2368831
+          }
+        },
+        {
+          "net": "activation_ram.addr[5]",
+          "driver": "_154804_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154804_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4354181,
+            "slack_ns": -0.2368831
+          }
+        },
+        {
+          "net": "activation_ram.addr[6]",
+          "driver": "_154805_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154805_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4354181,
+            "slack_ns": -0.2368831
+          }
+        },
+        {
+          "net": "activation_ram.addr[7]",
+          "driver": "_154806_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154806_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4354181,
+            "slack_ns": -0.2368831
+          }
+        },
+        {
+          "net": "activation_ram.addr[9]",
+          "driver": "_154808_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154808_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4351877,
+            "slack_ns": -0.2366527
+          }
+        },
+        {
+          "net": "activation_ram.addr[8]",
+          "driver": "_154807_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 189.309478,
+          "pins": 1,
+          "worst": {
+            "pin": "_154807_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4351876,
+            "slack_ns": -0.2366526
+          }
+        },
+        {
+          "net": "activation_ram.addr[0]",
+          "driver": "_154799_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 183.422477,
+          "pins": 1,
+          "worst": {
+            "pin": "_154799_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4219781,
+            "slack_ns": -0.2234432
+          }
+        },
+        {
+          "net": "activation_ram.addr[1]",
+          "driver": "_154800_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 183.422477,
+          "pins": 1,
+          "worst": {
+            "pin": "_154800_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4219781,
+            "slack_ns": -0.2234432
+          }
+        },
+        {
+          "net": "activation_ram.addr[2]",
+          "driver": "_154801_/Z",
+          "cell": "MUX2_X1",
+          "limit_fF": 60.5011,
+          "load_fF": 183.422477,
+          "pins": 1,
+          "worst": {
+            "pin": "_154801_/Z",
+            "limit_ns": 0.198535,
+            "actual_ns": 0.4219781,
+            "slack_ns": -0.2234432
+          }
+        },
+        {
+          "net": "weights_ram.bank[0].wr",
+          "driver": "_153285_/Z",
+          "cell": "BUF_X1",
+          "limit_fF": 60.6537,
+          "load_fF": 102.718953,
+          "pins": 24,
+          "worst": {
+            "pin": "weights_ram.bank[0].page[0].slice[0].u/we_in",
+            "limit_ns": 0.227,
+            "actual_ns": 0.3556325,
+            "slack_ns": -0.1286325
+          }
+        },
+        {
+          "net": "weights_ram.bank[1].wr",
+          "driver": "_153274_/Z",
+          "cell": "BUF_X1",
+          "limit_fF": 60.6537,
+          "load_fF": 102.718953,
+          "pins": 24,
+          "worst": {
+            "pin": "weights_ram.bank[1].page[0].slice[0].u/we_in",
+            "limit_ns": 0.227,
+            "actual_ns": 0.3556325,
+            "slack_ns": -0.1286325
+          }
+        }
+      ],
+      "max_capacitance": {
+        "checked": 89943,
+        "unconnected": 0,
+        "violations": 41,
+        "drivers": [
+          {
+            "net": "activation_ram.wr",
+            "driver": "_080280_/Z",
+            "cell": "BUF_X1",
+            "limit_fF": 60.6537,
+            "load_fF": 214.302384
+          },
+          {
+            "net": "weights_ram.bank[1].wr",
+            "driver": "_153274_/Z",
+            "cell": "BUF_X1",
+            "limit_fF": 60.6537,
+            "load_fF": 102.718953
+          },
+          {
+            "net": "weights_ram.bank[0].wr",
+            "driver": "_153285_/Z",
+            "cell": "BUF_X1",
+            "limit_fF": 60.6537,
+            "load_fF": 102.718953
+          },
+          {
+            "net": "weights_ram.bank[1].addr[0]",
+            "driver": "_153536_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[1].addr[1]",
+            "driver": "_153537_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[1].addr[2]",
+            "driver": "_153538_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[1].addr[3]",
+            "driver": "_153539_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[4]",
+            "driver": "_153540_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[5]",
+            "driver": "_153541_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[6]",
+            "driver": "_153542_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[7]",
+            "driver": "_153543_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[8]",
+            "driver": "_153544_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[1].addr[9]",
+            "driver": "_153545_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[0]",
+            "driver": "_153546_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[0].addr[1]",
+            "driver": "_153547_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[0].addr[2]",
+            "driver": "_153548_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 65.682478
+          },
+          {
+            "net": "weights_ram.bank[0].addr[3]",
+            "driver": "_153549_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[4]",
+            "driver": "_153550_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[5]",
+            "driver": "_153551_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[6]",
+            "driver": "_153552_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[7]",
+            "driver": "_153553_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[8]",
+            "driver": "_153554_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "weights_ram.bank[0].addr[9]",
+            "driver": "_153555_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 77.456474
+          },
+          {
+            "net": "activation_ram.addr[0]",
+            "driver": "_154799_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 183.422477
+          },
+          {
+            "net": "activation_ram.addr[1]",
+            "driver": "_154800_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 183.422477
+          },
+          {
+            "net": "activation_ram.addr[2]",
+            "driver": "_154801_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 183.422477
+          },
+          {
+            "net": "activation_ram.addr[3]",
+            "driver": "_154802_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[4]",
+            "driver": "_154803_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[5]",
+            "driver": "_154804_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[6]",
+            "driver": "_154805_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[7]",
+            "driver": "_154806_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[8]",
+            "driver": "_154807_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "activation_ram.addr[9]",
+            "driver": "_154808_/Z",
+            "cell": "MUX2_X1",
+            "limit_fF": 60.5011,
+            "load_fF": 189.309478
+          },
+          {
+            "net": "_017667_",
+            "driver": "_092025_/ZN",
+            "cell": "NOR4_X1",
+            "limit_fF": 10.4713,
+            "load_fF": 15.7967
+          },
+          {
+            "net": "_050168_",
+            "driver": "_126537_/ZN",
+            "cell": "NOR4_X1",
+            "limit_fF": 10.4713,
+            "load_fF": 15.7967
+          },
+          {
+            "net": "_073195_",
+            "driver": "_152604_/ZN",
+            "cell": "NOR3_X1",
+            "limit_fF": 16.0217,
+            "load_fF": 18.185909
+          },
+          {
+            "net": "_006527_",
+            "driver": "_153278_/ZN",
+            "cell": "NOR3_X1",
+            "limit_fF": 16.0217,
+            "load_fF": 16.146466
+          },
+          {
+            "net": "_006525_",
+            "driver": "_153280_/ZN",
+            "cell": "NOR3_X1",
+            "limit_fF": 16.0217,
+            "load_fF": 16.146466
+          },
+          {
+            "net": "_006523_",
+            "driver": "_153289_/ZN",
+            "cell": "NOR3_X1",
+            "limit_fF": 16.0217,
+            "load_fF": 16.146466
+          },
+          {
+            "net": "_006521_",
+            "driver": "_153291_/ZN",
+            "cell": "NOR3_X1",
+            "limit_fF": 16.0217,
+            "load_fF": 16.146466
+          },
+          {
+            "net": "_006519_",
+            "driver": "_153292_/ZN",
+            "cell": "NAND2_X1",
+            "limit_fF": 59.3567,
+            "load_fF": 183.422477
+          }
+        ]
+      },
+      "min_period": {
+        "pin": "activation_ram.scale_ram/clk",
+        "required_ns": 0.293,
+        "slack_ns": 0.707,
+        "met": true
+      },
+      "min_pulse_width_report": null,
+      "diagnostics": [
+        "Warning: There are 2117 unconstrained endpoints."
+      ],
+      "dynamic_unconstrained": 0,
+      "macro_transition_audit": {
+        "limit_ns": 0.227,
+        "signals": {
+          "ram_read": {
+            "checked": 2112,
+            "worst_pin": "activation_ram.slice[20].code_ram/rd_out[0]",
+            "worst_ns": 0.0104626,
+            "over_default": 0,
+            "absent_from_native_violations": 0
+          },
+          "ram_write": {
+            "checked": 2112,
+            "worst_pin": "activation_ram.scale_ram/wd_in[0]",
+            "worst_ns": 0.075,
+            "over_default": 0,
+            "absent_from_native_violations": 0
+          },
+          "ram_address": {
+            "checked": 599,
+            "worst_pin": "activation_ram.scale_ram/addr_in[0]",
+            "worst_ns": 0.6531272,
+            "over_default": 595,
+            "absent_from_native_violations": 595
+          },
+          "ram_we": {
+            "checked": 61,
+            "worst_pin": "activation_ram.scale_ram/we_in",
+            "worst_ns": 0.7377596,
+            "over_default": 61,
+            "absent_from_native_violations": 0
+          },
+          "ram_ce": {
+            "checked": 61,
+            "worst_pin": "activation_ram.slice[0].code_ram/ce_in",
+            "worst_ns": 0.6369354,
+            "over_default": 32,
+            "absent_from_native_violations": 0
+          }
+        }
+      },
+      "by_pin_group": {
+        "inputs": {
+          "pins": 1661,
+          "setup": {
+            "worst_ns": -1.4894412,
+            "pin": "a_count[2]",
+            "violating_pins": 540
+          },
+          "hold": {
+            "worst_ns": 3.31e-05,
+            "pin": "a_data[0]",
+            "violating_pins": 0
+          }
+        },
+        "ram_read": {
+          "pins": 2112,
+          "setup": {
+            "worst_ns": -2.3993996,
+            "pin": "weights_ram.bank[1].page[1].slice[2].u/rd_out[29]",
+            "violating_pins": 2112
+          },
+          "hold": {
+            "worst_ns": 0.2997962,
+            "pin": "activation_ram.scale_ram/rd_out[107]",
+            "violating_pins": 0
+          }
+        },
+        "ram_write": {
+          "pins": 2112,
+          "setup": {
+            "worst_ns": -0.193481,
+            "pin": "activation_ram.scale_ram/wd_in[192]",
+            "violating_pins": 1120
+          },
+          "hold": {
+            "worst_ns": 3.31e-05,
+            "pin": "activation_ram.slice[0].code_ram/wd_in[0]",
+            "violating_pins": 0
+          }
+        },
+        "ram_address": {
+          "pins": 599,
+          "setup": {
+            "worst_ns": -1.4894413,
+            "pin": "activation_ram.scale_ram/addr_in[0]",
+            "violating_pins": 599
+          },
+          "hold": {
+            "worst_ns": 0.100184,
+            "pin": "weights_ram.bank[0].sc[0].u/addr_in[7]",
+            "violating_pins": 0
+          }
+        },
+        "ram_we": {
+          "pins": 61,
+          "setup": {
+            "worst_ns": -0.9731929,
+            "pin": "activation_ram.scale_ram/we_in",
+            "violating_pins": 61
+          },
+          "hold": {
+            "worst_ns": 0.2159215,
+            "pin": "weights_ram.bank[1].page[0].slice[0].u/we_in",
+            "violating_pins": 0
+          }
+        },
+        "ram_ce": {
+          "pins": 61,
+          "setup": {
+            "worst_ns": -0.9220155,
+            "pin": "weights_ram.bank[0].page[0].slice[0].u/ce_in",
+            "violating_pins": 61
+          },
+          "hold": {
+            "worst_ns": 0.0721793,
+            "pin": "activation_ram.scale_ram/ce_in",
+            "violating_pins": 0
+          }
+        },
+        "dff_d": {
+          "pins": 6474,
+          "setup": {
+            "worst_ns": -2.5416926,
+            "pin": "_155979_/D",
+            "violating_pins": 5853
+          },
+          "hold": {
+            "worst_ns": 0.0621577,
+            "pin": "_156032_/D",
+            "violating_pins": 0
+          }
+        },
+        "outputs": {
+          "pins": 383,
+          "setup": {
+            "worst_ns": -0.8872209,
+            "pin": "w_ready",
+            "violating_pins": 5
+          },
+          "hold": {
+            "worst_ns": 0.0250557,
+            "pin": "out_row[0]",
+            "violating_pins": 0
+          }
+        }
+      },
+      "ram_by_type": {
+        "fakeram45_128x256": {
+          "ram_read": {
+            "pins": 256,
+            "setup": {
+              "worst_ns": -0.2645647,
+              "pin": "activation_ram.scale_ram/rd_out[235]",
+              "violating_pins": 256
+            },
+            "hold": {
+              "worst_ns": 0.2997962,
+              "pin": "activation_ram.scale_ram/rd_out[107]",
+              "violating_pins": 0
+            }
+          },
+          "ram_write": {
+            "pins": 256,
+            "setup": {
+              "worst_ns": -0.193481,
+              "pin": "activation_ram.scale_ram/wd_in[192]",
+              "violating_pins": 224
+            },
+            "hold": {
+              "worst_ns": 3.76e-05,
+              "pin": "activation_ram.scale_ram/wd_in[0]",
+              "violating_pins": 0
+            }
+          },
+          "ram_address": {
+            "pins": 7,
+            "setup": {
+              "worst_ns": -1.4894413,
+              "pin": "activation_ram.scale_ram/addr_in[0]",
+              "violating_pins": 7
+            },
+            "hold": {
+              "worst_ns": 0.3126576,
+              "pin": "activation_ram.scale_ram/addr_in[3]",
+              "violating_pins": 0
+            }
+          },
+          "ram_we": {
+            "pins": 1,
+            "setup": {
+              "worst_ns": -0.9731929,
+              "pin": "activation_ram.scale_ram/we_in",
+              "violating_pins": 1
+            },
+            "hold": {
+              "worst_ns": 0.4331625,
+              "pin": "activation_ram.scale_ram/we_in",
+              "violating_pins": 0
+            }
+          },
+          "ram_ce": {
+            "pins": 1,
+            "setup": {
+              "worst_ns": -0.5306929,
+              "pin": "activation_ram.scale_ram/ce_in",
+              "violating_pins": 1
+            },
+            "hold": {
+              "worst_ns": 0.0721793,
+              "pin": "activation_ram.scale_ram/ce_in",
+              "violating_pins": 0
+            }
+          }
+        },
+        "fakeram45_1024x32": {
+          "ram_read": {
+            "pins": 1792,
+            "setup": {
+              "worst_ns": -2.3993996,
+              "pin": "weights_ram.bank[1].page[1].slice[2].u/rd_out[29]",
+              "violating_pins": 1792
+            },
+            "hold": {
+              "worst_ns": 0.454419,
+              "pin": "activation_ram.slice[24].code_ram/rd_out[0]",
+              "violating_pins": 0
+            }
+          },
+          "ram_write": {
+            "pins": 1792,
+            "setup": {
+              "worst_ns": -0.193481,
+              "pin": "activation_ram.slice[24].code_ram/wd_in[0]",
+              "violating_pins": 896
+            },
+            "hold": {
+              "worst_ns": 3.31e-05,
+              "pin": "activation_ram.slice[0].code_ram/wd_in[0]",
+              "violating_pins": 0
+            }
+          },
+          "ram_address": {
+            "pins": 560,
+            "setup": {
+              "worst_ns": -1.4894413,
+              "pin": "activation_ram.slice[0].code_ram/addr_in[3]",
+              "violating_pins": 560
+            },
+            "hold": {
+              "worst_ns": 0.1753124,
+              "pin": "weights_ram.bank[0].page[0].slice[0].u/addr_in[8]",
+              "violating_pins": 0
+            }
+          },
+          "ram_we": {
+            "pins": 56,
+            "setup": {
+              "worst_ns": -0.9731929,
+              "pin": "activation_ram.slice[0].code_ram/we_in",
+              "violating_pins": 56
+            },
+            "hold": {
+              "worst_ns": 0.2159215,
+              "pin": "weights_ram.bank[1].page[0].slice[0].u/we_in",
+              "violating_pins": 0
+            }
+          },
+          "ram_ce": {
+            "pins": 56,
+            "setup": {
+              "worst_ns": -0.9220155,
+              "pin": "weights_ram.bank[0].page[0].slice[0].u/ce_in",
+              "violating_pins": 56
+            },
+            "hold": {
+              "worst_ns": 0.1129148,
+              "pin": "weights_ram.bank[0].page[0].slice[0].u/ce_in",
+              "violating_pins": 0
+            }
+          }
+        },
+        "fakeram45_256x16": {
+          "ram_read": {
+            "pins": 64,
+            "setup": {
+              "worst_ns": -0.2396566,
+              "pin": "weights_ram.bank[1].sc[1].u/rd_out[14]",
+              "violating_pins": 64
+            },
+            "hold": {
+              "worst_ns": 0.3104086,
+              "pin": "weights_ram.bank[1].sc[1].u/rd_out[3]",
+              "violating_pins": 0
+            }
+          },
+          "ram_write": {
+            "pins": 64,
+            "setup": {
+              "worst_ns": 0.449952,
+              "pin": "weights_ram.bank[0].sc[0].u/wd_in[10]",
+              "violating_pins": 0
+            },
+            "hold": {
+              "worst_ns": 4.61e-05,
+              "pin": "weights_ram.bank[0].sc[0].u/wd_in[0]",
+              "violating_pins": 0
+            }
+          },
+          "ram_address": {
+            "pins": 32,
+            "setup": {
+              "worst_ns": -1.1785134,
+              "pin": "weights_ram.bank[0].sc[0].u/addr_in[0]",
+              "violating_pins": 32
+            },
+            "hold": {
+              "worst_ns": 0.100184,
+              "pin": "weights_ram.bank[0].sc[0].u/addr_in[7]",
+              "violating_pins": 0
+            }
+          },
+          "ram_we": {
+            "pins": 4,
+            "setup": {
+              "worst_ns": -0.9371629,
+              "pin": "weights_ram.bank[0].sc[0].u/we_in",
+              "violating_pins": 4
+            },
+            "hold": {
+              "worst_ns": 0.2159215,
+              "pin": "weights_ram.bank[1].sc[0].u/we_in",
+              "violating_pins": 0
+            }
+          },
+          "ram_ce": {
+            "pins": 4,
+            "setup": {
+              "worst_ns": -0.8106471,
+              "pin": "weights_ram.bank[0].sc[1].u/ce_in",
+              "violating_pins": 4
+            },
+            "hold": {
+              "worst_ns": 0.0781456,
+              "pin": "weights_ram.bank[0].sc[0].u/ce_in",
+              "violating_pins": 0
+            }
+          }
+        }
+      },
+      "passes_screen": false
+    }
+  ],
+  "production_sram": false,
+  "signoff": false
+}

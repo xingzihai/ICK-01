@@ -1,0 +1,8 @@
+{
+  "model": "qwen3-06",
+  "bits": 6,
+  "packages": 29,
+  "matrix_count": 197,
+  "norm_count": 113,
+  "payload_bytes": 456431616
+}

@@ -1,0 +1,256 @@
+{
+  "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+  "sha256": {
+    "rtl/ick_weight_multicast.sv": "ca090a0fc21372dceaf9997e3d3eb26ed24f78bc82474761f025ee822810cde6",
+    "formal/multicast_properties.sv": "b1b3681625036fb1dd4b03dfb43c799cc5078c118dc661d240cfe43edab2a81c",
+    "tools/multicast_formal.py": "21f482a9b84abde0a1cd4cdbb8522a5437a9bf226efd0966f5d38e270c87406a"
+  },
+  "safety": {
+    "method": "Yosys SAT temporal induction",
+    "induction_length": 1,
+    "base_case": "pass",
+    "induction_step": "pass",
+    "unbounded_safety": true,
+    "enabled": "after a synchronous active-low reset",
+    "input_assumptions": [],
+    "invariants": [
+      "reset_ok",
+      "fault_ok",
+      "delivery_ok",
+      "order_ok",
+      "payload_ok",
+      "stall_ok",
+      "progress_ok"
+    ],
+    "payload_bits": 190,
+    "recipients": 32,
+    "group_width": 8,
+    "conditional_progress": "Without reset, at most four busy cycles with all eight ready bits high suffice to retire an accepted beat.",
+    "limits": [
+      "No unconditional progress when a recipient stalls indefinitely.",
+      "No cross-beat route, tile framing, checksum or store verification."
+    ]
+  },
+  "sat_witness": {
+    "method": "independent SAT existence query",
+    "steps": 16,
+    "reachable": true,
+    "fields": [
+      "rst_n",
+      "s_valid",
+      "s_dest",
+      "s_seq",
+      "m_ready",
+      "s_ready",
+      "fault",
+      "m_group",
+      "m_valid",
+      "m_seq"
+    ],
+    "constraints": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null,
+        null,
+        0,
+        null
+      ],
+      [
+        1,
+        1,
+        4294967295,
+        41,
+        255,
+        1,
+        0,
+        null,
+        0,
+        null
+      ],
+      [
+        1,
+        1,
+        2147483648,
+        42,
+        85,
+        0,
+        0,
+        0,
+        255,
+        41
+      ],
+      [
+        1,
+        1,
+        2147483648,
+        42,
+        255,
+        0,
+        0,
+        0,
+        170,
+        41
+      ],
+      [
+        1,
+        1,
+        2147483648,
+        42,
+        255,
+        0,
+        0,
+        1,
+        255,
+        41
+      ],
+      [
+        1,
+        1,
+        2147483648,
+        42,
+        0,
+        0,
+        0,
+        2,
+        255,
+        41
+      ],
+      [
+        1,
+        1,
+        2147483648,
+        42,
+        255,
+        0,
+        0,
+        2,
+        255,
+        41
+      ],
+      [
+        1,
+        1,
+        2147483648,
+        42,
+        255,
+        1,
+        0,
+        3,
+        255,
+        41
+      ],
+      [
+        1,
+        1,
+        0,
+        43,
+        128,
+        1,
+        0,
+        3,
+        128,
+        42
+      ],
+      [
+        1,
+        1,
+        268445696,
+        44,
+        255,
+        0,
+        1,
+        null,
+        0,
+        null
+      ],
+      [
+        1,
+        1,
+        268445696,
+        44,
+        255,
+        0,
+        1,
+        null,
+        0,
+        null
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null,
+        null,
+        0,
+        null
+      ],
+      [
+        1,
+        1,
+        268445696,
+        44,
+        255,
+        1,
+        0,
+        null,
+        0,
+        null
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        1,
+        40,
+        44
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null,
+        null,
+        0,
+        null
+      ],
+      [
+        1,
+        1,
+        1,
+        45,
+        255,
+        1,
+        0,
+        null,
+        0,
+        null
+      ]
+    ],
+    "null_values": "unconstrained",
+    "events": [
+      "32 recipients",
+      "partial group stall",
+      "complete group stall",
+      "same-cycle replacement",
+      "only lane 31",
+      "sticky zero-mask fault",
+      "sparse route skipping group 0",
+      "reset while partially delivered"
+    ]
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "schema": 1,
+  "sources": {
+    "rtl/ick_dot_scale.sv": "cc71f45c59877ab271c807f25f44ea86cbd9aba16c5fc2b1a9cf4f50c7f893eb",
+    "rtl/ick_fmul.sv": "e0ccd3dfe1ccf0d5d31d20ecb5ac51553eb8ede61e6625a41bac0bd9123a1953",
+    "rtl/ick_fadd.sv": "efc74c581ee8d3413ebe55cbdddc6e288a99b2a84d524825fc2e2835d537fdb4",
+    "rtl/ick_reduce.sv": "192f5e0507a62702fcee16832e0a27a3efed02cfa8ded65558ce5ac7cfe30240",
+    "rtl/ick_pipe_reduce.sv": "27a8667999e323fab6ea8cb62b3c656a0ac7466c06c46dd25ad710b6b57a2dd3",
+    "tests/pipe_reduce_tb.sv": "0cca5b29ae5da5ce67102af009de2a7b9eba78b56d40a75cd9064345b29d0e7f",
+    "tests/pipe_reduce_ops.sv": "c3975bf7bfc113016a63a5ad121dd43aed0d49476b32307d05ce7c05b49f714d",
+    "tests/pipe_reduce_add_proof.sv": "7dcccf3e85f9013916679563f7cf60acda431b1a2d8ac210aa927c9a25f34312",
+    "tests/pipe_reduce_schedule.sv": "425a578d937f04431da19bc9f79e256d4f78e902df9ca9927aa893fb8cdd6482",
+    "tools/pipe_reduce.py": "68ad574f58da7ed6907ed0917f14aec2df862cd643d7cb72069b372d8325fbff",
+    "configs/sg13g2.json": "7557b39f8db7b1f4b2688b7b453ef81b9d8d3288e7f4c9bac54aca94086ecff7",
+    "tools/pe_synth.py": "2b221542d8807c674a617d3de35bb489396b9b750a9528915f33c39e4365afb4"
+  },
+  "pdk_commit": "e73adb4045731ddec21634146d536380057f6a26",
+  "scope": "ideal clock, SG13G2 standard cells, no placement or wire parasitics",
+  "clock_uncertainty_setup_hold_ns": [
+    0.2,
+    0.06
+  ],
+  "output_load_fF": 25,
+  "input_max_min_ns": [
+    2.0,
+    0.4
+  ],
+  "output_max_min_ns": [
+    1.0,
+    -0.06
+  ],
+  "adder_proof": {
+    "reference": "ick_fadd",
+    "cut_count": 4,
+    "full_rate_equivalence": true
+  },
+  "schedule_proof": {
+    "inductive": true,
+    "after_synchronous_reset": true,
+    "unconstrained_commit_data": true,
+    "witness_row_valid": true
+  },
+  "operators": {
+    "by_category": {
+      "edge_pairs": 3136,
+      "exponent_gap": 39780,
+      "cancellation": 3060,
+      "all_positive_finite_fp16": 31743,
+      "random": 50000
+    },
+    "vectors_per_operator": 127719,
+    "vector_sha256": "286ef7771c52e2320c237e0a827325f1199fa1db79dc897e12263a79d07e24b8",
+    "rtl_implementations": 2
+  },
+  "old": {
+    "stages": [
+      1,
+      1,
+      1
+    ],
+    "lane0_write": 3,
+    "row_valid": 6,
+    "min_group_spacing": 5,
+    "area_um2": 118289.2032,
+    "cells": 9784,
+    "registers": 472,
+    "by_cell": {
+      "sg13g2_a21o_1": 180,
+      "sg13g2_a21oi_1": 745,
+      "sg13g2_a21oi_2": 5,
+      "sg13g2_a221oi_1": 11,
+      "sg13g2_a22oi_1": 352,
+      "sg13g2_and2_1": 256,
+      "sg13g2_and3_1": 30,
+      "sg13g2_and4_1": 205,
+      "sg13g2_buf_1": 558,
+      "sg13g2_buf_2": 4,
+      "sg13g2_buf_4": 5,
+      "sg13g2_buf_8": 2,
+      "sg13g2_dfrbpq_1": 472,
+      "sg13g2_inv_1": 353,
+      "sg13g2_mux2_1": 487,
+      "sg13g2_mux4_1": 70,
+      "sg13g2_nand2_1": 927,
+      "sg13g2_nand2b_1": 544,
+      "sg13g2_nand3_1": 191,
+      "sg13g2_nand3b_1": 9,
+      "sg13g2_nand4_1": 79,
+      "sg13g2_nor2_1": 817,
+      "sg13g2_nor2_2": 1,
+      "sg13g2_nor2b_1": 367,
+      "sg13g2_nor2b_2": 1,
+      "sg13g2_nor3_1": 190,
+      "sg13g2_nor4_1": 53,
+      "sg13g2_nor4_2": 13,
+      "sg13g2_o21ai_1": 875,
+      "sg13g2_or2_1": 110,
+      "sg13g2_or2_2": 1,
+      "sg13g2_or3_1": 73,
+      "sg13g2_or4_1": 13,
+      "sg13g2_tiehi": 472,
+      "sg13g2_tielo": 3,
+      "sg13g2_xnor2_1": 900,
+      "sg13g2_xor2_1": 410
+    },
+    "sta": {
+      "typ_10": {
+        "transition_violations": 0,
+        "hold": {
+          "start": "acc[2][1]",
+          "end": "row_data[65]",
+          "slack_ns": 0.10902
+        },
+        "setup": {
+          "start": "sums[0]",
+          "end": "scaled1[28]",
+          "slack_ns": -5.24348
+        }
+      },
+      "slow_10": {
+        "transition_violations": 0,
+        "hold": {
+          "start": "acc[2][1]",
+          "end": "row_data[65]",
+          "slack_ns": 0.24759
+        },
+        "setup": {
+          "start": "sums[0]",
+          "end": "scaled1[28]",
+          "slack_ns": -13.72433
+        }
+      },
+      "fast_10": {
+        "transition_violations": 0,
+        "hold": {
+          "start": "acc[3][4]",
+          "end": "row_data[100]",
+          "slack_ns": 0.03564
+        },
+        "setup": {
+          "start": "sums[0]",
+          "end": "scaled1[28]",
+          "slack_ns": -0.13511
+        }
+      },
+      "slow_6": {
+        "transition_violations": 0,
+        "hold": {
+          "start": "acc[2][1]",
+          "end": "row_data[65]",
+          "slack_ns": 0.24759
+        },
+        "setup": {
+          "start": "sums[0]",
+          "end": "scaled1[28]",
+          "slack_ns": -17.72433
+        }
+      }
+    },
+    "netlist_sha256": "bc0c37b8b64a4a7286ce81cfa03190dd0b8c77476418ee31527b7bf5cd72d5af",
+    "rtl_trace": {
+      "groups": 2068,
+      "rows": 54,
+      "errors": 881,
+      "negative_zero": 32,
+      "stalls": 2948,
+      "resets": 21,
+      "close_groups": 737,
+      "nominal_groups": 717,
+      "cycles": 17331,
+      "trace_sha256": "3a5911b61b5bfa84c0e46872cd9a0fa90222d9798784d73895c42776f4469f39"
+    }
+  },
+  "new": {
+    "stages": [
+      5,
+      5,
+      5
+    ],
+    "lane0_write": 15,
+    "row_valid": 18,
+    "min_group_spacing": 5,
+    "area_um2": 195140.421,
+    "cells": 13725,
+    "registers": 1520,
+    "by_cell": {
+      "sg13g2_a21o_1": 331,
+      "sg13g2_a21o_2": 1,
+      "sg13g2_a21oi_1": 900,
+      "sg13g2_a21oi_2": 7,
+      "sg13g2_a221oi_1": 9,
+      "sg13g2_a22oi_1": 339,
+      "sg13g2_and2_1": 344,
+      "sg13g2_and3_1": 50,
+      "sg13g2_and4_1": 211,
+      "sg13g2_buf_1": 774,
+      "sg13g2_buf_2": 3,
+      "sg13g2_buf_4": 1,
+      "sg13g2_buf_8": 2,
+      "sg13g2_dfrbpq_1": 1520,
+      "sg13g2_inv_1": 420,
+      "sg13g2_mux2_1": 967,
+      "sg13g2_mux4_1": 44,
+      "sg13g2_nand2_1": 1095,
+      "sg13g2_nand2b_1": 474,
+      "sg13g2_nand3_1": 259,
+      "sg13g2_nand3b_1": 17,
+      "sg13g2_nand4_1": 103,
+      "sg13g2_nor2_1": 951,
+      "sg13g2_nor2_2": 1,
+      "sg13g2_nor2b_1": 386,
+      "sg13g2_nor3_1": 216,
+      "sg13g2_nor4_1": 44,
+      "sg13g2_o21ai_1": 1526,
+      "sg13g2_or2_1": 111,
+      "sg13g2_or3_1": 105,
+      "sg13g2_or4_1": 7,
+      "sg13g2_tiehi": 1524,
+      "sg13g2_tielo": 7,
+      "sg13g2_xnor2_1": 632,
+      "sg13g2_xor2_1": 344
+    },
+    "sta": {
+      "typ_10": {
+        "transition_violations": 0,
+        "hold": {
+          "start": "acc[1][2]",
+          "end": "row_data[34]",
+          "slack_ns": 0.10887
+        },
+        "setup": {
+          "start": "add.aligned[27]",
+          "end": "add.sum[27]",
+          "slack_ns": 4.21897
+        }
+      },
+      "slow_10": {
+        "transition_violations": 0,
+        "hold": {
+          "start": "acc[1][2]",
+          "end": "row_data[34]",
+          "slack_ns": 0.24746
+        },
+        "setup": {
+          "start": "add.aligned[27]",
+          "end": "add.sum[27]",
+          "slack_ns": 1.01616
+        }
+      },
+      "fast_10": {
+        "transition_violations": 0,
+        "hold": {
+          "start": "acc[1][2]",
+          "end": "row_data[34]",
+          "slack_ns": 0.03553
+        },
+        "setup": {
+          "start": "add.aligned[27]",
+          "end": "add.sum[27]",
+          "slack_ns": 6.08212
+        }
+      },
+      "slow_6": {
+        "transition_violations": 0,
+        "hold": {
+          "start": "acc[1][2]",
+          "end": "row_data[34]",
+          "slack_ns": 0.24746
+        },
+        "setup": {
+          "start": "add.aligned[27]",
+          "end": "add.sum[27]",
+          "slack_ns": -2.98384
+        }
+      }
+    },
+    "netlist_sha256": "f0e97e3662d4b8564c5097f816ba558b5616a395b290ace3f0f531c8666ee5e4",
+    "rtl_trace": {
+      "groups": 2068,
+      "rows": 54,
+      "errors": 845,
+      "negative_zero": 32,
+      "stalls": 2948,
+      "resets": 21,
+      "close_groups": 737,
+      "nominal_groups": 717,
+      "cycles": 17331,
+      "trace_sha256": "88b7516c21f12fe8fe4da478ff19fd45c88f3589c0bec857efa35a450ebb6b87"
+    },
+    "gate_trace": {
+      "groups": 276,
+      "rows": 6,
+      "errors": 175,
+      "negative_zero": 32,
+      "stalls": 408,
+      "resets": 21,
+      "close_groups": 102,
+      "nominal_groups": 102,
+      "cycles": 2277,
+      "trace_sha256": "1ba5aab16008e0eda0d431e2f0c8aee77898c3c4ce8bb118959e667eef07be42"
+    }
+  }
+}

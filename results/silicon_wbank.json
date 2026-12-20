@@ -1,0 +1,350 @@
+{
+  "schema": 1,
+  "sources": {
+    "constraints/silicon_wbank.tcl": "af6fca3e488c965722e085e5ec3230b06670680c069dfa4e1933e200ed918184",
+    "rtl/ick_silicon_wbank.sv": "5c55a6396763d8d018ceb2bd9569f0ec439a7a246babcaf16eafe50eb118806f",
+    "configs/sg13g2.json": "7557b39f8db7b1f4b2688b7b453ef81b9d8d3288e7f4c9bac54aca94086ecff7",
+    "tools/silicon_wbank.py": "a796e2ae57dad3973dd5d5d41ba9c5ebb43ec85e64da9e088f7cc81e186bd9e7",
+    "tools/silicon_bank.py": "49520f9bbf31bb4376abef3297daf7ac44b9c186e9775d25ea72f276c8ce6b7b",
+    "tests/silicon_bank_tb.sv": "7215ce572dd672b417177c43b84a5cc10c9ef313cfd2f6097bfc3f0b41c91209"
+  },
+  "macro": "RM_IHPSG13_1P_2048x64_c2_bm_bist",
+  "pdk_commit": "e73adb4045731ddec21634146d536380057f6a26",
+  "macro_size_um": [
+    784.48,
+    626.7
+  ],
+  "capacity_bytes": 16384,
+  "rcx": "nominal IHP_rcx_patterns.rules",
+  "limitation": "fast corner mixes logic -40 C and SRAM -55 C. No corner RC, GDS signoff or IR.",
+  "address_space_limit_KiB": 978000,
+  "base": {
+    "area_mm2": 0.5727262464,
+    "die_um": [
+      810.24,
+      706.86
+    ],
+    "cell_area_um2": 509901,
+    "openroad_version": "v2.0-17598-ga008522d8",
+    "cts_buffers": 31,
+    "hold_buffers": 280,
+    "cell_counts": {
+      "sg13g2_and2_1": 5,
+      "sg13g2_nor2b_1": 1,
+      "sg13g2_dfrbpq_1": 208,
+      "sg13g2_tiehi": 209,
+      "sg13g2_tielo": 144,
+      "sg13g2_buf_16": 5,
+      "sg13g2_buf_8": 27,
+      "sg13g2_inv_2": 1,
+      "sg13g2_dlygate4sd3_1": 280,
+      "sg13g2_buf_2": 2,
+      "RM_IHPSG13_1P_2048x64_c2_bm_bist": 1
+    },
+    "wire_um": 25457,
+    "vias": 3303,
+    "drt_violations": 0,
+    "antenna_violations": 0,
+    "macro_pg": {
+      "VDD!": {
+        "port_count": 68,
+        "min_via_arrays": 1,
+        "via_arrays": 100
+      },
+      "VDDARRAY!": {
+        "port_count": 64,
+        "min_via_arrays": 8,
+        "via_arrays": 512
+      },
+      "VSS!": {
+        "port_count": 68,
+        "min_via_arrays": 9,
+        "via_arrays": 612
+      }
+    },
+    "psm_connected": [
+      "VDD",
+      "VSS"
+    ],
+    "spef_nets": 1087,
+    "warnings": {
+      "RSZ-0065": 2,
+      "DRT-0349": 10
+    },
+    "timing": {
+      "typ": {
+        "period_ns": 10,
+        "voltage_logicC_sramC": [
+          1.2,
+          25,
+          25
+        ],
+        "unconstrained_tied_bist": 142,
+        "unannotated_dummy_outputs": 2,
+        "slew_slack_ns": 0.36845,
+        "cap_slack_fF": 54.32,
+        "pulse_slack_ns": 4.77865,
+        "hold": {
+          "slack_ns": 0.07144,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "_449_/Q",
+          "end": "u_ram/A_ADDR[6]",
+          "men_slack_ns": 0.1283
+        },
+        "setup": {
+          "slack_ns": 4.35285,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "u_ram/A_DOUT[16]",
+          "end": "_394_/D",
+          "men_slack_ns": 8.587
+        }
+      },
+      "slow": {
+        "period_ns": 10,
+        "voltage_logicC_sramC": [
+          1.08,
+          125,
+          125
+        ],
+        "unconstrained_tied_bist": 142,
+        "unannotated_dummy_outputs": 2,
+        "slew_slack_ns": 0.41561,
+        "cap_slack_fF": 54.41,
+        "pulse_slack_ns": 4.58813,
+        "hold": {
+          "slack_ns": -0.1033,
+          "violations": 1,
+          "endpoint_count": 415,
+          "start": "rst_n",
+          "end": "u_ram/A_MEN",
+          "men_slack_ns": -0.1033
+        },
+        "setup": {
+          "slack_ns": 0.64109,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "u_ram/A_DOUT[16]",
+          "end": "_394_/D",
+          "men_slack_ns": 8.441
+        }
+      },
+      "fast": {
+        "period_ns": 10,
+        "voltage_logicC_sramC": [
+          1.32,
+          -40,
+          -55
+        ],
+        "unconstrained_tied_bist": 142,
+        "unannotated_dummy_outputs": 2,
+        "slew_slack_ns": 0.31239,
+        "cap_slack_fF": 54.28,
+        "pulse_slack_ns": 4.87381,
+        "hold": {
+          "slack_ns": 0.03765,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "_449_/Q",
+          "end": "u_ram/A_ADDR[6]",
+          "men_slack_ns": 0.2031
+        },
+        "setup": {
+          "slack_ns": 6.46777,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "u_ram/A_DOUT[16]",
+          "end": "_394_/D",
+          "men_slack_ns": 8.623
+        }
+      }
+    },
+    "sha256": {
+      "routed.v": "bd12b74942afb3efc3e348b840041f0649413039bae0d4a17ab8feb43a49d08e",
+      "routed.def": "71f292077c3db644151274cc6e609e17158fca010fbb7d935508478274ede4c1",
+      "bank.spef": "cda056cfade9e5cd3b0686fa65a28a816cd85df36ea6d386598a8d356620c18a"
+    }
+  },
+  "fixed": {
+    "area_mm2": 0.5727262464,
+    "die_um": [
+      810.24,
+      706.86
+    ],
+    "cell_area_um2": 509917,
+    "openroad_version": "v2.0-17598-ga008522d8",
+    "cts_buffers": 31,
+    "hold_buffers": 280,
+    "cell_counts": {
+      "sg13g2_and2_1": 5,
+      "sg13g2_nor2b_1": 1,
+      "sg13g2_dfrbpq_1": 208,
+      "sg13g2_tiehi": 209,
+      "sg13g2_tielo": 144,
+      "sg13g2_buf_16": 5,
+      "sg13g2_buf_8": 27,
+      "sg13g2_inv_2": 1,
+      "sg13g2_dlygate4sd3_1": 281,
+      "sg13g2_buf_2": 2,
+      "RM_IHPSG13_1P_2048x64_c2_bm_bist": 1
+    },
+    "wire_um": 25470,
+    "vias": 3307,
+    "drt_violations": 0,
+    "antenna_violations": 0,
+    "macro_pg": {
+      "VDD!": {
+        "port_count": 68,
+        "min_via_arrays": 1,
+        "via_arrays": 100
+      },
+      "VDDARRAY!": {
+        "port_count": 64,
+        "min_via_arrays": 8,
+        "via_arrays": 512
+      },
+      "VSS!": {
+        "port_count": 68,
+        "min_via_arrays": 9,
+        "via_arrays": 612
+      }
+    },
+    "psm_connected": [
+      "VDD",
+      "VSS"
+    ],
+    "spef_nets": 1088,
+    "warnings": {
+      "RSZ-0065": 2,
+      "DRT-0349": 10
+    },
+    "timing": {
+      "typ": {
+        "period_ns": 10,
+        "voltage_logicC_sramC": [
+          1.2,
+          25,
+          25
+        ],
+        "unconstrained_tied_bist": 142,
+        "unannotated_dummy_outputs": 2,
+        "slew_slack_ns": 0.36744,
+        "cap_slack_fF": 54.32,
+        "pulse_slack_ns": 4.77865,
+        "hold": {
+          "slack_ns": 0.07302,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "_449_/Q",
+          "end": "u_ram/A_ADDR[6]",
+          "men_slack_ns": 0.5041
+        },
+        "setup": {
+          "slack_ns": 4.35282,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "u_ram/A_DOUT[16]",
+          "end": "_394_/D",
+          "men_slack_ns": 8.2
+        }
+      },
+      "slow": {
+        "period_ns": 10,
+        "voltage_logicC_sramC": [
+          1.08,
+          125,
+          125
+        ],
+        "unconstrained_tied_bist": 142,
+        "unannotated_dummy_outputs": 2,
+        "slew_slack_ns": 0.41401,
+        "cap_slack_fF": 54.41,
+        "pulse_slack_ns": 4.58813,
+        "hold": {
+          "slack_ns": 0.03846,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "wdata[22]",
+          "end": "_476_/D",
+          "men_slack_ns": 0.5157
+        },
+        "setup": {
+          "slack_ns": 0.64106,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "u_ram/A_DOUT[16]",
+          "end": "_394_/D",
+          "men_slack_ns": 7.823
+        }
+      },
+      "fast": {
+        "period_ns": 10,
+        "voltage_logicC_sramC": [
+          1.32,
+          -40,
+          -55
+        ],
+        "unconstrained_tied_bist": 142,
+        "unannotated_dummy_outputs": 2,
+        "slew_slack_ns": 0.3118,
+        "cap_slack_fF": 54.28,
+        "pulse_slack_ns": 4.87381,
+        "hold": {
+          "slack_ns": 0.03856,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "_449_/Q",
+          "end": "u_ram/A_ADDR[6]",
+          "men_slack_ns": 0.4534
+        },
+        "setup": {
+          "slack_ns": 6.46775,
+          "violations": 0,
+          "endpoint_count": 415,
+          "start": "u_ram/A_DOUT[16]",
+          "end": "_394_/D",
+          "men_slack_ns": 8.363
+        }
+      }
+    },
+    "sha256": {
+      "routed.v": "f95c884fbdae7f03d5b77616861c379d4fb0307663083197f7b9d0585ab5921f",
+      "routed.def": "26b38c7801573bbc78be558c1f5cc6c41a11f5e8a524c328e062590876b7f581",
+      "bank.spef": "54f1bcd3c8e196dbfeed15bb76693bb1392d4f3176b82b0652517e84e0e9c26a"
+    },
+    "slow_6ns": {
+      "period_ns": 6,
+      "voltage_logicC_sramC": [
+        1.08,
+        125,
+        125
+      ],
+      "unconstrained_tied_bist": 142,
+      "unannotated_dummy_outputs": 2,
+      "slew_slack_ns": 0.41401,
+      "cap_slack_fF": 54.41,
+      "pulse_slack_ns": 2.58813,
+      "hold": {
+        "slack_ns": 0.03846,
+        "violations": 0,
+        "endpoint_count": 415,
+        "start": "wdata[22]",
+        "end": "_476_/D",
+        "men_slack_ns": 0.5157
+      },
+      "setup": {
+        "slack_ns": -3.35894,
+        "violations": 64,
+        "endpoint_count": 415,
+        "start": "u_ram/A_DOUT[16]",
+        "end": "_394_/D",
+        "men_slack_ns": 3.823
+      }
+    },
+    "simulation": {
+      "rtl": "BANK_OK cycles=8329 writes=2817 reads=4973",
+      "routed": "BANK_OK cycles=8329 writes=2817 reads=4973"
+    }
+  }
+}

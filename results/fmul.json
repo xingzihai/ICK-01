@@ -1,0 +1,36 @@
+{
+  "reference": "numpy.float32 multiply, RNE, canonical NaN 0x7fc00000",
+  "seed": 20261220,
+  "cases": 368932,
+  "mismatches": 0,
+  "groups": {
+    "anchors": 12,
+    "signed_edge_cross": 3364,
+    "all_exponent_pairs": 65536,
+    "subnormal_a": 5888,
+    "subnormal_b": 5888,
+    "ties_low": 8192,
+    "ties_high": 8192,
+    "ties_subnormal": 8192,
+    "sticky_neighbors": 762,
+    "exponent_carry": 762,
+    "uniform_bits": 262144
+  },
+  "subnormal_results": 23830,
+  "negative_zero_results": 16558,
+  "infinity_results": 41109,
+  "nan_results": 3749,
+  "vectors_sha256": "021e2486023bcc614ff7d5685ebbda90485caf02c1fd4fc8c3be926a04f4b718",
+  "rtl_sha256": "e0ccd3dfe1ccf0d5d31d20ecb5ac51553eb8ede61e6625a41bac0bd9123a1953",
+  "synthesis": {
+    "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+    "multiplier_widths": [
+      24,
+      24,
+      48
+    ],
+    "generic_logic_cells": 4610,
+    "longest_topological_path_cells": 63,
+    "check": "passed"
+  }
+}

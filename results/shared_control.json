@@ -1,0 +1,1457 @@
+{
+  "rtl_sha256": "74eab960afce214b2421e5e5a0091f1a6e9982291f9f76117fbb711ff95bcf1c",
+  "lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "macro_sha256": {
+    "fakeram45_1024x32": "713385b60a8e3b0268525b6f5b8ebfcf546f7ff4da2270c13c8b26feb9eb3418",
+    "fakeram45_256x16": "1226b624618d90376b0af26ed788adcfe8e8a57e78e2c10b3583f656f7a039e0",
+    "fakeram45_128x256": "768fff11c01f97f6385b5512cd48bf6891765caa73f1c6bada12f3044b8284a0"
+  },
+  "map_sha256": "cef0bece25197b292366d1482d0a46c9daa63cebacf3c792c5d07be254ddc036",
+  "script_sha256": "12e610754fe0133d7a49a71c520d23ff0c50420f42a7d7cd734796023851e93f",
+  "tcl_sha256": "1c6fdaf77ec691c157639978da352e4c0d06ae986e05d41e0118c4c1086e4fd6",
+  "opensta": "2.0.17",
+  "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+  "corner": "Nangate45 typical 1.10 V 25 C, FakeRAM, ideal clock, default 5K wire load",
+  "scope": "hierarchy-preserving local fanout repair, no extracted RC or A trunk additions",
+  "signoff": false,
+  "cases": [
+    {
+      "relay": 0,
+      "mapped_sha256": "25eab827609600bac8e7a7ab40c4ec67337380a8459dd5f11757b983050ecd5b",
+      "netlist_sha256": "e6400a8fcd035ce9a509cfb1c58f9aaa73425467c3db6728b9e54a5ca2e7ab40",
+      "topology_sha256": "922bbfb4d0c72edd32bf57c18ba3ad0b4ef401c8c0ee86709582ef70dcaf37b0",
+      "matched_after_contracting_new_buffers": true,
+      "fixed_verilog_sha256": "ece0a361d0bcffd632c7fd47b71596af275980430c64f800fd322411d1edd8bc",
+      "before": {
+        "classes": {
+          "activation_trunk": {
+            "nets": 1280,
+            "sink_pins": 15872,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "bus[4]",
+              "driver": "fakeram45_1024x32/rd_out",
+              "fanout": 16,
+              "pin_fF": 61.981744,
+              "with_wire_fF": 71.212221,
+              "max_cap_fF": 500.0
+            }
+          },
+          "clock": {
+            "nets": 1,
+            "sink_pins": 52167,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "clk",
+              "driver": "input/clk",
+              "fanout": 52167,
+              "pin_fF": 55721.48723,
+              "with_wire_fF": 101988.654707,
+              "max_cap_fF": null
+            }
+          },
+          "constant": {
+            "nets": 25,
+            "sink_pins": 42,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "a_fault[3]",
+              "driver": "constant/0",
+              "fanout": 2,
+              "pin_fF": 5.514298,
+              "with_wire_fF": 6.213148,
+              "max_cap_fF": null
+            }
+          },
+          "global_logic": {
+            "nets": 4349,
+            "sink_pins": 9203,
+            "over_pin_only": 33,
+            "over_with_wire": 53,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "out_epoch[14]",
+              "driver": "DFF_X1/Q",
+              "fanout": 66,
+              "pin_fF": 114.15528,
+              "with_wire_fF": 167.735757,
+              "max_cap_fF": 60.73
+            }
+          },
+          "local_logic": {
+            "nets": 678138,
+            "sink_pins": 1574514,
+            "over_pin_only": 16,
+            "over_with_wire": 1296,
+            "worst_load": {
+              "module": "ick_shared_lane",
+              "label": "weights[2]",
+              "driver": "INV_X1/ZN",
+              "fanout": 24,
+              "pin_fF": 55.704568,
+              "with_wire_fF": 72.031045,
+              "max_cap_fF": 60.73
+            }
+          },
+          "macro_address": {
+            "nets": 186,
+            "sink_pins": 2551,
+            "over_pin_only": 122,
+            "over_with_wire": 170,
+            "worst_load": {
+              "module": "ick_activation_store",
+              "label": "addr[3]",
+              "driver": "MUX2_X1/Z",
+              "fanout": 33,
+              "pin_fF": 165.0,
+              "with_wire_fF": 189.309477,
+              "max_cap_fF": 60.5011
+            }
+          },
+          "macro_enable": {
+            "nets": 115,
+            "sink_pins": 667,
+            "over_pin_only": 65,
+            "over_with_wire": 65,
+            "worst_load": {
+              "module": "ick_activation_store",
+              "label": "wr",
+              "driver": "BUF_X4/Z",
+              "fanout": 42,
+              "pin_fF": 188.854331,
+              "with_wire_fF": 221.146808,
+              "max_cap_fF": 242.31
+            }
+          },
+          "macro_write_data": {
+            "nets": 1120,
+            "sink_pins": 1120,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_activation_store",
+              "label": "padded[319]",
+              "driver": "AND2_X1/ZN",
+              "fanout": 1,
+              "pin_fF": 5.0,
+              "with_wire_fF": 5.30974,
+              "max_cap_fF": 60.5774
+            }
+          },
+          "primary_input": {
+            "nets": 3251,
+            "sink_pins": 11507,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "w_data[0]",
+              "driver": "input/w_data",
+              "fanout": 8,
+              "pin_fF": 40.0,
+              "with_wire_fF": 44.022137,
+              "max_cap_fF": null
+            }
+          },
+          "reset": {
+            "nets": 1,
+            "sink_pins": 95,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "rst_n",
+              "driver": "input/rst_n",
+              "fanout": 95,
+              "pin_fF": 145.993569,
+              "with_wire_fF": 225.297046,
+              "max_cap_fF": null
+            }
+          }
+        },
+        "over_pin_only": 236,
+        "over_with_wire": 1584,
+        "activation_trunk": {
+          "data": {
+            "fanout_histogram": {
+              "8": 768,
+              "16": 128,
+              "24": 128
+            },
+            "min_pin_fF": 7.797272,
+            "mean_pin_fF": 26.948292,
+            "max_pin_fF": 61.981744
+          },
+          "scale": {
+            "fanout_histogram": {
+              "16": 192,
+              "24": 64
+            },
+            "min_pin_fF": 14.871712,
+            "mean_pin_fF": 21.091942,
+            "max_pin_fF": 34.428448
+          }
+        },
+        "control": {
+          "rst_n": {
+            "module": "ick_shared_array",
+            "label": "rst_n",
+            "driver": "input/rst_n",
+            "fanout": 95,
+            "pin_fF": 145.993569,
+            "with_wire_fF": 225.297046,
+            "max_cap_fF": null
+          },
+          "out_epoch[0]": {
+            "module": "ick_shared_array",
+            "label": "out_epoch[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 50,
+            "pin_fF": 88.403568,
+            "with_wire_fF": 127.792045,
+            "max_cap_fF": 60.73
+          },
+          "wave_done": {
+            "module": "ick_shared_array",
+            "label": "wave_done",
+            "driver": "INV_X1/ZN",
+            "fanout": 2,
+            "pin_fF": 2.597624,
+            "with_wire_fF": 3.296474,
+            "max_cap_fF": 60.73
+          },
+          "group_commit": {
+            "module": "ick_shared_array",
+            "label": "group_commit",
+            "driver": "AND2_X1/ZN",
+            "fanout": 10,
+            "pin_fF": 13.311338,
+            "with_wire_fF": 17.969525,
+            "max_cap_fF": 60.5774
+          },
+          "advance": {
+            "module": "ick_shared_array",
+            "label": "advance",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 9,
+            "pin_fF": 9.49727,
+            "with_wire_fF": 14.018167,
+            "max_cap_fF": 26.7029
+          },
+          "step": {
+            "module": "ick_shared_array",
+            "label": "step",
+            "driver": "NOR4_X4/ZN",
+            "fanout": 10,
+            "pin_fF": 12.443895,
+            "with_wire_fF": 17.102082,
+            "max_cap_fF": 41.5039
+          },
+          "clk": {
+            "module": "ick_shared_array",
+            "label": "clk",
+            "driver": "input/clk",
+            "fanout": 52167,
+            "pin_fF": 55721.48723,
+            "with_wire_fF": 101988.654707,
+            "max_cap_fF": null
+          },
+          "a_addr[0]": {
+            "module": "ick_shared_array",
+            "label": "a_addr[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 32,
+            "pin_fF": 38.993154,
+            "with_wire_fF": 62.415631,
+            "max_cap_fF": 60.73
+          },
+          "a_read": {
+            "module": "ick_shared_array",
+            "label": "a_read",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 16,
+            "pin_fF": 19.620041,
+            "with_wire_fF": 28.850518,
+            "max_cap_fF": 26.7029
+          },
+          "out_mask[1]": {
+            "module": "ick_shared_array",
+            "label": "out_mask[1]",
+            "driver": "OR3_X1/ZN",
+            "fanout": 41,
+            "pin_fF": 42.432016,
+            "with_wire_fF": 73.837493,
+            "max_cap_fF": 60.5774
+          },
+          "seq_out[0]": {
+            "module": "ick_shared_array",
+            "label": "seq_out[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 25,
+            "pin_fF": 54.844791,
+            "with_wire_fF": 72.058268,
+            "max_cap_fF": 60.73
+          },
+          "run": {
+            "module": "ick_shared_array",
+            "label": "run",
+            "driver": "AND3_X1/ZN",
+            "fanout": 3,
+            "pin_fF": 3.583753,
+            "with_wire_fF": 4.730218,
+            "max_cap_fF": 60.4248
+          }
+        }
+      },
+      "after": {
+        "classes": {
+          "activation_trunk": {
+            "nets": 1280,
+            "sink_pins": 15872,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "bus[4]",
+              "driver": "fakeram45_1024x32/rd_out",
+              "fanout": 16,
+              "pin_fF": 61.981744,
+              "with_wire_fF": 71.212221,
+              "max_cap_fF": 500.0
+            }
+          },
+          "clock": {
+            "nets": 1,
+            "sink_pins": 52167,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "clk",
+              "driver": "input/clk",
+              "fanout": 52167,
+              "pin_fF": 55721.48723,
+              "with_wire_fF": 101988.654707,
+              "max_cap_fF": null
+            }
+          },
+          "constant": {
+            "nets": 25,
+            "sink_pins": 42,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "a_fault[3]",
+              "driver": "constant/0",
+              "fanout": 2,
+              "pin_fF": 5.514298,
+              "with_wire_fF": 6.213148,
+              "max_cap_fF": null
+            }
+          },
+          "global_logic": {
+            "nets": 4613,
+            "sink_pins": 9553,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "a_addr[1]",
+              "driver": "DFF_X1/Q",
+              "fanout": 31,
+              "pin_fF": 36.351267,
+              "with_wire_fF": 58.886744,
+              "max_cap_fF": 60.73
+            }
+          },
+          "local_logic": {
+            "nets": 679925,
+            "sink_pins": 1576505,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_reduce",
+              "label": "811",
+              "driver": "BUF_X4/Z",
+              "fanout": 10,
+              "pin_fF": 34.01892,
+              "with_wire_fF": 38.677107,
+              "max_cap_fF": 242.31
+            }
+          },
+          "macro_address": {
+            "nets": 386,
+            "sink_pins": 2551,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_activation_store",
+              "label": "shared_repair_181_wire",
+              "driver": "BUF_X2/Z",
+              "fanout": 7,
+              "pin_fF": 35.0,
+              "with_wire_fF": 38.30239,
+              "max_cap_fF": 121.155
+            }
+          },
+          "macro_enable": {
+            "nets": 119,
+            "sink_pins": 667,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_activation_store",
+              "label": "wr",
+              "driver": "BUF_X4/Z",
+              "fanout": 42,
+              "pin_fF": 188.854331,
+              "with_wire_fF": 221.146808,
+              "max_cap_fF": 242.31
+            }
+          },
+          "macro_write_data": {
+            "nets": 2944,
+            "sink_pins": 7936,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_weight_store",
+              "label": "shared_repair_544_wire",
+              "driver": "BUF_X2/Z",
+              "fanout": 7,
+              "pin_fF": 35.0,
+              "with_wire_fF": 38.30239,
+              "max_cap_fF": 121.155
+            }
+          },
+          "primary_input": {
+            "nets": 3251,
+            "sink_pins": 6515,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "cmd_epoch[0]",
+              "driver": "input/cmd_epoch",
+              "fanout": 19,
+              "pin_fF": 31.127859,
+              "with_wire_fF": 43.019336,
+              "max_cap_fF": null
+            }
+          },
+          "reset": {
+            "nets": 1,
+            "sink_pins": 9,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "rst_n",
+              "driver": "input/rst_n",
+              "fanout": 9,
+              "pin_fF": 16.012881,
+              "with_wire_fF": 20.533778,
+              "max_cap_fF": null
+            }
+          }
+        },
+        "over_pin_only": 0,
+        "over_with_wire": 0,
+        "activation_trunk": {
+          "data": {
+            "fanout_histogram": {
+              "8": 768,
+              "16": 128,
+              "24": 128
+            },
+            "min_pin_fF": 7.797272,
+            "mean_pin_fF": 26.948292,
+            "max_pin_fF": 61.981744
+          },
+          "scale": {
+            "fanout_histogram": {
+              "16": 192,
+              "24": 64
+            },
+            "min_pin_fF": 14.871712,
+            "mean_pin_fF": 21.091942,
+            "max_pin_fF": 34.428448
+          }
+        },
+        "control": {
+          "wave_done": {
+            "module": "ick_shared_array",
+            "label": "wave_done",
+            "driver": "INV_X1/ZN",
+            "fanout": 2,
+            "pin_fF": 2.597624,
+            "with_wire_fF": 3.296474,
+            "max_cap_fF": 60.73
+          },
+          "group_commit": {
+            "module": "ick_shared_array",
+            "label": "group_commit",
+            "driver": "AND2_X1/ZN",
+            "fanout": 10,
+            "pin_fF": 13.311338,
+            "with_wire_fF": 17.969525,
+            "max_cap_fF": 60.5774
+          },
+          "advance": {
+            "module": "ick_shared_array",
+            "label": "advance",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 9,
+            "pin_fF": 9.49727,
+            "with_wire_fF": 14.018167,
+            "max_cap_fF": 26.7029
+          },
+          "step": {
+            "module": "ick_shared_array",
+            "label": "step",
+            "driver": "NOR4_X4/ZN",
+            "fanout": 10,
+            "pin_fF": 12.443895,
+            "with_wire_fF": 17.102082,
+            "max_cap_fF": 41.5039
+          },
+          "clk": {
+            "module": "ick_shared_array",
+            "label": "clk",
+            "driver": "input/clk",
+            "fanout": 52167,
+            "pin_fF": 55721.48723,
+            "with_wire_fF": 101988.654707,
+            "max_cap_fF": null
+          },
+          "a_addr[0]": {
+            "module": "ick_shared_array",
+            "label": "a_addr[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 9,
+            "pin_fF": 12.397914,
+            "with_wire_fF": 16.918811,
+            "max_cap_fF": 60.73
+          },
+          "a_read": {
+            "module": "ick_shared_array",
+            "label": "a_read",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 9,
+            "pin_fF": 13.681189,
+            "with_wire_fF": 18.202086,
+            "max_cap_fF": 26.7029
+          },
+          "run": {
+            "module": "ick_shared_array",
+            "label": "run",
+            "driver": "AND3_X1/ZN",
+            "fanout": 3,
+            "pin_fF": 3.583753,
+            "with_wire_fF": 4.730218,
+            "max_cap_fF": 60.4248
+          },
+          "seq_out[0]": {
+            "module": "ick_shared_array",
+            "label": "seq_out[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 3,
+            "pin_fF": 4.503193,
+            "with_wire_fF": 5.649658,
+            "max_cap_fF": 60.73
+          },
+          "rst_n": {
+            "module": "ick_shared_array",
+            "label": "rst_n",
+            "driver": "input/rst_n",
+            "fanout": 9,
+            "pin_fF": 16.012881,
+            "with_wire_fF": 20.533778,
+            "max_cap_fF": null
+          },
+          "out_epoch[0]": {
+            "module": "ick_shared_array",
+            "label": "out_epoch[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 6,
+            "pin_fF": 12.794045,
+            "with_wire_fF": 15.425916,
+            "max_cap_fF": 60.73
+          },
+          "out_mask[1]": {
+            "module": "ick_shared_array",
+            "label": "out_mask[1]",
+            "driver": "OR3_X1/ZN",
+            "fanout": 5,
+            "pin_fF": 11.014836,
+            "with_wire_fF": 13.128078,
+            "max_cap_fF": 60.5774
+          }
+        }
+      },
+      "repair": {
+        "buffer": "BUF_X2",
+        "cells": 4079,
+        "by_class": {
+          "local_logic": 1552,
+          "primary_data_hold": 1824,
+          "macro_enable": 69,
+          "macro_address": 370,
+          "reset": 9,
+          "global_logic": 255
+        },
+        "area_um2": 4340.056
+      },
+      "fixed_json_sha256": "77cbbe40fadd79a0a7bb6a915779ec6a9cb0ecb1679226c444a03725b73b6706",
+      "timing": {
+        "period_ns": 4.0,
+        "setup_ns": 0.4989125,
+        "hold_ns": 0.0260295,
+        "paths": {
+          "all": {
+            "max": {
+              "slack_ns": 0.4989125,
+              "start": "cluster[0].lane/hi/reduce/_2668_",
+              "end": "cluster[0].lane/hi/reduce/_2754_"
+            },
+            "min": {
+              "slack_ns": 0.0260295,
+              "start": "_3643_",
+              "end": "failed[0]"
+            }
+          },
+          "rst_n": {
+            "max": {
+              "slack_ns": 1.841867,
+              "start": "rst_n",
+              "end": "group_commit"
+            },
+            "min": {
+              "slack_ns": 0.107831,
+              "start": "rst_n",
+              "end": "a_ready"
+            }
+          },
+          "advance": {
+            "max": null,
+            "min": null
+          },
+          "step": {
+            "max": {
+              "slack_ns": 2.0230947,
+              "start": "rst_n",
+              "end": "cluster[0].lane/hi/_16649_"
+            },
+            "min": {
+              "slack_ns": 0.2200889,
+              "start": "control/_279_",
+              "end": "cluster[2].lane/hi/_16116_"
+            }
+          },
+          "wave_done": {
+            "max": {
+              "slack_ns": 1.841867,
+              "start": "rst_n",
+              "end": "group_commit"
+            },
+            "min": {
+              "slack_ns": 0.1469238,
+              "start": "_3636_",
+              "end": "group_commit"
+            }
+          },
+          "run": {
+            "max": {
+              "slack_ns": 1.841867,
+              "start": "rst_n",
+              "end": "group_commit"
+            },
+            "min": {
+              "slack_ns": 0.117164,
+              "start": "_3642_",
+              "end": "out_valid[0]"
+            }
+          },
+          "w_read": {
+            "max": {
+              "slack_ns": 2.0273809,
+              "start": "rst_n",
+              "end": "cluster[5].lane/store/bank[1].page[0].slice[0].u"
+            },
+            "min": {
+              "slack_ns": 0.2409248,
+              "start": "control/_278_",
+              "end": "cluster[2].lane/store/_3558_"
+            }
+          },
+          "a_read": {
+            "max": {
+              "slack_ns": 1.8679463,
+              "start": "rst_n",
+              "end": "activations/scale_ram"
+            },
+            "min": {
+              "slack_ns": 0.1642258,
+              "start": "control/_278_",
+              "end": "activations/scale_ram"
+            }
+          }
+        },
+        "ignored_constant_endpoints": 7946,
+        "dynamic_unconstrained": 0,
+        "native_slew_violating_pins": 0,
+        "ram_pins_checked": 18889,
+        "ram_slew_limit_ns": 0.227,
+        "worst_ram_pin": "activations/scale_ram/we_in",
+        "worst_ram_slew_ns": 0.1939752,
+        "ram_over_slew": 0,
+        "passes_screen": true
+      }
+    },
+    {
+      "relay": 1,
+      "mapped_sha256": "1913df9c7a3536b228e39c65649f0f91a84ed392116d63840e05f3601cc45ae4",
+      "netlist_sha256": "3b0b2a79e1e7f5502d94e6d4f2bad46e5fd91691845c4fe974a0adb23d3ee394",
+      "topology_sha256": "e93d4368b777fe01f26ba7fd33df32b099732b72f86f1fe31c4da8170f91498e",
+      "matched_after_contracting_new_buffers": true,
+      "fixed_verilog_sha256": "47358f1828106d6a1e995932442ab5634551a5504f371485305cdea468b645e8",
+      "before": {
+        "classes": {
+          "activation_trunk": {
+            "nets": 1280,
+            "sink_pins": 10240,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "bus[0]",
+              "driver": "fakeram45_1024x32/rd_out",
+              "fanout": 8,
+              "pin_fF": 7.5582,
+              "with_wire_fF": 11.580337,
+              "max_cap_fF": 500.0
+            }
+          },
+          "clock": {
+            "nets": 1,
+            "sink_pins": 62420,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "clk",
+              "driver": "input/clk",
+              "fanout": 62420,
+              "pin_fF": 65458.279439,
+              "with_wire_fF": 120819.857916,
+              "max_cap_fF": null
+            }
+          },
+          "constant": {
+            "nets": 25,
+            "sink_pins": 42,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "a_fault[3]",
+              "driver": "constant/0",
+              "fanout": 2,
+              "pin_fF": 5.514298,
+              "with_wire_fF": 6.213148,
+              "max_cap_fF": null
+            }
+          },
+          "global_logic": {
+            "nets": 4029,
+            "sink_pins": 8589,
+            "over_pin_only": 33,
+            "over_with_wire": 51,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "out_epoch[14]",
+              "driver": "DFF_X1/Q",
+              "fanout": 66,
+              "pin_fF": 110.908188,
+              "with_wire_fF": 164.488665,
+              "max_cap_fF": 60.73
+            }
+          },
+          "local_logic": {
+            "nets": 700002,
+            "sink_pins": 1622626,
+            "over_pin_only": 16,
+            "over_with_wire": 1304,
+            "worst_load": {
+              "module": "ick_shared_lane",
+              "label": "weights[2]",
+              "driver": "INV_X1/ZN",
+              "fanout": 24,
+              "pin_fF": 55.704568,
+              "with_wire_fF": 72.031045,
+              "max_cap_fF": 60.73
+            }
+          },
+          "macro_address": {
+            "nets": 186,
+            "sink_pins": 2551,
+            "over_pin_only": 122,
+            "over_with_wire": 170,
+            "worst_load": {
+              "module": "ick_activation_store",
+              "label": "addr[3]",
+              "driver": "MUX2_X1/Z",
+              "fanout": 33,
+              "pin_fF": 165.0,
+              "with_wire_fF": 189.309477,
+              "max_cap_fF": 60.5011
+            }
+          },
+          "macro_enable": {
+            "nets": 115,
+            "sink_pins": 667,
+            "over_pin_only": 65,
+            "over_with_wire": 65,
+            "worst_load": {
+              "module": "ick_activation_store",
+              "label": "wr",
+              "driver": "BUF_X4/Z",
+              "fanout": 42,
+              "pin_fF": 188.854331,
+              "with_wire_fF": 221.146808,
+              "max_cap_fF": 242.31
+            }
+          },
+          "macro_write_data": {
+            "nets": 1120,
+            "sink_pins": 1120,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_activation_store",
+              "label": "padded[319]",
+              "driver": "AND2_X1/ZN",
+              "fanout": 1,
+              "pin_fF": 5.0,
+              "with_wire_fF": 5.30974,
+              "max_cap_fF": 60.5774
+            }
+          },
+          "primary_input": {
+            "nets": 3251,
+            "sink_pins": 11508,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "w_data[0]",
+              "driver": "input/w_data",
+              "fanout": 8,
+              "pin_fF": 40.0,
+              "with_wire_fF": 44.022137,
+              "max_cap_fF": null
+            }
+          },
+          "reset": {
+            "nets": 1,
+            "sink_pins": 65,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "rst_n",
+              "driver": "input/rst_n",
+              "fanout": 65,
+              "pin_fF": 108.198797,
+              "with_wire_fF": 160.892274,
+              "max_cap_fF": null
+            }
+          }
+        },
+        "over_pin_only": 236,
+        "over_with_wire": 1590,
+        "activation_trunk": {
+          "data": {
+            "fanout_histogram": {
+              "8": 1024
+            },
+            "min_pin_fF": 7.5582,
+            "mean_pin_fF": 7.5582,
+            "max_pin_fF": 7.5582
+          },
+          "scale": {
+            "fanout_histogram": {
+              "8": 256
+            },
+            "min_pin_fF": 7.5582,
+            "mean_pin_fF": 7.5582,
+            "max_pin_fF": 7.5582
+          }
+        },
+        "control": {
+          "rst_n": {
+            "module": "ick_shared_array",
+            "label": "rst_n",
+            "driver": "input/rst_n",
+            "fanout": 65,
+            "pin_fF": 108.198797,
+            "with_wire_fF": 160.892274,
+            "max_cap_fF": null
+          },
+          "out_epoch[0]": {
+            "module": "ick_shared_array",
+            "label": "out_epoch[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 50,
+            "pin_fF": 87.750956,
+            "with_wire_fF": 127.139433,
+            "max_cap_fF": 60.73
+          },
+          "wave_done": {
+            "module": "ick_shared_array",
+            "label": "wave_done",
+            "driver": "INV_X1/ZN",
+            "fanout": 2,
+            "pin_fF": 2.532386,
+            "with_wire_fF": 3.231236,
+            "max_cap_fF": 60.73
+          },
+          "group_commit": {
+            "module": "ick_shared_array",
+            "label": "group_commit",
+            "driver": "AND2_X1/ZN",
+            "fanout": 10,
+            "pin_fF": 13.266933,
+            "with_wire_fF": 17.92512,
+            "max_cap_fF": 60.5774
+          },
+          "w_read": {
+            "module": "ick_shared_array",
+            "label": "w_read",
+            "driver": "INV_X1/ZN",
+            "fanout": 8,
+            "pin_fF": 7.79704,
+            "with_wire_fF": 11.819177,
+            "max_cap_fF": 60.73
+          },
+          "advance": {
+            "module": "ick_shared_array",
+            "label": "advance",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 10,
+            "pin_fF": 11.161469,
+            "with_wire_fF": 15.819656,
+            "max_cap_fF": 26.7029
+          },
+          "step": {
+            "module": "ick_shared_array",
+            "label": "step",
+            "driver": "NOR4_X4/ZN",
+            "fanout": 10,
+            "pin_fF": 12.443895,
+            "with_wire_fF": 17.102082,
+            "max_cap_fF": 41.5039
+          },
+          "clk": {
+            "module": "ick_shared_array",
+            "label": "clk",
+            "driver": "input/clk",
+            "fanout": 62420,
+            "pin_fF": 65458.279439,
+            "with_wire_fF": 120819.857916,
+            "max_cap_fF": null
+          },
+          "a_addr[0]": {
+            "module": "ick_shared_array",
+            "label": "a_addr[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 8,
+            "pin_fF": 9.741866,
+            "with_wire_fF": 13.764003,
+            "max_cap_fF": 60.73
+          },
+          "a_read": {
+            "module": "ick_shared_array",
+            "label": "a_read",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 8,
+            "pin_fF": 11.823001,
+            "with_wire_fF": 15.845138,
+            "max_cap_fF": 26.7029
+          },
+          "out_mask[1]": {
+            "module": "ick_shared_array",
+            "label": "out_mask[1]",
+            "driver": "NAND4_X1/ZN",
+            "fanout": 41,
+            "pin_fF": 42.432016,
+            "with_wire_fF": 73.837493,
+            "max_cap_fF": 55.9998
+          },
+          "seq_out[0]": {
+            "module": "ick_shared_array",
+            "label": "seq_out[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 25,
+            "pin_fF": 54.846436,
+            "with_wire_fF": 72.059913,
+            "max_cap_fF": 60.73
+          },
+          "w_addr[0]": {
+            "module": "ick_shared_array",
+            "label": "w_addr[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 26,
+            "pin_fF": 31.140838,
+            "with_wire_fF": 49.241315,
+            "max_cap_fF": 60.73
+          },
+          "run": {
+            "module": "ick_shared_array",
+            "label": "run",
+            "driver": "AND3_X1/ZN",
+            "fanout": 3,
+            "pin_fF": 3.583753,
+            "with_wire_fF": 4.730218,
+            "max_cap_fF": 60.4248
+          }
+        }
+      },
+      "after": {
+        "classes": {
+          "activation_trunk": {
+            "nets": 1280,
+            "sink_pins": 10240,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "bus[0]",
+              "driver": "fakeram45_1024x32/rd_out",
+              "fanout": 8,
+              "pin_fF": 7.5582,
+              "with_wire_fF": 11.580337,
+              "max_cap_fF": 500.0
+            }
+          },
+          "clock": {
+            "nets": 1,
+            "sink_pins": 62420,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "clk",
+              "driver": "input/clk",
+              "fanout": 62420,
+              "pin_fF": 65458.279439,
+              "with_wire_fF": 120819.857916,
+              "max_cap_fF": null
+            }
+          },
+          "constant": {
+            "nets": 25,
+            "sink_pins": 42,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "a_fault[3]",
+              "driver": "constant/0",
+              "fanout": 2,
+              "pin_fF": 5.514298,
+              "with_wire_fF": 6.213148,
+              "max_cap_fF": null
+            }
+          },
+          "global_logic": {
+            "nets": 4288,
+            "sink_pins": 8904,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "6041",
+              "driver": "BUF_X8/Z",
+              "fanout": 10,
+              "pin_fF": 124.10827,
+              "with_wire_fF": 128.766457,
+              "max_cap_fF": 484.009
+            }
+          },
+          "local_logic": {
+            "nets": 701797,
+            "sink_pins": 1624625,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_reduce",
+              "label": "775",
+              "driver": "BUF_X4/Z",
+              "fanout": 10,
+              "pin_fF": 34.01892,
+              "with_wire_fF": 38.677107,
+              "max_cap_fF": 242.31
+            }
+          },
+          "macro_address": {
+            "nets": 386,
+            "sink_pins": 2551,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_activation_store",
+              "label": "shared_repair_181_wire",
+              "driver": "BUF_X2/Z",
+              "fanout": 7,
+              "pin_fF": 35.0,
+              "with_wire_fF": 38.30239,
+              "max_cap_fF": 121.155
+            }
+          },
+          "macro_enable": {
+            "nets": 119,
+            "sink_pins": 667,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_activation_store",
+              "label": "wr",
+              "driver": "BUF_X4/Z",
+              "fanout": 42,
+              "pin_fF": 188.854331,
+              "with_wire_fF": 221.146808,
+              "max_cap_fF": 242.31
+            }
+          },
+          "macro_write_data": {
+            "nets": 2944,
+            "sink_pins": 7936,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_weight_store",
+              "label": "shared_repair_540_wire",
+              "driver": "BUF_X2/Z",
+              "fanout": 7,
+              "pin_fF": 35.0,
+              "with_wire_fF": 38.30239,
+              "max_cap_fF": 121.155
+            }
+          },
+          "primary_input": {
+            "nets": 3251,
+            "sink_pins": 6516,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "cmd_epoch[0]",
+              "driver": "input/cmd_epoch",
+              "fanout": 19,
+              "pin_fF": 30.473602,
+              "with_wire_fF": 42.365079,
+              "max_cap_fF": null
+            }
+          },
+          "reset": {
+            "nets": 1,
+            "sink_pins": 9,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_shared_array",
+              "label": "rst_n",
+              "driver": "input/rst_n",
+              "fanout": 9,
+              "pin_fF": 16.012881,
+              "with_wire_fF": 20.533778,
+              "max_cap_fF": null
+            }
+          }
+        },
+        "over_pin_only": 0,
+        "over_with_wire": 0,
+        "activation_trunk": {
+          "data": {
+            "fanout_histogram": {
+              "8": 1024
+            },
+            "min_pin_fF": 7.5582,
+            "mean_pin_fF": 7.5582,
+            "max_pin_fF": 7.5582
+          },
+          "scale": {
+            "fanout_histogram": {
+              "8": 256
+            },
+            "min_pin_fF": 7.5582,
+            "mean_pin_fF": 7.5582,
+            "max_pin_fF": 7.5582
+          }
+        },
+        "control": {
+          "wave_done": {
+            "module": "ick_shared_array",
+            "label": "wave_done",
+            "driver": "INV_X1/ZN",
+            "fanout": 2,
+            "pin_fF": 2.532386,
+            "with_wire_fF": 3.231236,
+            "max_cap_fF": 60.73
+          },
+          "group_commit": {
+            "module": "ick_shared_array",
+            "label": "group_commit",
+            "driver": "AND2_X1/ZN",
+            "fanout": 10,
+            "pin_fF": 13.266933,
+            "with_wire_fF": 17.92512,
+            "max_cap_fF": 60.5774
+          },
+          "w_read": {
+            "module": "ick_shared_array",
+            "label": "w_read",
+            "driver": "INV_X1/ZN",
+            "fanout": 8,
+            "pin_fF": 7.79704,
+            "with_wire_fF": 11.819177,
+            "max_cap_fF": 60.73
+          },
+          "advance": {
+            "module": "ick_shared_array",
+            "label": "advance",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 10,
+            "pin_fF": 11.161469,
+            "with_wire_fF": 15.819656,
+            "max_cap_fF": 26.7029
+          },
+          "step": {
+            "module": "ick_shared_array",
+            "label": "step",
+            "driver": "NOR4_X4/ZN",
+            "fanout": 10,
+            "pin_fF": 12.443895,
+            "with_wire_fF": 17.102082,
+            "max_cap_fF": 41.5039
+          },
+          "clk": {
+            "module": "ick_shared_array",
+            "label": "clk",
+            "driver": "input/clk",
+            "fanout": 62420,
+            "pin_fF": 65458.279439,
+            "with_wire_fF": 120819.857916,
+            "max_cap_fF": null
+          },
+          "a_addr[0]": {
+            "module": "ick_shared_array",
+            "label": "a_addr[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 8,
+            "pin_fF": 9.741866,
+            "with_wire_fF": 13.764003,
+            "max_cap_fF": 60.73
+          },
+          "a_read": {
+            "module": "ick_shared_array",
+            "label": "a_read",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 8,
+            "pin_fF": 11.823001,
+            "with_wire_fF": 15.845138,
+            "max_cap_fF": 26.7029
+          },
+          "w_addr[0]": {
+            "module": "ick_shared_array",
+            "label": "w_addr[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 26,
+            "pin_fF": 31.140838,
+            "with_wire_fF": 49.241315,
+            "max_cap_fF": 60.73
+          },
+          "run": {
+            "module": "ick_shared_array",
+            "label": "run",
+            "driver": "AND3_X1/ZN",
+            "fanout": 3,
+            "pin_fF": 3.583753,
+            "with_wire_fF": 4.730218,
+            "max_cap_fF": 60.4248
+          },
+          "seq_out[0]": {
+            "module": "ick_shared_array",
+            "label": "seq_out[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 3,
+            "pin_fF": 4.504838,
+            "with_wire_fF": 5.651303,
+            "max_cap_fF": 60.73
+          },
+          "rst_n": {
+            "module": "ick_shared_array",
+            "label": "rst_n",
+            "driver": "input/rst_n",
+            "fanout": 9,
+            "pin_fF": 16.012881,
+            "with_wire_fF": 20.533778,
+            "max_cap_fF": null
+          },
+          "out_epoch[0]": {
+            "module": "ick_shared_array",
+            "label": "out_epoch[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 6,
+            "pin_fF": 12.794045,
+            "with_wire_fF": 15.425916,
+            "max_cap_fF": 60.73
+          },
+          "out_mask[1]": {
+            "module": "ick_shared_array",
+            "label": "out_mask[1]",
+            "driver": "NAND4_X1/ZN",
+            "fanout": 5,
+            "pin_fF": 11.014836,
+            "with_wire_fF": 13.128078,
+            "max_cap_fF": 55.9998
+          }
+        }
+      },
+      "repair": {
+        "buffer": "BUF_X2",
+        "cells": 4082,
+        "by_class": {
+          "local_logic": 1560,
+          "primary_data_hold": 1824,
+          "macro_enable": 69,
+          "macro_address": 370,
+          "reset": 9,
+          "global_logic": 250
+        },
+        "area_um2": 4343.248
+      },
+      "fixed_json_sha256": "c79df49b35b850dd26cc64b2a91d60e4bacc57705331de2248c7cd4b3b2e485f",
+      "timing": {
+        "period_ns": 4.0,
+        "setup_ns": 0.4989125,
+        "hold_ns": 0.0251031,
+        "paths": {
+          "all": {
+            "max": {
+              "slack_ns": 0.4989125,
+              "start": "cluster[0].lane/hi/reduce/_2668_",
+              "end": "cluster[0].lane/hi/reduce/_2754_"
+            },
+            "min": {
+              "slack_ns": 0.0251031,
+              "start": "_2965_",
+              "end": "out_tile[0]"
+            }
+          },
+          "rst_n": {
+            "max": {
+              "slack_ns": 1.7855382,
+              "start": "rst_n",
+              "end": "group_commit"
+            },
+            "min": {
+              "slack_ns": 0.1116705,
+              "start": "rst_n",
+              "end": "a_ready"
+            }
+          },
+          "advance": {
+            "max": {
+              "slack_ns": 1.9859406,
+              "start": "rst_n",
+              "end": "cluster[0].lane/_4746_"
+            },
+            "min": {
+              "slack_ns": 0.3128384,
+              "start": "control/_340_",
+              "end": "cluster[2].lane/_5946_"
+            }
+          },
+          "step": {
+            "max": {
+              "slack_ns": 1.9471703,
+              "start": "rst_n",
+              "end": "cluster[0].lane/hi/_16713_"
+            },
+            "min": {
+              "slack_ns": 0.2071402,
+              "start": "control/_340_",
+              "end": "cluster[2].lane/hi/_16749_"
+            }
+          },
+          "wave_done": {
+            "max": {
+              "slack_ns": 1.7855382,
+              "start": "rst_n",
+              "end": "group_commit"
+            },
+            "min": {
+              "slack_ns": 0.1473122,
+              "start": "_2918_",
+              "end": "group_commit"
+            }
+          },
+          "run": {
+            "max": {
+              "slack_ns": 1.7855382,
+              "start": "rst_n",
+              "end": "group_commit"
+            },
+            "min": {
+              "slack_ns": 0.1169624,
+              "start": "_2924_",
+              "end": "out_valid[0]"
+            }
+          },
+          "w_read": {
+            "max": {
+              "slack_ns": 1.9790161,
+              "start": "rst_n",
+              "end": "cluster[0].lane/store/bank[1].page[0].slice[0].u"
+            },
+            "min": {
+              "slack_ns": 0.2018576,
+              "start": "control/_314_",
+              "end": "cluster[2].lane/store/_3558_"
+            }
+          },
+          "a_read": {
+            "max": {
+              "slack_ns": 1.8361757,
+              "start": "rst_n",
+              "end": "activations/scale_ram"
+            },
+            "min": {
+              "slack_ns": 0.1407764,
+              "start": "control/_327_",
+              "end": "activations/scale_ram"
+            }
+          }
+        },
+        "ignored_constant_endpoints": 7946,
+        "dynamic_unconstrained": 0,
+        "native_slew_violating_pins": 0,
+        "ram_pins_checked": 18889,
+        "ram_slew_limit_ns": 0.227,
+        "worst_ram_pin": "activations/scale_ram/we_in",
+        "worst_ram_slew_ns": 0.1939752,
+        "ram_over_slew": 0,
+        "passes_screen": true
+      }
+    }
+  ]
+}

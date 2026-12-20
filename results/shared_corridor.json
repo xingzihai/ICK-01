@@ -1,0 +1,71 @@
+{
+  "height_um": 1484.0,
+  "reserve_pct": 25,
+  "available": 1349,
+  "bits": 1280,
+  "source_sha256": "700166b5a78ce559ded13c5dfdc8c461efddc2a7edbd1285de891f51fc2032b9",
+  "routes": [
+    {
+      "n": 2,
+      "buffer": "BUF_X1",
+      "spacing_um": 320,
+      "segments": 3840,
+      "receivers": 2560,
+      "sha256": "1ce533534f742e2b940002369a34420425954963b66c5f565918655ac603af0b",
+      "wire_cap_pF": 91.436196,
+      "area_envelope_mm2": 2.350656,
+      "largest_tap_offset_um": 0.0,
+      "versus_private_1400_saving": 0.20499999999999996
+    },
+    {
+      "n": 4,
+      "buffer": "BUF_X2",
+      "spacing_um": 320,
+      "segments": 11520,
+      "receivers": 5120,
+      "sha256": "ebaff391aa0c7315d09bbbaaf093909bbc0edb51522e29cbae836e0064cd2a88",
+      "wire_cap_pF": 253.613963,
+      "area_envelope_mm2": 3.91776,
+      "largest_tap_offset_um": 0.12,
+      "versus_private_1400_saving": 0.3375
+    },
+    {
+      "n": 8,
+      "buffer": "BUF_X2",
+      "spacing_um": 320,
+      "segments": 26880,
+      "receivers": 10240,
+      "sha256": "75087a2fde67e06f8387392ab7fbd1e08838e770fbf4c4eaba79bf13207bfe21",
+      "wire_cap_pF": 577.969497,
+      "area_envelope_mm2": 7.051968,
+      "largest_tap_offset_um": 0.12,
+      "versus_private_1400_saving": 0.40375000000000005
+    },
+    {
+      "n": 8,
+      "buffer": "BUF_X4",
+      "spacing_um": 528,
+      "segments": 19200,
+      "receivers": 10240,
+      "sha256": "79afbe5376485f603f58ebd27d3ab376477976d8846d8cedacf93b91e688a989",
+      "wire_cap_pF": 577.969497,
+      "area_envelope_mm2": 7.051968,
+      "largest_tap_offset_um": 0.12,
+      "versus_private_1400_saving": 0.40375000000000005
+    },
+    {
+      "n": 8,
+      "buffer": "BUF_X8",
+      "spacing_um": 528,
+      "segments": 19200,
+      "receivers": 10240,
+      "sha256": "79afbe5376485f603f58ebd27d3ab376477976d8846d8cedacf93b91e688a989",
+      "wire_cap_pF": 577.969497,
+      "area_envelope_mm2": 7.051968,
+      "largest_tap_offset_um": 0.12,
+      "versus_private_1400_saving": 0.40375000000000005
+    }
+  ],
+  "includes_pin_escapes": false,
+  "includes_vias": false
+}

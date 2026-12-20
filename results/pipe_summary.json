@@ -1,0 +1,125 @@
+{
+  "version": "0.9",
+  "inputs": {
+    "silicon_summary.json": "3030cf4c7a830f62d8e3a44343d4c9b7fa7ef65cd0ce016eab0348fd6cdc30f2",
+    "silicon_flow.json": "49398e72323dbfa377d01f6bfd431dfcb14d814a4f70884e27833dbce45deae3",
+    "pipe_map.json": "2161da305dcbef4a9220ef720a1c5e8a2d821c30737ccc1d51925a6ac7aeb352",
+    "pipe_bench.json": "5e328743ffb33ec65606d2d18a59b76e1ed8806fec17e3e4b858d7a743ff7541",
+    "pipe_weight.json": "010eb77579256577237cdfae49fbfcd7e2be4a59af8c8e832152d03ea2fbe1f6",
+    "pipe_reduce.json": "2a4150dd515ab94afbe8f0adb2517bfa4e4aedeb415c772d6a75c5b83df72337",
+    "pipe_energy.json": "3e273ff8a660a71e1849bbb2dbcd5e3a2bcdebd6e180ee362c1ef17c3778d66a",
+    "pipe_bus.json": "520bfa6e9affb8d79913be32885efb77d612e271e91957555a9880af220210e4",
+    "pipe_lean.json": "4d532300967f3defab32a6a3e99a2a48f7f015c006c52b35bf4f583a83bd9022",
+    "pipe_relay.json": "a74fe54e57c5a750c2343a5eae9883caa2d04b23bf348ed1412661d45c6a643e",
+    "pipe_congestion.json": "50e82904a84a9cd6001217f3b5af400dd68b83214923c4ee0df657fc446c2abe",
+    "pipe_congestion.html": "894bc251255481f5c6b9978d332be570ba7f9a974197c8d423a0826d9c4cad17",
+    "pipe_flow.json": "cfa7e310d3a50bffd45aed83581292f03cf8f486de2772203c8fb10acc3341e4"
+  },
+  "report_sha256": "fe285240edea7d4067a4399c8addba67285edf4d08886cf990373090cae69f6c",
+  "fp32": 8096,
+  "four_state_cross": 640,
+  "cycles": 4142,
+  "macro_count": 100,
+  "sram_KiB": 840,
+  "mapped_mm2": 39.844176669,
+  "previous_mapped_mm2": 36.2690793558,
+  "outline_mm2": 82.1270016,
+  "previous_outline_mm2": 75.769344,
+  "overflow": {
+    "pe": 0,
+    "lane": 11,
+    "fabric": 10753
+  },
+  "expanded_overflow": 10841,
+  "previous_refined_overflow": 975319,
+  "pe_local_charge_increase_pct": 32.86128,
+  "distribution_nJ": [
+    {
+      "job": 0,
+      "mask": 255,
+      "tokens": 8,
+      "old_nJ": 6353.251336,
+      "new_nJ": 4422.693745
+    },
+    {
+      "job": 6,
+      "mask": 1,
+      "tokens": 8,
+      "old_nJ": 3157.578782,
+      "new_nJ": 4431.60267
+    },
+    {
+      "job": 12,
+      "mask": 1,
+      "tokens": 1,
+      "old_nJ": 382.881269,
+      "new_nJ": 761.564015
+    }
+  ],
+  "lean_area_candidate_mm2": 0.309382416,
+  "relay_top_overflow": 43252,
+  "relay_top_ns": {
+    "typ": [
+      -7.87633,
+      -4.65343
+    ],
+    "slow": [
+      -18.26669,
+      -6.92646
+    ],
+    "fast": [
+      -2.21325,
+      -3.37384
+    ]
+  },
+  "global_slack_ns": {
+    "pe": {
+      "typ": {
+        "setup": 3.62964,
+        "hold": 0.20541
+      },
+      "slow": {
+        "setup": 0.71509,
+        "hold": 0.12911
+      },
+      "fast": {
+        "setup": 5.04985,
+        "hold": 0.12012
+      }
+    },
+    "lane": {
+      "typ": {
+        "setup": 0.42665,
+        "hold": -1.31558
+      },
+      "slow": {
+        "setup": -5.02821,
+        "hold": -1.42728
+      },
+      "fast": {
+        "setup": 2.81399,
+        "hold": -1.25393
+      }
+    },
+    "fabric": {
+      "typ": {
+        "setup": -7.84865,
+        "hold": -4.69822
+      },
+      "slow": {
+        "setup": -18.00047,
+        "hold": -6.98158
+      },
+      "fast": {
+        "setup": -2.3033,
+        "hold": -3.41089
+      }
+    }
+  },
+  "global_overflow_zero": false,
+  "timing_met": false,
+  "top_detailed": false,
+  "signoff": false,
+  "measured_power": false,
+  "release_to_fab": false
+}

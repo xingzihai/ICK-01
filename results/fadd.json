@@ -1,0 +1,32 @@
+{
+  "seed": 20261220,
+  "rtl_sha256": "efc74c581ee8d3413ebe55cbdddc6e288a99b2a84d524825fc2e2835d537fdb4",
+  "reference": "NumPy 2.5.4 float32 add, NaN canonicalized to 0x7fc00000",
+  "simulator": "Icarus Verilog version 12.0 (stable) ()",
+  "vectors": 285872,
+  "cases": {
+    "edge_pairs": 1296,
+    "cancellation": 25400,
+    "half_ulp_neighborhood": 18216,
+    "targeted_exponent_gaps": 40960,
+    "uniform_raw_bits": 200000
+  },
+  "outputs": {
+    "positive_zero": 1045,
+    "negative_zero": 1,
+    "subnormal": 1371,
+    "normal": 281275,
+    "infinity": 137,
+    "canonical_nan": 2043
+  },
+  "vectors_sha256": "e6febc35830c862d34be11c5c2d3a9c84680d0f46f44dca0cdc09a5ffc42d874",
+  "mismatches": 0,
+  "synthesis": {
+    "tool": "Yosys 0.33 (git sha1 2584903a060)",
+    "flow": "synth -noabc",
+    "generic_cells": 1859,
+    "generic_levels": 65,
+    "check_assert": "pass",
+    "sequential_cells": 0
+  }
+}

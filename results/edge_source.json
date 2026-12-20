@@ -1,0 +1,75 @@
+{
+  "source_sha256": {
+    "rtl/ick_edge_source.sv": "da6aee5a50fe45e3e9eb4459f86db2362b73383c10a4c47997de09f10e5ebed0",
+    "tests/edge_source_tb.sv": "9c9297cd72913e8445b28bb240d546ab2dfeec502c8a8c8dcebe553d760b8e61",
+    "tools/edge_source.py": "8094e4cf8797809c15ea3687acf3882d249038b85b81e419ee93b8f23cb5ab35"
+  },
+  "simulator": "Icarus Verilog runtime version 12.0 (stable) ()",
+  "modes": {
+    "full_rate": {
+      "cycles": 257,
+      "accepted": 256,
+      "delivered": 256,
+      "canceled": 0,
+      "blocked": 0,
+      "idle": 1,
+      "scale_updates": 32,
+      "input_data_flips": 131734,
+      "input_scale_flips": 62557,
+      "output_data_flips": 130710,
+      "output_scale_flips": 2979,
+      "idle_output_flips": 0,
+      "nonhead_scale_flips": 0
+    },
+    "idle": {
+      "cycles": 512,
+      "accepted": 0,
+      "delivered": 0,
+      "canceled": 0,
+      "blocked": 0,
+      "idle": 512,
+      "scale_updates": 0,
+      "input_data_flips": 524288,
+      "input_scale_flips": 131072,
+      "output_data_flips": 0,
+      "output_scale_flips": 0,
+      "idle_output_flips": 0,
+      "nonhead_scale_flips": 0
+    },
+    "random": {
+      "cycles": 3284,
+      "accepted": 2048,
+      "delivered": 2048,
+      "canceled": 0,
+      "blocked": 704,
+      "idle": 652,
+      "scale_updates": 256,
+      "input_data_flips": 1716318,
+      "input_scale_flips": 658854,
+      "output_data_flips": 1048568,
+      "output_scale_flips": 24658,
+      "idle_output_flips": 0,
+      "nonhead_scale_flips": 0
+    },
+    "cancel": {
+      "cycles": 13,
+      "accepted": 2,
+      "delivered": 1,
+      "canceled": 1,
+      "blocked": 8,
+      "idle": 2,
+      "scale_updates": 2,
+      "input_data_flips": 3606,
+      "input_scale_flips": 1032,
+      "output_data_flips": 1036,
+      "output_scale_flips": 200,
+      "idle_output_flips": 0,
+      "nonhead_scale_flips": 0
+    }
+  },
+  "latency_cycles": 1,
+  "depth": 1,
+  "included_in_array": false,
+  "includes_area": false,
+  "measured_power": false
+}

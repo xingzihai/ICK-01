@@ -1,0 +1,200 @@
+{
+  "version": "0.7",
+  "rtl_sha256": "7303b7132a2418e8b1169f94ebcd7753cb8924846026b3015fea1a9e0a409a48",
+  "inputs": {
+    "shared_summary.json": "ff9e2b2f9fbe5fa272bdc8fbf226f2ef1e096152ef2b11b6efb0e2c401ba7201",
+    "edge_wide.json": "34c2f642ee99863cc7de8b5377c043b957220f3eaf8513ff80cbd5d69e18ecb7",
+    "edge_narrow.json": "cfae22583b6e33197e29fc88c34956218fc83e18f752015c930e99a655b867a3",
+    "edge_bypass.json": "842909cc442a23c177bf97cd91745cf0766e3dc28ddaa6e7202521a7fce7d83a",
+    "edge_cross.json": "86c2a64d60f9f37bbc149ea16a9baa223570f6339b3940cb4891fb428cc14b7e",
+    "edge_decode.json": "424cb7f9d6cbc8794705b1f54450de02b96cfec9c1afe9bcbea609fc7d3f41c9",
+    "edge_source.json": "c47050cbc84719dda49cc9169015ede2d3da6d96805409d63fbec195f83a1a1a",
+    "edge_gate.json": "8ac568e2888405ba76320f6870a708a7f73e5363d850779021111f07e36ce4fd",
+    "compact_store.json": "5adf8f4da277738fbfe93f2aedc03f47ccc0ae615e383cf39ee77737ad794834",
+    "edge_map.json": "f86a8600653c371651e2641b25267895beff842740784249e02fc1e5508eb6b1",
+    "edge_control.json": "93e40351b0726c8464c7e5607241268dd1259dd9ebfb63391955cd9c5008c920",
+    "physical07.json": "714790aa58e6d0b5ff4f31d96b024fa97edf09a3d2193fd026faae713df4c721",
+    "physical07_road.json": "210328cef1da58875e8066811538fac820193b549d759c233b6401514b087e42",
+    "isolation_energy.json": "1ab35d74c4b514511e2ce9a346f460678408a3b9e34fd57cba3ecabe36281cec",
+    "edge_rc_energy.json": "5e95cb97b14770cacf56f6351ee600066e05484c7b785da265b62cbcaeac55cb",
+    "edge_padding_energy.json": "ad9113079779629aa5a316150ef2894fb6c686ea340c8d81de3a56d6988917cf",
+    "edge_pad_rc.json": "1f4cf709467f4893979f0314a3562b5f73c49531b387dd762eb9b0e602e8338a",
+    "edge_trim_rc.json": "090f63e930a2f5b130bcf4dc6f92221870664e2f85bebb0c27a2427958c70ce9",
+    "edge_schedule.json": "31443231a11775928ed2e2c7e23e318b71e42dd147230029c55159d492622ed1",
+    "edge_store_global.json": "e23ced826cd6f79b05e6eeadcf1a5a97a5919c8e4da53acd86a103ef09f7e503",
+    "edge_padded_detailed.json": "fbc5ef6917413cc7c9adfea6ab64b852393830d47d87f66cd261f26b63addc0d",
+    "edge_padded_annotation.json": "c72c437e5d5868653130914e23b2464a32ebd26fb1759f4649d61c3ad733f4eb",
+    "edge_trim_detailed.json": "2b4462801dea844840e5015673511d5af74c6eb56f01ecadbf16920a03c6b999",
+    "edge_trim_annotation.json": "442412318f161e40c13498d2e0a5b44579c4ea70a7e2142f08bde9ae5cba0a26",
+    "edge_layout.html": "af5267f13ea555a61e84c3f08b6630bbf9789f1b90a1a4876049be59faf46598"
+  },
+  "report_sha256": "5e00f39b96f0e300b027a762daf70bdfc841108cd5724e9772dc423f57866a67",
+  "main_sha256": "c0386bd9c436be6fec39023090c06bcd6e3fab12cc6f5bf944ae549e2e313e2c",
+  "fp32_main": 4096,
+  "fp32_with_replays": 6752,
+  "old_execution_cycles": 16489,
+  "execution_cycles": 16492,
+  "blocked_trial": {
+    "job": 6,
+    "wave": 3,
+    "tokens": 8,
+    "mask": 1,
+    "cycles": 5147,
+    "compute_edges": 4121,
+    "weight_edges": 4098,
+    "input_stalls": 0,
+    "blocked0": 1024,
+    "source_toggles": 2149417,
+    "low_toggles": 2149417,
+    "high_toggles": 0
+  },
+  "mask_pairs": 65025,
+  "activation_KiB": [
+    132,
+    36
+  ],
+  "group_KiB": [
+    916,
+    820
+  ],
+  "prelayout_area_um2": [
+    4618658.111,
+    4555321.801
+  ],
+  "prior_group_estimate_um2": 4869048.584999999,
+  "prelayout_2C": {
+    "setup_ns": 0.4987051,
+    "hold_ns": 0.0059601,
+    "clock_gating_setup_ns": 1.7131554,
+    "clock_gating_hold_ns": 0.161351
+  },
+  "physical_store": {
+    "store": {
+      "stage": "global",
+      "die_um2": 665280,
+      "area_um2": 318196,
+      "setup_ns": 2.6008,
+      "hold_ns": -0.24825,
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "min_delay": 1457,
+        "max_delay": 0
+      },
+      "automatic_hold_buffer_limit_hit": true,
+      "hold_buffers": 4649,
+      "pdn_missing_via_warnings": 29
+    },
+    "padded": {
+      "stage": "detailed",
+      "die_um2": 665280,
+      "area_um2": 331977,
+      "setup_ns": 2.24763,
+      "hold_ns": 0.0531,
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "min_delay": 0,
+        "max_delay": 0
+      },
+      "automatic_hold_buffer_limit_hit": false,
+      "hold_buffers": 0,
+      "pdn_missing_via_warnings": 0,
+      "inserted_delays": 21840,
+      "wire_um": 1391486,
+      "vias": 148678,
+      "loaded_nets": 31047,
+      "drc": 0,
+      "positive_nominal_screen": true
+    },
+    "trim": {
+      "stage": "detailed",
+      "die_um2": 584640,
+      "area_um2": 327987,
+      "setup_ns": 2.34664,
+      "hold_ns": 0.02799,
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "min_delay": 0,
+        "max_delay": 0
+      },
+      "automatic_hold_buffer_limit_hit": false,
+      "hold_buffers": 129,
+      "pdn_missing_via_warnings": 0,
+      "inserted_delays": 16820,
+      "wire_um": 1355014,
+      "vias": 132199,
+      "loaded_nets": 26145,
+      "drc": 0,
+      "positive_nominal_screen": true
+    }
+  },
+  "input_path_cost": {
+    "padded": {
+      "depths": {
+        "16": 1280
+      },
+      "mean_leak_uW": 245.5163862085,
+      "fill_dynamic_nJ": [
+        6.210507376101992,
+        7.622170785692362
+      ],
+      "random_idle_nJ_4123": [
+        122.21279182843871,
+        149.28052860294787
+      ]
+    },
+    "trim": {
+      "depths": {
+        "13": 117,
+        "14": 262,
+        "12": 901
+      },
+      "mean_leak_uW": 195.2188509535,
+      "fill_dynamic_nJ": [
+        5.006943216158747,
+        6.532695579132232
+      ],
+      "random_idle_nJ_4123": [
+        100.40060963492822,
+        128.9625120038338
+      ]
+    }
+  },
+  "extracted_slice_fF_per_bit": 543.5105,
+  "wave3_saving_nJ": {
+    "0f": [
+      424.60970877653415,
+      451.30650612259325
+    ],
+    "f0": [
+      363.2319319938574,
+      386.7484413665585
+    ],
+    "03": [
+      424.60970877653415,
+      451.30650612259325
+    ],
+    "11": [
+      -2.286663319136096,
+      -2.286663319136096
+    ],
+    "ff": [
+      -2.286663319136096,
+      -2.286663319136096
+    ]
+  },
+  "full_read_threshold_pJ": [
+    20.3687778865607,
+    22.32069386947016
+  ],
+  "modeled_decode_ms": 37.86364,
+  "prefill_activation_B": [
+    934315008,
+    43210540032
+  ],
+  "whole_chip_routed": false,
+  "measured_on_silicon": false,
+  "production_qualified": false
+}

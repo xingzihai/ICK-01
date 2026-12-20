@@ -1,0 +1,7 @@
+{
+  "verified": 63606,
+  "positive_finite_scales": 31743,
+  "rtl_sha256": "cc71f45c59877ab271c807f25f44ea86cbd9aba16c5fc2b1a9cf4f50c7f893eb",
+  "oracle": "exact binary64 product rounded to binary32",
+  "seed": 170431
+}

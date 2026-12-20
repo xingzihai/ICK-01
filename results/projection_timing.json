@@ -1,0 +1,47 @@
+{
+  "opensta": "2.0.17",
+  "netlist_sha256": "682c1586b9b058c5b75a09fcbf0e6b8e123d3b6a860ed3d45542e9ea865751cd",
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "sdc_sha256": "20afd2850fd318a50bb9ad8336924bd255d017d4abd1d8f2a6c388026761e41d",
+  "tcl_sha256": "e5ca3d523bc5581c4a1ddadeaec5b56a30496b3ad81a5bc8d6594ce925d87ca0",
+  "runs": [
+    {
+      "period_ns": 4.0,
+      "setup": {
+        "slack_ns": 0.78928,
+        "met": true,
+        "start": "_74949_",
+        "end": "_75223_"
+      },
+      "hold": {
+        "slack_ns": 0.02506,
+        "met": true,
+        "start": "_75573_",
+        "end": "out_row[0]"
+      },
+      "slew_report_empty": true,
+      "tns_ns": 0.0
+    },
+    {
+      "period_ns": 1.0,
+      "setup": {
+        "slack_ns": -2.21072,
+        "met": false,
+        "start": "_74949_",
+        "end": "_75223_"
+      },
+      "hold": {
+        "slack_ns": 0.02506,
+        "met": true,
+        "start": "_75573_",
+        "end": "out_row[0]"
+      },
+      "slew_report_empty": true,
+      "tns_ns": -661.38226
+    }
+  ],
+  "conditions": "typical only, 1.10 V, 25 C, ideal clock, pin loads, no routed parasitics",
+  "non_clock_inputs": 800,
+  "outputs": 171,
+  "signoff": false
+}

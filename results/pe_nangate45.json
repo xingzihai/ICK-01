@@ -1,0 +1,174 @@
+{
+  "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+  "excludes": [
+    "RAM macros",
+    "interconnect",
+    "clock tree",
+    "FP rescale and accumulation"
+  ],
+  "ratio_basis": "logic_area_um2",
+  "designs": {
+    "pe01": {
+      "generic_logic_cells": 26474,
+      "generic_ff": 292,
+      "ram": [],
+      "ram_bits": 0,
+      "replicas_at_equal_clock": 1,
+      "logic_area_um2": 32358.102,
+      "abc_delay_ps": 2189.3,
+      "equal_clock_normalized_logic": 1.0
+    },
+    "pe02": {
+      "generic_logic_cells": 6052,
+      "generic_ff": 971,
+      "ram": [],
+      "ram_bits": 0,
+      "replicas_at_equal_clock": 6,
+      "logic_area_um2": 12858.174,
+      "abc_delay_ps": 1872.9,
+      "equal_clock_normalized_logic": 2.3842264914054603
+    },
+    "pe03": {
+      "generic_logic_cells": 7643,
+      "generic_ff": 1316,
+      "ram": [],
+      "ram_bits": 0,
+      "replicas_at_equal_clock": 8,
+      "logic_area_um2": 17600.156,
+      "abc_delay_ps": 1674.67,
+      "equal_clock_normalized_logic": 4.351344463899644
+    },
+    "pe04": {
+      "generic_logic_cells": 33077,
+      "generic_ff": 292,
+      "ram": [],
+      "ram_bits": 0,
+      "replicas_at_equal_clock": 1,
+      "logic_area_um2": 27930.798,
+      "abc_delay_ps": 2163.16,
+      "equal_clock_normalized_logic": 0.8631778835482996
+    },
+    "pe05": {
+      "generic_logic_cells": 27270,
+      "generic_ff": 931,
+      "ram": [
+        {
+          "width": 96,
+          "size": 4096,
+          "rd_ports": 1,
+          "wr_ports": 1
+        },
+        {
+          "width": 16,
+          "size": 512,
+          "rd_ports": 1,
+          "wr_ports": 1
+        }
+      ],
+      "ram_bits": 401408,
+      "replicas_at_equal_clock": 1,
+      "logic_area_um2": 38506.426,
+      "abc_delay_ps": 2267.36,
+      "equal_clock_normalized_logic": 1.1900087959423578
+    },
+    "pe06": {
+      "generic_logic_cells": 31981,
+      "generic_ff": 1366,
+      "ram": [
+        {
+          "width": 24,
+          "size": 4096,
+          "rd_ports": 1,
+          "wr_ports": 1
+        },
+        {
+          "width": 24,
+          "size": 4096,
+          "rd_ports": 1,
+          "wr_ports": 1
+        },
+        {
+          "width": 24,
+          "size": 4096,
+          "rd_ports": 1,
+          "wr_ports": 1
+        },
+        {
+          "width": 24,
+          "size": 4096,
+          "rd_ports": 1,
+          "wr_ports": 1
+        },
+        {
+          "width": 16,
+          "size": 512,
+          "rd_ports": 1,
+          "wr_ports": 1
+        }
+      ],
+      "ram_bits": 401408,
+      "replicas_at_equal_clock": 1,
+      "logic_area_um2": 45012.254,
+      "abc_delay_ps": 1491.01,
+      "equal_clock_normalized_logic": 1.3910659531266698
+    },
+    "pe01a": {
+      "generic_logic_cells": 27518,
+      "generic_ff": 925,
+      "ram": [
+        {
+          "width": 512,
+          "size": 8,
+          "rd_ports": 1,
+          "wr_ports": 1
+        }
+      ],
+      "ram_bits": 4096,
+      "replicas_at_equal_clock": 1,
+      "logic_area_um2": 37513.182,
+      "abc_delay_ps": 2340.71,
+      "equal_clock_normalized_logic": 1.1593134232656785
+    },
+    "pe04a": {
+      "generic_logic_cells": 34249,
+      "generic_ff": 925,
+      "ram": [
+        {
+          "width": 512,
+          "size": 8,
+          "rd_ports": 1,
+          "wr_ports": 1
+        }
+      ],
+      "ram_bits": 4096,
+      "replicas_at_equal_clock": 1,
+      "logic_area_um2": 31166.688,
+      "abc_delay_ps": 2303.58,
+      "equal_clock_normalized_logic": 0.9631803497003625
+    }
+  },
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "abc_script": "strash; dc2; strash; &get -n; &nf; &put; buffer; upsize; dnsize; stime -p",
+  "abc_constraints": "set_driving_cell BUF_X1\nset_load 3.898\n",
+  "abc_delay_scope": "combinational estimate only",
+  "register_cache_sensitivity": {
+    "pe01a": {
+      "generic_logic_cells": 35732,
+      "generic_ff": 5533,
+      "ram": [],
+      "ram_bits": 0,
+      "replicas_at_equal_clock": 1,
+      "logic_area_um2": 73039.61,
+      "abc_delay_ps": 2336.87
+    },
+    "pe04a": {
+      "generic_logic_cells": 42463,
+      "generic_ff": 5533,
+      "ram": [],
+      "ram_bits": 0,
+      "replicas_at_equal_clock": 1,
+      "logic_area_um2": 68261.718,
+      "abc_delay_ps": 2325.69
+    }
+  }
+}

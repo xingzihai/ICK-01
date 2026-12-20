@@ -1,0 +1,618 @@
+{
+  "method": "abstract dedicated parallel corridors at block pins",
+  "source_sha256": "aeb71f3682b203d2da821296d0a7915172a4d2297254c00214c12f8b6107f111",
+  "inputs": {
+    "lef/NangateOpenCellLibrary.tech.lef": "db9ccc17e72a9f574264928dce8c89eda6c79f98",
+    "lef/fakeram45_1024x32.lef": "8fdfec4ddcb4965522968eff61a043bb4412ed06",
+    "lef/fakeram45_128x256.lef": "7a2c2ffb3e59c3bb38cee1514368566f2b021f3c",
+    "lef/fakeram45_256x16.lef": "1b008ca8ae48a2410ec221d2dd692351fe49a50e",
+    "setRC.tcl": "5df1dbaea2dfa466e6e638be6153b4365d1a66c0",
+    "make_tracks.tcl": "0411a74b728031740c943d88d5ad9b543f98d75d"
+  },
+  "rc_per_um_ohm_ff": {
+    "M7": [
+      0.187501,
+      0.117491
+    ],
+    "M5": [
+      1.5,
+      0.109256
+    ]
+  },
+  "horizontal_layer": "M7",
+  "pitch_um": 0.8,
+  "offset_um": 0.07,
+  "station_target_density": 0.6,
+  "capacity": [
+    {
+      "blocked_pct": 0,
+      "available": 1692,
+      "required": 1280,
+      "margin": 412,
+      "feasible": true
+    },
+    {
+      "blocked_pct": 10,
+      "available": 1525,
+      "required": 1280,
+      "margin": 245,
+      "feasible": true
+    },
+    {
+      "blocked_pct": 20,
+      "available": 1356,
+      "required": 1280,
+      "margin": 76,
+      "feasible": true
+    },
+    {
+      "blocked_pct": 25,
+      "available": 1270,
+      "required": 1280,
+      "margin": -10,
+      "feasible": false
+    },
+    {
+      "blocked_pct": 30,
+      "available": 1185,
+      "required": 1280,
+      "margin": -95,
+      "feasible": false
+    }
+  ],
+  "geometry": {
+    "cluster_um": [
+      528,
+      1400
+    ],
+    "activation_um": [
+      528,
+      1400
+    ],
+    "power_reserve_pct": 20,
+    "keepouts_y_um": [
+      [
+        256,
+        264
+      ],
+      [
+        700,
+        708
+      ],
+      [
+        1096,
+        1104
+      ]
+    ],
+    "edge_guard_um": 10,
+    "data_bits": 1024,
+    "scale_bits": 256
+  },
+  "default_utilization": 0.943952802359882,
+  "guardband": {
+    "height_um": 1520,
+    "min_row_multiple_height_um": 1484.0,
+    "blocked_pct": 25,
+    "target_free_fraction": 0.05,
+    "required": 1280,
+    "available": 1383,
+    "free_tracks": 103,
+    "free_fraction": 0.07447577729573396,
+    "extra_fraction": 0.08571428571428563,
+    "shared": [
+      {
+        "n": 2,
+        "added_envelope_mm2": 0.19008,
+        "envelope_mm2": 2.40768,
+        "saving_vs_1400_private": 0.18571428571428572
+      },
+      {
+        "n": 4,
+        "added_envelope_mm2": 0.3168,
+        "envelope_mm2": 4.0128,
+        "saving_vs_1400_private": 0.3214285714285714
+      },
+      {
+        "n": 8,
+        "added_envelope_mm2": 0.57024,
+        "envelope_mm2": 7.22304,
+        "saving_vs_1400_private": 0.38928571428571423
+      }
+    ],
+    "capacity_only": true
+  },
+  "cases": [
+    {
+      "n": 1,
+      "mode": "private",
+      "receivers": 1280,
+      "trees": 1280,
+      "buffers": 0,
+      "buffer": "BUF_X8",
+      "buffer_area_um2": 0.0,
+      "station_peak_utilization": 0.493449,
+      "spacing_um": 320,
+      "floorplan_width_um": 1056,
+      "height_um": 1400,
+      "footprint_mm2": 1.4784,
+      "macro_count": 61,
+      "segments": 1280,
+      "assignment_sha256": "7af774c928c3e3949a482e13ba7721bbe510c5aa30a5beed60d1159b64b91bd4",
+      "length_mm": {
+        "M7": 276.48,
+        "M5": 0.0
+      },
+      "max_path_um": 216.0,
+      "wire_cap_pf": 32.483912,
+      "per_source_bit": {
+        "root": [
+          {
+            "dst": "q0",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          }
+        ]
+      }
+    },
+    {
+      "n": 1,
+      "mode": "shared",
+      "receivers": 1280,
+      "trees": 1280,
+      "buffers": 0,
+      "buffer": "BUF_X8",
+      "buffer_area_um2": 0.0,
+      "station_peak_utilization": 0.493449,
+      "spacing_um": 320,
+      "floorplan_width_um": 1056,
+      "height_um": 1400,
+      "footprint_mm2": 1.4784,
+      "macro_count": 61,
+      "segments": 1280,
+      "assignment_sha256": "7af774c928c3e3949a482e13ba7721bbe510c5aa30a5beed60d1159b64b91bd4",
+      "length_mm": {
+        "M7": 276.48,
+        "M5": 0.0
+      },
+      "max_path_um": 216.0,
+      "wire_cap_pf": 32.483912,
+      "per_source_bit": {
+        "root": [
+          {
+            "dst": "q0",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "mode": "private",
+      "receivers": 2560,
+      "trees": 2560,
+      "buffers": 0,
+      "buffer": "BUF_X8",
+      "buffer_area_um2": 0.0,
+      "station_peak_utilization": 0.493449,
+      "spacing_um": 320,
+      "floorplan_width_um": 2112,
+      "height_um": 1400,
+      "footprint_mm2": 2.9568,
+      "macro_count": 122,
+      "segments": 2560,
+      "assignment_sha256": "96c703f220b87ec3b635fd560d6fd55e7a2d3bf04e08644c944321943f8551d7",
+      "length_mm": {
+        "M7": 552.96,
+        "M5": 0.0
+      },
+      "max_path_um": 216.0,
+      "wire_cap_pf": 64.967823,
+      "per_source_bit": {
+        "root": [
+          {
+            "dst": "q0",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "mode": "shared",
+      "receivers": 2560,
+      "trees": 1280,
+      "buffers": 1280,
+      "buffer": "BUF_X8",
+      "buffer_area_um2": 4426.24,
+      "station_peak_utilization": 0.493449,
+      "spacing_um": 320,
+      "floorplan_width_um": 1584,
+      "height_um": 1400,
+      "footprint_mm2": 2.2176,
+      "macro_count": 89,
+      "segments": 3840,
+      "assignment_sha256": "3355548e60a97b97ff37dc546f0afd38e7be055fc1c80e81fb880733c23a72d6",
+      "length_mm": {
+        "M7": 778.24,
+        "M5": 0.0
+      },
+      "max_path_um": 392.0,
+      "wire_cap_pf": 91.436196,
+      "per_source_bit": {
+        "root": [
+          {
+            "dst": "q0",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          },
+          {
+            "dst": "b0",
+            "length_um": 176,
+            "r_ohm": 33.000176,
+            "c_ff": 20.678416
+          }
+        ],
+        "b0": [
+          {
+            "dst": "q1",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "mode": "private",
+      "receivers": 5120,
+      "trees": 5120,
+      "buffers": 0,
+      "buffer": "BUF_X8",
+      "buffer_area_um2": 0.0,
+      "station_peak_utilization": 0.493449,
+      "spacing_um": 320,
+      "floorplan_width_um": 4224,
+      "height_um": 1400,
+      "footprint_mm2": 5.9136,
+      "macro_count": 244,
+      "segments": 5120,
+      "assignment_sha256": "2ed5c58e1713afb61896244175a310e1ea0969ac40243937e65028f75a25c610",
+      "length_mm": {
+        "M7": 1105.92,
+        "M5": 0.0
+      },
+      "max_path_um": 216.0,
+      "wire_cap_pf": 129.935647,
+      "per_source_bit": {
+        "root": [
+          {
+            "dst": "q0",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "mode": "shared",
+      "receivers": 5120,
+      "trees": 1280,
+      "buffers": 6400,
+      "buffer": "BUF_X8",
+      "buffer_area_um2": 22131.2,
+      "station_peak_utilization": 0.493449,
+      "spacing_um": 320,
+      "floorplan_width_um": 2640,
+      "height_um": 1400,
+      "footprint_mm2": 3.696,
+      "macro_count": 145,
+      "segments": 11520,
+      "assignment_sha256": "f09c5d0f262d9ddaecf77c0ce6f73f34320b02ef5901da854b7d313c39132974",
+      "length_mm": {
+        "M7": 2129.92,
+        "M5": 30.8224
+      },
+      "max_path_um": 920.0,
+      "wire_cap_pf": 253.613963,
+      "per_source_bit": {
+        "root": [
+          {
+            "dst": "b0",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          },
+          {
+            "dst": "b2",
+            "length_um": 176,
+            "r_ohm": 33.000176,
+            "c_ff": 20.678416
+          }
+        ],
+        "b0": [
+          {
+            "dst": "q0",
+            "length_um": 12.04,
+            "r_ohm": 18.06,
+            "c_ff": 1.3154422399999999
+          },
+          {
+            "dst": "b1",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b1": [
+          {
+            "dst": "q1",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b2": [
+          {
+            "dst": "b3",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          }
+        ],
+        "b3": [
+          {
+            "dst": "q2",
+            "length_um": 12.04,
+            "r_ohm": 18.06,
+            "c_ff": 1.3154422399999999
+          },
+          {
+            "dst": "b4",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b4": [
+          {
+            "dst": "q3",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "mode": "private",
+      "receivers": 10240,
+      "trees": 10240,
+      "buffers": 0,
+      "buffer": "BUF_X8",
+      "buffer_area_um2": 0.0,
+      "station_peak_utilization": 0.493449,
+      "spacing_um": 320,
+      "floorplan_width_um": 8448,
+      "height_um": 1400,
+      "footprint_mm2": 11.8272,
+      "macro_count": 488,
+      "segments": 10240,
+      "assignment_sha256": "1497c15e66eb2b8ec7753279b67db30d9cef532c01b124898af5ecc8e638595b",
+      "length_mm": {
+        "M7": 2211.84,
+        "M5": 0.0
+      },
+      "max_path_um": 216.0,
+      "wire_cap_pf": 259.871293,
+      "per_source_bit": {
+        "root": [
+          {
+            "dst": "q0",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          }
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "mode": "shared",
+      "receivers": 10240,
+      "trees": 1280,
+      "buffers": 16640,
+      "buffer": "BUF_X8",
+      "buffer_area_um2": 57541.12,
+      "station_peak_utilization": 0.493449,
+      "spacing_um": 320,
+      "floorplan_width_um": 4752,
+      "height_um": 1400,
+      "footprint_mm2": 6.6528,
+      "macro_count": 257,
+      "segments": 26880,
+      "assignment_sha256": "71543cc8568de257db0eff48f4c4eb823d5d5af3c648a5c689a72226b3663578",
+      "length_mm": {
+        "M7": 4833.28,
+        "M5": 92.4672
+      },
+      "max_path_um": 1976.0,
+      "wire_cap_pf": 577.969497,
+      "per_source_bit": {
+        "root": [
+          {
+            "dst": "b0",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          },
+          {
+            "dst": "b6",
+            "length_um": 176,
+            "r_ohm": 33.000176,
+            "c_ff": 20.678416
+          }
+        ],
+        "b0": [
+          {
+            "dst": "q0",
+            "length_um": 12.04,
+            "r_ohm": 18.06,
+            "c_ff": 1.3154422399999999
+          },
+          {
+            "dst": "b1",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b1": [
+          {
+            "dst": "b2",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b2": [
+          {
+            "dst": "q1",
+            "length_um": 12.04,
+            "r_ohm": 18.06,
+            "c_ff": 1.3154422399999999
+          },
+          {
+            "dst": "b3",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b3": [
+          {
+            "dst": "b4",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b4": [
+          {
+            "dst": "q2",
+            "length_um": 12.04,
+            "r_ohm": 18.06,
+            "c_ff": 1.3154422399999999
+          },
+          {
+            "dst": "b5",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b5": [
+          {
+            "dst": "q3",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b6": [
+          {
+            "dst": "b7",
+            "length_um": 216,
+            "r_ohm": 40.500216,
+            "c_ff": 25.378056
+          }
+        ],
+        "b7": [
+          {
+            "dst": "q4",
+            "length_um": 12.04,
+            "r_ohm": 18.06,
+            "c_ff": 1.3154422399999999
+          },
+          {
+            "dst": "b8",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b8": [
+          {
+            "dst": "b9",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b9": [
+          {
+            "dst": "q5",
+            "length_um": 12.04,
+            "r_ohm": 18.06,
+            "c_ff": 1.3154422399999999
+          },
+          {
+            "dst": "b10",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b10": [
+          {
+            "dst": "b11",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b11": [
+          {
+            "dst": "q6",
+            "length_um": 12.04,
+            "r_ohm": 18.06,
+            "c_ff": 1.3154422399999999
+          },
+          {
+            "dst": "b12",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ],
+        "b12": [
+          {
+            "dst": "q7",
+            "length_um": 264.0,
+            "r_ohm": 49.500264,
+            "c_ff": 31.017623999999998
+          }
+        ]
+      }
+    }
+  ],
+  "detailed_route": false,
+  "signoff": false,
+  "excludes": [
+    "via stacks and endpoint escape",
+    "clock and ready trees",
+    "macro-pin to abstract block port",
+    "inter-layer coupling",
+    "standard-cell placement and complete PDN",
+    "DRC and silicon calibration"
+  ]
+}

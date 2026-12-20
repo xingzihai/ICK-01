@@ -1,0 +1,24 @@
+{
+  "groups": 161,
+  "integer_dots": 644,
+  "mismatches": 0,
+  "slices": [
+    {
+      "k": 1024,
+      "outputs": 4,
+      "batch": 4,
+      "relative_l2": 0.2364884457878958,
+      "max_abs": 0.03272733541502015
+    },
+    {
+      "k": 4096,
+      "outputs": 2,
+      "batch": 4,
+      "relative_l2": 0.08064429885334624,
+      "max_abs": 0.0015135590254057307
+    }
+  ],
+  "format": "W4 A8 row",
+  "sim": "PASS tile cycles=1692 stalls=62 writes_during_run=64",
+  "source": "Qwen3 first-layer slices"
+}

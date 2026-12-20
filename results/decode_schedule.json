@@ -1,0 +1,275 @@
+{
+  "model": "Qwen3-8B",
+  "hz": 250000000,
+  "requests": 4,
+  "history": 4096,
+  "target_ms": 40,
+  "clusters": 64,
+  "waves_per_command": 1,
+  "fanout": 8,
+  "reference": {
+    "cold_ms": 40.336328,
+    "cold_with_8_adders_ms": 40.926152,
+    "external_B": 7021470464
+  },
+  "cold": {
+    "fabric": {
+      "cross_phase": false,
+      "ext_Bps": 191139200000,
+      "act_Bps": 132000000000,
+      "w_ports": 64,
+      "a_ports": 4,
+      "out_ports": 16,
+      "buffered": true
+    },
+    "cycles": 10260178,
+    "modeled_ms": 41.040712,
+    "margin_ms": -1.040712,
+    "cycle_breakdown": {
+      "lookup": 17,
+      "kv": 1605060,
+      "merge": 147744,
+      "activation": 114576,
+      "exposed_weight": 835278,
+      "execute": 7442015,
+      "output_stalls": 0,
+      "output_drain": 115488
+    },
+    "counts": {
+      "rounds": 1805,
+      "commands": 115480,
+      "phases": 217,
+      "prefetch_boundaries": 0,
+      "weight_payload_B": 5794324480,
+      "weight_link_B": 5794332672,
+      "activation_source_B": 58662912,
+      "activation_fill_B": 469303296,
+      "output_packets": 1847680,
+      "merge_sweeps": 72,
+      "kv_services": 36,
+      "external_B": 7021478656,
+      "output_B": 59125760,
+      "merge_B": 14155776
+    },
+    "full_weight": {
+      "streams": 64,
+      "groups": 512,
+      "stripe_B": 6272,
+      "line_B": 64,
+      "ingress_end": 4201,
+      "send_cycles_per_group": 8,
+      "ready": 4209
+    },
+    "activation": {
+      "streams": 8,
+      "groups": 32,
+      "stripe_B": 8448,
+      "line_B": 16,
+      "ingress_end": 512,
+      "send_cycles_per_group": 16,
+      "ready": 528
+    },
+    "output_staging_B": 32768
+  },
+  "cross_phase": {
+    "fabric": {
+      "cross_phase": true,
+      "ext_Bps": 191139200000,
+      "act_Bps": 132000000000,
+      "w_ports": 64,
+      "a_ports": 4,
+      "out_ports": 16,
+      "buffered": true
+    },
+    "cycles": 9465910,
+    "modeled_ms": 37.86364,
+    "margin_ms": 2.13636,
+    "cycle_breakdown": {
+      "lookup": 17,
+      "kv": 1605060,
+      "merge": 147744,
+      "activation": 114576,
+      "exposed_weight": 41010,
+      "execute": 7442015,
+      "output_stalls": 0,
+      "output_drain": 115488
+    },
+    "counts": {
+      "rounds": 1805,
+      "commands": 115480,
+      "phases": 217,
+      "prefetch_boundaries": 216,
+      "weight_payload_B": 5794324480,
+      "weight_link_B": 5794332672,
+      "activation_source_B": 58662912,
+      "activation_fill_B": 469303296,
+      "output_packets": 1847680,
+      "merge_sweeps": 72,
+      "kv_services": 36,
+      "external_B": 7021478656,
+      "output_B": 59125760,
+      "merge_B": 14155776
+    },
+    "full_weight": {
+      "streams": 64,
+      "groups": 512,
+      "stripe_B": 6272,
+      "line_B": 64,
+      "ingress_end": 4201,
+      "send_cycles_per_group": 8,
+      "ready": 4209
+    },
+    "activation": {
+      "streams": 8,
+      "groups": 32,
+      "stripe_B": 8448,
+      "line_B": 16,
+      "ingress_end": 512,
+      "send_cycles_per_group": 16,
+      "ready": 528
+    },
+    "output_staging_B": 32768
+  },
+  "sensitivity": {
+    "external_95pct": {
+      "changes": {
+        "ext_Bps": 181582240000
+      },
+      "cycles": 9909307,
+      "modeled_ms": 39.637228,
+      "margin_ms": 0.362772
+    },
+    "external_90pct": {
+      "changes": {
+        "ext_Bps": 172025280000
+      },
+      "cycles": 10401040,
+      "modeled_ms": 41.60416,
+      "margin_ms": -1.60416
+    },
+    "external_75pct": {
+      "changes": {
+        "ext_Bps": 143354400000
+      },
+      "cycles": 12371171,
+      "modeled_ms": 49.484684,
+      "margin_ms": -9.484684
+    },
+    "activation_50pct": {
+      "changes": {
+        "act_Bps": 66000000000
+      },
+      "cycles": 9654645,
+      "modeled_ms": 38.61858,
+      "margin_ms": 1.38142
+    },
+    "weight_48_ports": {
+      "changes": {
+        "w_ports": 48
+      },
+      "cycles": 11891594,
+      "modeled_ms": 47.566376,
+      "margin_ms": -7.566376
+    },
+    "weight_32_ports": {
+      "changes": {
+        "w_ports": 32
+      },
+      "cycles": 16428834,
+      "modeled_ms": 65.715336,
+      "margin_ms": -25.715336
+    },
+    "activation_2_ports": {
+      "changes": {
+        "a_ports": 2
+      },
+      "cycles": 9576502,
+      "modeled_ms": 38.306008,
+      "margin_ms": 1.693992
+    },
+    "activation_1_port": {
+      "changes": {
+        "a_ports": 1
+      },
+      "cycles": 9797686,
+      "modeled_ms": 39.190744,
+      "margin_ms": 0.809256
+    },
+    "output_4_ports": {
+      "changes": {
+        "out_ports": 4
+      },
+      "cycles": 9775013,
+      "modeled_ms": 39.100052,
+      "margin_ms": 0.899948
+    },
+    "output_1_port": {
+      "changes": {
+        "out_ports": 1
+      },
+      "cycles": 11160773,
+      "modeled_ms": 44.643092,
+      "margin_ms": -4.643092
+    },
+    "direct_16_ports": {
+      "changes": {
+        "buffered": false
+      },
+      "cycles": 9462998,
+      "modeled_ms": 37.851992,
+      "margin_ms": 2.148008
+    },
+    "direct_4_ports": {
+      "changes": {
+        "buffered": false,
+        "out_ports": 4
+      },
+      "cycles": 9746133,
+      "modeled_ms": 38.984532,
+      "margin_ms": 1.015468
+    }
+  },
+  "traffic": {
+    "lookup_B": 12544,
+    "kv_write_B_per_layer": 8320,
+    "kv_read_B_per_layer": 34078720,
+    "tail_padding_B": 8192
+  },
+  "peak_B_per_cycle": {
+    "external_bus": 768,
+    "local_bus": 528,
+    "weight_group_head": 896,
+    "activation_group_head": 640,
+    "output_capture": 2048,
+    "output_drain": 512,
+    "merge": 96
+  },
+  "assumptions": [
+    "striped W image with per-group line alignment, 3 independent pages per source",
+    "KV serialized after QKV, activation depends on all prior phase outputs",
+    "eight FP32 adds per cycle plus four drain cycles per merge",
+    "local result scratch, no off-chip spills, no retries"
+  ],
+  "buffers": {
+    "weight_pages_B": 18816,
+    "activation_pages_B": 25344,
+    "local_stores_B": 15073280,
+    "output_collectors_B": 32768,
+    "gate_up_B": 393216,
+    "merge_operands_B": 131072,
+    "logits_B": 2430976
+  },
+  "excludes": [
+    "attention arithmetic, norms, nonlinear operators, sampling",
+    "packing, source latency, link contention beyond modeled traffic, routing and host"
+  ],
+  "final_weight": {
+    "streams": 24,
+    "groups": 512,
+    "stripe_B": 2368,
+    "line_B": 64,
+    "ingress_end": 4092,
+    "send_cycles_per_group": 8,
+    "ready": 4100
+  }
+}

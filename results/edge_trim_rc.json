@@ -1,0 +1,410 @@
+{
+  "variant": "trim",
+  "depth_histogram": {
+    "13": 117,
+    "14": 262,
+    "12": 901
+  },
+  "source_sha256": {
+    "tools/edge_pad_rc.py": "6a3896cc4bc70a90fe0464fbd9d8925d461417d836d4f91ceaeab00cd42bbc11",
+    "tools/edge_rc_energy.py": "f051cf75107be631552a17f8a2da695bd01cd1545111c3c23ee885f478205f5d",
+    "results/edge_padding_energy.json": "ad9113079779629aa5a316150ef2894fb6c686ea340c8d81de3a56d6988917cf"
+  },
+  "physical_sha256": {
+    "routed.def": "572e958af0de4a24f0537bc525832e69c943a81ac44e9a59953186121b8c9d41",
+    "detailed.v": "98e9982aa5720674559ba4b580804e2aa3589fcb28f125b681037e08f5bbd1b0",
+    "store.spef": "a95f51d8932f7845b6a886ed90dfa75fc47bc6cc57fdc8f48db29ed08a45980e"
+  },
+  "fixture_sha256": "e9567d9fc3bd8b946a03695317b9b8da2060be874385952b88957b37fbfbb4f4",
+  "lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "cell_counts": {
+    "CLKBUF_X1": 15534,
+    "BUF_X4": 131,
+    "BUF_X1": 143,
+    "CLKBUF_X2": 28,
+    "BUF_X2": 79,
+    "CLKBUF_X3": 86
+  },
+  "nets": 17281,
+  "area_um2": 12982.396,
+  "mean_leak_uW": 195.2188509535,
+  "cases": [
+    {
+      "incident_coupling_multiplier": 0,
+      "per_stage_wires_fF": [
+        5983.84147053,
+        1726.9349457000017,
+        797.1820305400007,
+        586.1529483000007,
+        477.9878269699999,
+        441.49166519999966,
+        395.4193575999997,
+        368.2636159699997,
+        378.6755950500001,
+        394.77976072999996,
+        435.09009390999927,
+        498.80938462,
+        207.31409746999998,
+        157.27740321999994,
+        2213.265101610001
+      ],
+      "output_wires_fF": 9078.64382689,
+      "port_wire_fF": 5983.84147053,
+      "random_idle_dynamic_per_cycle_nJ": 0.024351348444076694,
+      "profiles": {
+        "packet_zero": [
+          {
+            "wave": 0,
+            "internal_nJ": 3.3938566115295674,
+            "input_pins_nJ": 0.8419558822564979,
+            "port_wire_nJ": 0.41143510522771054,
+            "interstage_wire_nJ": 0.4229389630429837,
+            "final_wire_nJ": 0.1465142749800045,
+            "output_wires_nJ": 0.5694532380229882,
+            "dynamic_nJ": 5.216700837036765,
+            "fill_leak_nJ": 0.2049754709849001,
+            "held_per_cycle_nJ": 0.0008040064499280006,
+            "quiet_execution_leak_nJ": 3.314918593053146
+          },
+          {
+            "wave": 1,
+            "internal_nJ": 3.3925076942054293,
+            "input_pins_nJ": 0.8409041235729742,
+            "port_wire_nJ": 0.4107440076193585,
+            "interstage_wire_nJ": 0.4225940836061038,
+            "final_wire_nJ": 0.14678981891537865,
+            "output_wires_nJ": 0.5693839025214824,
+            "dynamic_nJ": 5.213539727919244,
+            "fill_leak_nJ": 0.20504759406766804,
+            "held_per_cycle_nJ": 0.0008013694717160006,
+            "quiet_execution_leak_nJ": 3.3040463318850706
+          },
+          {
+            "wave": 2,
+            "internal_nJ": 3.396204083850699,
+            "input_pins_nJ": 0.8416801538495327,
+            "port_wire_nJ": 0.41155333092903246,
+            "interstage_wire_nJ": 0.42361177955418844,
+            "final_wire_nJ": 0.1466972761863361,
+            "output_wires_nJ": 0.5703090557405246,
+            "dynamic_nJ": 5.2197466243697885,
+            "fill_leak_nJ": 0.205166738034324,
+            "held_per_cycle_nJ": 0.0008107180639800005,
+            "quiet_execution_leak_nJ": 3.3425905777895424
+          },
+          {
+            "wave": 3,
+            "internal_nJ": 3.401773334687397,
+            "input_pins_nJ": 0.8432088028628543,
+            "port_wire_nJ": 0.4124302758522892,
+            "interstage_wire_nJ": 0.42279759395108746,
+            "final_wire_nJ": 0.1477625496920002,
+            "output_wires_nJ": 0.5705601436430876,
+            "dynamic_nJ": 5.227972557045629,
+            "fill_leak_nJ": 0.2051798506644921,
+            "held_per_cycle_nJ": 0.0008046946981480006,
+            "quiet_execution_leak_nJ": 3.3177562404642065
+          }
+        ],
+        "hold_scale": [
+          {
+            "wave": 0,
+            "internal_nJ": 3.256266976421506,
+            "input_pins_nJ": 0.808022295707658,
+            "port_wire_nJ": 0.40117355510141206,
+            "interstage_wire_nJ": 0.4004902028605654,
+            "final_wire_nJ": 0.1409901860676052,
+            "output_wires_nJ": 0.5414803889281706,
+            "dynamic_nJ": 5.006943216158747,
+            "fill_leak_nJ": 0.19993597171948405,
+            "held_per_cycle_nJ": 0.0007820074954999998,
+            "quiet_execution_leak_nJ": 3.224216903946499
+          },
+          {
+            "wave": 1,
+            "internal_nJ": 3.258583805210333,
+            "input_pins_nJ": 0.8076769434294004,
+            "port_wire_nJ": 0.4008847028226906,
+            "interstage_wire_nJ": 0.40052748581589315,
+            "final_wire_nJ": 0.14130201613492135,
+            "output_wires_nJ": 0.5418295019508145,
+            "dynamic_nJ": 5.008974953413238,
+            "fill_leak_nJ": 0.20002719033286,
+            "held_per_cycle_nJ": 0.0007802473542159996,
+            "quiet_execution_leak_nJ": 3.2169598414325664
+          },
+          {
+            "wave": 2,
+            "internal_nJ": 3.2639814716706383,
+            "input_pins_nJ": 0.8088918456022243,
+            "port_wire_nJ": 0.4020680647505301,
+            "interstage_wire_nJ": 0.40183343157628165,
+            "final_wire_nJ": 0.1412663420378771,
+            "output_wires_nJ": 0.5430997736141587,
+            "dynamic_nJ": 5.018041155637551,
+            "fill_leak_nJ": 0.200154241605692,
+            "held_per_cycle_nJ": 0.0007893898269839999,
+            "quiet_execution_leak_nJ": 3.2546542566550314
+          },
+          {
+            "wave": 3,
+            "internal_nJ": 3.2657637049599946,
+            "input_pins_nJ": 0.8094724982883559,
+            "port_wire_nJ": 0.40236874002366685,
+            "interstage_wire_nJ": 0.4004688340905423,
+            "final_wire_nJ": 0.14217254077937463,
+            "output_wires_nJ": 0.5426413748699169,
+            "dynamic_nJ": 5.0202463181419335,
+            "fill_leak_nJ": 0.20016710987235606,
+            "held_per_cycle_nJ": 0.0007837699433519996,
+            "quiet_execution_leak_nJ": 3.2314834764402947
+          }
+        ],
+        "random_unused_scale": [
+          {
+            "wave": 0,
+            "internal_nJ": 4.058032598068682,
+            "input_pins_nJ": 1.0070696267472539,
+            "port_wire_nJ": 0.4633787246099421,
+            "interstage_wire_nJ": 0.5319826859259127,
+            "final_wire_nJ": 0.17111277324804663,
+            "output_wires_nJ": 0.7030954591739593,
+            "dynamic_nJ": 6.231576408599837,
+            "fill_leak_nJ": 0.1998957837150121,
+            "held_per_cycle_nJ": 0.0007813292746159997,
+            "quiet_execution_leak_nJ": 3.221420599241767
+          },
+          {
+            "wave": 1,
+            "internal_nJ": 4.0582208301982625,
+            "input_pins_nJ": 1.006195202430606,
+            "port_wire_nJ": 0.4630302939719401,
+            "interstage_wire_nJ": 0.5316629370494306,
+            "final_wire_nJ": 0.17139589964212265,
+            "output_wires_nJ": 0.7030588366915532,
+            "dynamic_nJ": 6.230505163292362,
+            "fill_leak_nJ": 0.19996790679778012,
+            "held_per_cycle_nJ": 0.0007786922964039998,
+            "quiet_execution_leak_nJ": 3.210548338073691
+          },
+          {
+            "wave": 2,
+            "internal_nJ": 4.062249190485158,
+            "input_pins_nJ": 1.0070600041042739,
+            "port_wire_nJ": 0.4640880559541478,
+            "interstage_wire_nJ": 0.5327017457131161,
+            "final_wire_nJ": 0.17130382807792052,
+            "output_wires_nJ": 0.7040055737910367,
+            "dynamic_nJ": 6.237402824334616,
+            "fill_leak_nJ": 0.20008705076443606,
+            "held_per_cycle_nJ": 0.0007880408886679996,
+            "quiet_execution_leak_nJ": 3.2490925839781624
+          },
+          {
+            "wave": 3,
+            "internal_nJ": 4.067825877149993,
+            "input_pins_nJ": 1.008586765504285,
+            "port_wire_nJ": 0.4647627993138988,
+            "interstage_wire_nJ": 0.5320239510186712,
+            "final_wire_nJ": 0.17236303103082698,
+            "output_wires_nJ": 0.7043869820494981,
+            "dynamic_nJ": 6.245562424017675,
+            "fill_leak_nJ": 0.20010016339460407,
+            "held_per_cycle_nJ": 0.0007820175228359997,
+            "quiet_execution_leak_nJ": 3.224258246652827
+          }
+        ]
+      }
+    },
+    {
+      "incident_coupling_multiplier": 1,
+      "per_stage_wires_fF": [
+        16569.909387837302,
+        4402.186338798837,
+        1584.2094911440097,
+        1075.169355784151,
+        859.0975540524685,
+        781.3922715049296,
+        681.9060935008998,
+        644.4981933077105,
+        652.5930046512001,
+        687.9221205682896,
+        757.6305443615496,
+        887.13081540725,
+        386.44771727560004,
+        312.65940498552976,
+        6963.505122779705
+      ],
+      "output_wires_fF": 20676.34802812215,
+      "port_wire_fF": 16569.90938783729,
+      "random_idle_dynamic_per_cycle_nJ": 0.031278804754749895,
+      "profiles": {
+        "packet_zero": [
+          {
+            "wave": 0,
+            "internal_nJ": 3.4365925173169916,
+            "input_pins_nJ": 0.8419558822564979,
+            "port_wire_nJ": 1.1688246451166675,
+            "interstage_wire_nJ": 0.8502699474535697,
+            "final_wire_nJ": 0.48700569873906585,
+            "output_wires_nJ": 1.3372756461926354,
+            "dynamic_nJ": 6.7846486908827925,
+            "fill_leak_nJ": 0.2049754709849001,
+            "held_per_cycle_nJ": 0.0008040064499280006,
+            "quiet_execution_leak_nJ": 3.314918593053146
+          },
+          {
+            "wave": 1,
+            "internal_nJ": 3.4352127526273857,
+            "input_pins_nJ": 0.8409041235729742,
+            "port_wire_nJ": 1.1673277827727175,
+            "interstage_wire_nJ": 0.8495329442711319,
+            "final_wire_nJ": 0.4859497121254549,
+            "output_wires_nJ": 1.3354826563965867,
+            "dynamic_nJ": 6.778927315369664,
+            "fill_leak_nJ": 0.20504759406766804,
+            "held_per_cycle_nJ": 0.0008013694717160006,
+            "quiet_execution_leak_nJ": 3.3040463318850706
+          },
+          {
+            "wave": 2,
+            "internal_nJ": 3.439019987436172,
+            "input_pins_nJ": 0.8416801538495327,
+            "port_wire_nJ": 1.1708314632510144,
+            "interstage_wire_nJ": 0.8519881907659652,
+            "final_wire_nJ": 0.4865659778188613,
+            "output_wires_nJ": 1.3385541685848266,
+            "dynamic_nJ": 6.790085773121545,
+            "fill_leak_nJ": 0.205166738034324,
+            "held_per_cycle_nJ": 0.0008107180639800005,
+            "quiet_execution_leak_nJ": 3.3425905777895424
+          },
+          {
+            "wave": 3,
+            "internal_nJ": 3.444602319036854,
+            "input_pins_nJ": 0.8432088028628543,
+            "port_wire_nJ": 1.1706854836949017,
+            "interstage_wire_nJ": 0.8499334076669774,
+            "final_wire_nJ": 0.4912838904072072,
+            "output_wires_nJ": 1.3412172980741848,
+            "dynamic_nJ": 6.7997139036687955,
+            "fill_leak_nJ": 0.2051798506644921,
+            "held_per_cycle_nJ": 0.0008046946981480006,
+            "quiet_execution_leak_nJ": 3.3177562404642065
+          }
+        ],
+        "hold_scale": [
+          {
+            "wave": 0,
+            "internal_nJ": 3.2963208795592056,
+            "input_pins_nJ": 0.808022295707658,
+            "port_wire_nJ": 1.1468369368411926,
+            "interstage_wire_nJ": 0.8060770558147878,
+            "final_wire_nJ": 0.475438411209389,
+            "output_wires_nJ": 1.2815154670241768,
+            "dynamic_nJ": 6.532695579132232,
+            "fill_leak_nJ": 0.19993597171948405,
+            "held_per_cycle_nJ": 0.0007820074954999998,
+            "quiet_execution_leak_nJ": 3.224216903946499
+          },
+          {
+            "wave": 1,
+            "internal_nJ": 3.2987165208871336,
+            "input_pins_nJ": 0.8076769434294004,
+            "port_wire_nJ": 1.1463700320710266,
+            "interstage_wire_nJ": 0.8063580812923309,
+            "final_wire_nJ": 0.4743212004335324,
+            "output_wires_nJ": 1.2806792817258632,
+            "dynamic_nJ": 6.533442778113424,
+            "fill_leak_nJ": 0.20002719033286,
+            "held_per_cycle_nJ": 0.0007802473542159996,
+            "quiet_execution_leak_nJ": 3.2169598414325664
+          },
+          {
+            "wave": 2,
+            "internal_nJ": 3.3042439635622722,
+            "input_pins_nJ": 0.8088918456022243,
+            "port_wire_nJ": 1.1504637439587024,
+            "interstage_wire_nJ": 0.8092377553971317,
+            "final_wire_nJ": 0.4752232704770625,
+            "output_wires_nJ": 1.2844610258741942,
+            "dynamic_nJ": 6.548060578997394,
+            "fill_leak_nJ": 0.200154241605692,
+            "held_per_cycle_nJ": 0.0007893898269839999,
+            "quiet_execution_leak_nJ": 3.2546542566550314
+          },
+          {
+            "wave": 3,
+            "internal_nJ": 3.305968338575999,
+            "input_pins_nJ": 0.8094724982883559,
+            "port_wire_nJ": 1.1492931291151336,
+            "interstage_wire_nJ": 0.8061879626737251,
+            "final_wire_nJ": 0.4794189751944357,
+            "output_wires_nJ": 1.2856069378681607,
+            "dynamic_nJ": 6.550340903847649,
+            "fill_leak_nJ": 0.20016710987235606,
+            "held_per_cycle_nJ": 0.0007837699433519996,
+            "quiet_execution_leak_nJ": 3.2314834764402947
+          }
+        ],
+        "random_unused_scale": [
+          {
+            "wave": 0,
+            "internal_nJ": 4.113478603804943,
+            "input_pins_nJ": 1.0070696267472539,
+            "port_wire_nJ": 1.281707729960298,
+            "interstage_wire_nJ": 1.0623855735114274,
+            "final_wire_nJ": 0.5386520881868094,
+            "output_wires_nJ": 1.601037661698237,
+            "dynamic_nJ": 8.00329362221073,
+            "fill_leak_nJ": 0.1998957837150121,
+            "held_per_cycle_nJ": 0.0007813292746159997,
+            "quiet_execution_leak_nJ": 3.221420599241767
+          },
+          {
+            "wave": 1,
+            "internal_nJ": 4.113694161940983,
+            "input_pins_nJ": 1.006195202430606,
+            "port_wire_nJ": 1.2811112075604931,
+            "interstage_wire_nJ": 1.0618421511332563,
+            "final_wire_nJ": 0.5375813243275528,
+            "output_wires_nJ": 1.5994234754608092,
+            "dynamic_nJ": 8.000424047392892,
+            "fill_leak_nJ": 0.19996790679778012,
+            "held_per_cycle_nJ": 0.0007786922964039998,
+            "quiet_execution_leak_nJ": 3.210548338073691
+          },
+          {
+            "wave": 2,
+            "internal_nJ": 4.117830146813172,
+            "input_pins_nJ": 1.0070600041042739,
+            "port_wire_nJ": 1.285020521727518,
+            "interstage_wire_nJ": 1.0642982601472406,
+            "final_wire_nJ": 0.5382387263962445,
+            "output_wires_nJ": 1.602536986543485,
+            "dynamic_nJ": 8.01244765918845,
+            "fill_leak_nJ": 0.20008705076443606,
+            "held_per_cycle_nJ": 0.0007880408886679996,
+            "quiet_execution_leak_nJ": 3.2490925839781624
+          },
+          {
+            "wave": 3,
+            "internal_nJ": 4.123419543436846,
+            "input_pins_nJ": 1.008586765504285,
+            "port_wire_nJ": 1.284550619370232,
+            "interstage_wire_nJ": 1.0624855105478324,
+            "final_wire_nJ": 0.5428653195164013,
+            "output_wires_nJ": 1.6053508300642336,
+            "dynamic_nJ": 8.021907758375598,
+            "fill_leak_nJ": 0.20010016339460407,
+            "held_per_cycle_nJ": 0.0007820175228359997,
+            "quiet_execution_leak_nJ": 3.224258246652827
+          }
+        ]
+      }
+    }
+  ],
+  "absolute_path_budget": true,
+  "includes_original_sink_pins": false,
+  "signoff": false
+}

@@ -1,0 +1,15 @@
+{
+  "dispatch_sha256": "b18d4b5700954778f3a7a83d80c62af77766351f5e49c7f0a6bdd9b054a7bb78",
+  "index_sha256": "8d02d9e3a9e85301e2603a4eb689a82fa35158e00620530a1719cfcaf5a96b30",
+  "fixture_sha256": "e9567d9fc3bd8b946a03695317b9b8da2060be874385952b88957b37fbfbb4f4",
+  "matched_fixture_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "checked_rounds": 1805,
+  "checked_commands": 115480,
+  "cycles": 9465910,
+  "source_sha256": "b9b2d712dbfd9dbcbb56182ff7181974117f491c6bf4c6e60ecbdde580931bd2"
+}

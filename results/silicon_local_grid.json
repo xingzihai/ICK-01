@@ -1,0 +1,257 @@
+{
+  "sources": {
+    "RM_IHPSG13_1P_2048x32_c2_bm_bist.lef": "1d433772d835806f84533a295c8eb36c5d28859c342350bd9e35fb2dc0dedfd0",
+    "RM_IHPSG13_1P_2048x64_c2_bm_bist.lef": "630e1f2efcf0c4c512fa53760bb7451f4fcf7155e6265d887c936dcf65be4bea",
+    "RM_IHPSG13_1P_1024x16_c2_bm_bist.lef": "a3eb8384eb52222fddc36d042a2fef81deb6f048fd7b825ad91e3cae00179d0a",
+    "RM_IHPSG13_1P_256x64_c2_bm_bist.lef": "246405148ef9df63af32d955f20491c4d087678d03cbfec3eb3ad6653fc8d4c3",
+    "partition.lef": "4951bbea7e55c904a53a83a561c6ee93cb9245aa950f317fa4b7df9653dd23d3",
+    "floor.def": "7e00e0c697b3f37e83526abf08aa3ff7b0cebc79655f67c9be5ccfd10cdd8f44"
+  },
+  "blocks": {
+    "RM_IHPSG13_1P_256x64_c2_bm_bist": 20,
+    "ick_projection": 16,
+    "RM_IHPSG13_1P_2048x32_c2_bm_bist": 32,
+    "RM_IHPSG13_1P_2048x64_c2_bm_bist": 32,
+    "RM_IHPSG13_1P_1024x16_c2_bm_bist": 16
+  },
+  "orientations": {
+    "N": 58,
+    "FS": 58
+  },
+  "rails": {
+    "VDD": {
+      "arrays": {
+        "5": 23949,
+        "4": 95324,
+        "6": 4730,
+        "3": 43200,
+        "2": 43200,
+        "1": 43200
+      },
+      "cuts": {
+        "5": 71777,
+        "4": 1546308,
+        "6": 9680,
+        "3": 129600,
+        "2": 129600,
+        "1": 129600
+      },
+      "components": 1,
+      "rectangles": 20795,
+      "macro_rectangles": 10320
+    },
+    "VSS": {
+      "arrays": {
+        "5": 24381,
+        "4": 96512,
+        "6": 4785,
+        "3": 43486,
+        "2": 43486,
+        "1": 43486
+      },
+      "cuts": {
+        "5": 73097,
+        "4": 1549344,
+        "6": 9790,
+        "3": 130458,
+        "2": 130458,
+        "1": 130458
+      },
+      "components": 1,
+      "rectangles": 16151,
+      "macro_rectangles": 5728
+    }
+  },
+  "terminals": [
+    {
+      "pin": "VDD",
+      "cell": "ick_projection",
+      "layer": 4,
+      "count": 336,
+      "min_contacts": 23,
+      "histogram": {
+        "23": 336
+      }
+    },
+    {
+      "pin": "VDD",
+      "cell": "ick_projection",
+      "layer": 5,
+      "count": 368,
+      "min_contacts": 28,
+      "histogram": {
+        "28": 92,
+        "29": 276
+      }
+    },
+    {
+      "pin": "VDD!",
+      "cell": "RM_IHPSG13_1P_1024x16_c2_bm_bist",
+      "layer": 4,
+      "count": 320,
+      "min_contacts": 1,
+      "histogram": {
+        "1": 128,
+        "2": 128,
+        "11": 48,
+        "12": 16
+      }
+    },
+    {
+      "pin": "VDD!",
+      "cell": "RM_IHPSG13_1P_2048x32_c2_bm_bist",
+      "layer": 4,
+      "count": 1152,
+      "min_contacts": 1,
+      "histogram": {
+        "1": 768,
+        "2": 256,
+        "20": 64,
+        "21": 64
+      }
+    },
+    {
+      "pin": "VDD!",
+      "cell": "RM_IHPSG13_1P_2048x64_c2_bm_bist",
+      "layer": 4,
+      "count": 2176,
+      "min_contacts": 1,
+      "histogram": {
+        "1": 1536,
+        "2": 512,
+        "20": 64,
+        "21": 64
+      }
+    },
+    {
+      "pin": "VDD!",
+      "cell": "RM_IHPSG13_1P_256x64_c2_bm_bist",
+      "layer": 4,
+      "count": 1360,
+      "min_contacts": 1,
+      "histogram": {
+        "1": 640,
+        "2": 640,
+        "4": 80
+      }
+    },
+    {
+      "pin": "VDDARRAY!",
+      "cell": "RM_IHPSG13_1P_1024x16_c2_bm_bist",
+      "layer": 4,
+      "count": 256,
+      "min_contacts": 9,
+      "histogram": {
+        "9": 64,
+        "10": 192
+      }
+    },
+    {
+      "pin": "VDDARRAY!",
+      "cell": "RM_IHPSG13_1P_2048x32_c2_bm_bist",
+      "layer": 4,
+      "count": 1024,
+      "min_contacts": 19,
+      "histogram": {
+        "19": 1024
+      }
+    },
+    {
+      "pin": "VDDARRAY!",
+      "cell": "RM_IHPSG13_1P_2048x64_c2_bm_bist",
+      "layer": 4,
+      "count": 2048,
+      "min_contacts": 19,
+      "histogram": {
+        "19": 2048
+      }
+    },
+    {
+      "pin": "VDDARRAY!",
+      "cell": "RM_IHPSG13_1P_256x64_c2_bm_bist",
+      "layer": 4,
+      "count": 1280,
+      "min_contacts": 2,
+      "histogram": {
+        "2": 640,
+        "3": 640
+      }
+    },
+    {
+      "pin": "VSS",
+      "cell": "ick_projection",
+      "layer": 4,
+      "count": 352,
+      "min_contacts": 23,
+      "histogram": {
+        "23": 352
+      }
+    },
+    {
+      "pin": "VSS",
+      "cell": "ick_projection",
+      "layer": 5,
+      "count": 368,
+      "min_contacts": 30,
+      "histogram": {
+        "30": 368
+      }
+    },
+    {
+      "pin": "VSS!",
+      "cell": "RM_IHPSG13_1P_1024x16_c2_bm_bist",
+      "layer": 4,
+      "count": 320,
+      "min_contacts": 11,
+      "histogram": {
+        "11": 160,
+        "12": 160
+      }
+    },
+    {
+      "pin": "VSS!",
+      "cell": "RM_IHPSG13_1P_2048x32_c2_bm_bist",
+      "layer": 4,
+      "count": 1152,
+      "min_contacts": 20,
+      "histogram": {
+        "20": 288,
+        "21": 864
+      }
+    },
+    {
+      "pin": "VSS!",
+      "cell": "RM_IHPSG13_1P_2048x64_c2_bm_bist",
+      "layer": 4,
+      "count": 2176,
+      "min_contacts": 20,
+      "histogram": {
+        "20": 544,
+        "21": 1632
+      }
+    },
+    {
+      "pin": "VSS!",
+      "cell": "RM_IHPSG13_1P_256x64_c2_bm_bist",
+      "layer": 4,
+      "count": 1360,
+      "min_contacts": 3,
+      "histogram": {
+        "3": 680,
+        "4": 680
+      }
+    }
+  ],
+  "contacts_beyond_metal": {},
+  "m4_m5_crossings": 191836,
+  "omitted_crossings": [],
+  "script_sha256": "14983142af19463606c1de03b05659db8dd536ed6c58978d4f75230765b5a38e",
+  "pin_to_net": {
+    "VDD": "VDD",
+    "VDD!": "VDD",
+    "VDDARRAY!": "VDD",
+    "VSS": "VSS",
+    "VSS!": "VSS"
+  },
+  "signoff": false
+}

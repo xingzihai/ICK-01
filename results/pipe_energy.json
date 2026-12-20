@@ -1,0 +1,1466 @@
+{
+  "schema": 1,
+  "sources": {
+    "tools/pipe_energy.py": "9c3b0ad90410351345e1a9c7b1433364c1464f7b3e80b7179100a8bb0aeecaf5",
+    "constraints/pipe_energy.tcl": "0e6233c3601cf249c515aa3d90731e52690a8c1ab429d656bd7f94c5a44afd28",
+    "tools/projection_activity.cpp": "6689785c8b0f85ec3395f74f5b7e93347e8c60862bae798c3f9d6ebd430ff53f",
+    "configs/sg13g2.json": "7557b39f8db7b1f4b2688b7b453ef81b9d8d3288e7f4c9bac54aca94086ecff7",
+    "tools/projection.py": "1de7e7c83397f57ab3897d1e3c6da5714541117e443b1eb628fbf6f6a08da37e",
+    "tools/pipe_reduce.py": "68ad574f58da7ed6907ed0917f14aec2df862cd643d7cb72069b372d8325fbff",
+    "results/projection_fixtures.json": "6392089d03485137e14ebe7b41e992c3a162d4aac4c01afe3e77347f996bdb3f",
+    "rtl/ick_projection.sv": "8dfe096aca8571d277d7667e39eb1b87641b140262dbc05e39f435bd0524ac8a",
+    "rtl/ick_pipe_projection.sv": "b544485c84ada5247c599f197ffe841e2240f5142c893d6f9d11f03d98b0280d",
+    "rtl/ick_pipe_reduce.sv": "27a8667999e323fab6ea8cb62b3c656a0ac7466c06c46dd25ad710b6b57a2dd3"
+  },
+  "pdk_commit": "e73adb4045731ddec21634146d536380057f6a26",
+  "fixture_sha256": "c484945790a991457598ca5c6068cf5a0f5ebb17f2be5661f4bd18934cdea72d",
+  "active_input_vcd_sha256": "2fa3870737ef6c0a1dc90d9a841bcbfdc792f06f4f75b68f583a3fc52d28edd3",
+  "expected_fp32_sha256": "2be8e5386e05d7a6b424067a4acc79a1378cf0a52f88f27e958fdece098c31f3",
+  "samples": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "mac_per_tile": 262144,
+  "voltage": 1.2,
+  "scope": "TT global-route PE load charging only. No glitch, leakage, internal, feeder or SRAM cost.",
+  "raw_power_limitation": "OpenSTA input-only propagation reports zero sequential switching; unsuitable for total power.",
+  "designs": {
+    "silicon": {
+      "artifacts": {
+        "global.odb": "35ff28bae6e597aac95048a0c622657d29c15a1de7c823897ff1fd552965f364",
+        "post.v": "aa15fd47baf5acaedf534e2c4d02fef341b3dc505b6ef36d43bf3e6945ae903a"
+      },
+      "activity": {
+        "net_count": 42800,
+        "clock_nets": 639,
+        "register_count": 3049,
+        "dummy_clock_loads": 259,
+        "phases": {
+          "qwen_window_0": {
+            "cycles": 4121,
+            "register_edges": 492708,
+            "output_edges": 926,
+            "data_rises": 20201273,
+            "data_falls": 20201027,
+            "charging_pJ_cycle": {
+              "external_input": 15.67113,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.712748,
+              "logic_output": 124.84335,
+              "pin": 93.029498,
+              "wire": 92.546665
+            },
+            "total_charging_pJ_cycle": 185.576163,
+            "local_charging_pJ_cycle": 169.792412,
+            "local_charging_nJ": 699.71453,
+            "local_charging_fJ_MAC": 2669.199103
+          },
+          "qwen_window_1": {
+            "cycles": 4121,
+            "register_edges": 494581,
+            "output_edges": 966,
+            "data_rises": 20210113,
+            "data_falls": 20209794,
+            "charging_pJ_cycle": {
+              "external_input": 15.743431,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.724002,
+              "logic_output": 125.087003,
+              "pin": 93.162758,
+              "wire": 92.740613
+            },
+            "total_charging_pJ_cycle": 185.903371,
+            "local_charging_pJ_cycle": 170.047319,
+            "local_charging_nJ": 700.765002,
+            "local_charging_fJ_MAC": 2673.206338
+          },
+          "qwen_window_2": {
+            "cycles": 4121,
+            "register_edges": 465643,
+            "output_edges": 897,
+            "data_rises": 19022941,
+            "data_falls": 19022586,
+            "charging_pJ_cycle": {
+              "external_input": 15.063046,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.569037,
+              "logic_output": 118.596113,
+              "pin": 89.486391,
+              "wire": 89.090739
+            },
+            "total_charging_pJ_cycle": 178.57713,
+            "local_charging_pJ_cycle": 163.401463,
+            "local_charging_nJ": 673.377429,
+            "local_charging_fJ_MAC": 2568.731037
+          },
+          "qwen_window_3": {
+            "cycles": 4121,
+            "register_edges": 497024,
+            "output_edges": 909,
+            "data_rises": 20027864,
+            "data_falls": 20027467,
+            "charging_pJ_cycle": {
+              "external_input": 15.658716,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.734189,
+              "logic_output": 124.211966,
+              "pin": 92.646833,
+              "wire": 92.306973
+            },
+            "total_charging_pJ_cycle": 184.953805,
+            "local_charging_pJ_cycle": 169.182468,
+            "local_charging_nJ": 697.200952,
+            "local_charging_fJ_MAC": 2659.610566
+          },
+          "qwen_window_4": {
+            "cycles": 4121,
+            "register_edges": 488004,
+            "output_edges": 922,
+            "data_rises": 20150042,
+            "data_falls": 20150030,
+            "charging_pJ_cycle": {
+              "external_input": 15.706161,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.68589,
+              "logic_output": 124.771901,
+              "pin": 92.961076,
+              "wire": 92.55181
+            },
+            "total_charging_pJ_cycle": 185.512886,
+            "local_charging_pJ_cycle": 169.694104,
+            "local_charging_nJ": 699.309404,
+            "local_charging_fJ_MAC": 2667.65367
+          },
+          "qwen_window_5": {
+            "cycles": 4121,
+            "register_edges": 489386,
+            "output_edges": 938,
+            "data_rises": 20222966,
+            "data_falls": 20222636,
+            "charging_pJ_cycle": {
+              "external_input": 15.679326,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.68231,
+              "logic_output": 124.985875,
+              "pin": 93.071362,
+              "wire": 92.625082
+            },
+            "total_charging_pJ_cycle": 185.696444,
+            "local_charging_pJ_cycle": 169.904498,
+            "local_charging_nJ": 700.176437,
+            "local_charging_fJ_MAC": 2670.961139
+          },
+          "qwen_window_6": {
+            "cycles": 4121,
+            "register_edges": 495065,
+            "output_edges": 917,
+            "data_rises": 20249943,
+            "data_falls": 20249691,
+            "charging_pJ_cycle": {
+              "external_input": 15.695445,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.706573,
+              "logic_output": 125.268549,
+              "pin": 93.237195,
+              "wire": 92.782307
+            },
+            "total_charging_pJ_cycle": 186.019501,
+            "local_charging_pJ_cycle": 170.211435,
+            "local_charging_nJ": 701.441325,
+            "local_charging_fJ_MAC": 2675.786306
+          },
+          "qwen_window_7": {
+            "cycles": 4121,
+            "register_edges": 470493,
+            "output_edges": 934,
+            "data_rises": 20080748,
+            "data_falls": 20080441,
+            "charging_pJ_cycle": {
+              "external_input": 15.737563,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.646654,
+              "logic_output": 124.533482,
+              "pin": 92.809543,
+              "wire": 92.45709
+            },
+            "total_charging_pJ_cycle": 185.266633,
+            "local_charging_pJ_cycle": 169.41645,
+            "local_charging_nJ": 698.165189,
+            "local_charging_fJ_MAC": 2663.288836
+          },
+          "qwen_window_8": {
+            "cycles": 4121,
+            "register_edges": 497789,
+            "output_edges": 871,
+            "data_rises": 20216353,
+            "data_falls": 20215845,
+            "charging_pJ_cycle": {
+              "external_input": 15.726072,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.726912,
+              "logic_output": 125.091995,
+              "pin": 93.130486,
+              "wire": 92.763427
+            },
+            "total_charging_pJ_cycle": 185.893913,
+            "local_charging_pJ_cycle": 170.05522,
+            "local_charging_nJ": 700.797563,
+            "local_charging_fJ_MAC": 2673.330546
+          },
+          "qwen_window_9": {
+            "cycles": 4121,
+            "register_edges": 500163,
+            "output_edges": 943,
+            "data_rises": 20245943,
+            "data_falls": 20245605,
+            "charging_pJ_cycle": {
+              "external_input": 15.641013,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.729446,
+              "logic_output": 125.143088,
+              "pin": 93.179044,
+              "wire": 92.683437
+            },
+            "total_charging_pJ_cycle": 185.862481,
+            "local_charging_pJ_cycle": 170.108847,
+            "local_charging_nJ": 701.01856,
+            "local_charging_fJ_MAC": 2674.173583
+          },
+          "qwen_window_10": {
+            "cycles": 4121,
+            "register_edges": 499293,
+            "output_edges": 891,
+            "data_rises": 20077538,
+            "data_falls": 20077155,
+            "charging_pJ_cycle": {
+              "external_input": 15.647743,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.735698,
+              "logic_output": 124.322566,
+              "pin": 92.750439,
+              "wire": 92.304502
+            },
+            "total_charging_pJ_cycle": 185.054941,
+            "local_charging_pJ_cycle": 169.294577,
+            "local_charging_nJ": 697.662951,
+            "local_charging_fJ_MAC": 2661.372951
+          },
+          "qwen_window_11": {
+            "cycles": 4121,
+            "register_edges": 496998,
+            "output_edges": 917,
+            "data_rises": 19978153,
+            "data_falls": 19977965,
+            "charging_pJ_cycle": {
+              "external_input": 15.672565,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.725812,
+              "logic_output": 123.83949,
+              "pin": 92.445695,
+              "wire": 92.141106
+            },
+            "total_charging_pJ_cycle": 184.586801,
+            "local_charging_pJ_cycle": 168.801615,
+            "local_charging_nJ": 695.631455,
+            "local_charging_fJ_MAC": 2653.623409
+          },
+          "qwen_window_12": {
+            "cycles": 4121,
+            "register_edges": 465474,
+            "output_edges": 941,
+            "data_rises": 18986716,
+            "data_falls": 18986510,
+            "charging_pJ_cycle": {
+              "external_input": 15.054096,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.569087,
+              "logic_output": 118.523288,
+              "pin": 89.428334,
+              "wire": 89.067071
+            },
+            "total_charging_pJ_cycle": 178.495404,
+            "local_charging_pJ_cycle": 163.328687,
+            "local_charging_nJ": 673.077521,
+            "local_charging_fJ_MAC": 2567.586979
+          },
+          "qwen_window_13": {
+            "cycles": 4121,
+            "register_edges": 500152,
+            "output_edges": 933,
+            "data_rises": 20109957,
+            "data_falls": 20109245,
+            "charging_pJ_cycle": {
+              "external_input": 15.600184,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.736867,
+              "logic_output": 124.597178,
+              "pin": 92.878073,
+              "wire": 92.40509
+            },
+            "total_charging_pJ_cycle": 185.283163,
+            "local_charging_pJ_cycle": 169.570358,
+            "local_charging_nJ": 698.799446,
+            "local_charging_fJ_MAC": 2665.708336
+          },
+          "qwen_window_14": {
+            "cycles": 4121,
+            "register_edges": 502367,
+            "output_edges": 888,
+            "data_rises": 20198159,
+            "data_falls": 20197902,
+            "charging_pJ_cycle": {
+              "external_input": 15.643339,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.74811,
+              "logic_output": 124.860375,
+              "pin": 93.037827,
+              "wire": 92.562931
+            },
+            "total_charging_pJ_cycle": 185.600758,
+            "local_charging_pJ_cycle": 169.844798,
+            "local_charging_nJ": 699.930414,
+            "local_charging_fJ_MAC": 2670.022636
+          },
+          "qwen_window_15": {
+            "cycles": 4121,
+            "register_edges": 498764,
+            "output_edges": 873,
+            "data_rises": 20089738,
+            "data_falls": 20089444,
+            "charging_pJ_cycle": {
+              "external_input": 15.689359,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.730631,
+              "logic_output": 124.283582,
+              "pin": 92.685023,
+              "wire": 92.367484
+            },
+            "total_charging_pJ_cycle": 185.052507,
+            "local_charging_pJ_cycle": 169.250527,
+            "local_charging_nJ": 697.481422,
+            "local_charging_fJ_MAC": 2660.680475
+          },
+          "qwen_window_16": {
+            "cycles": 4121,
+            "register_edges": 498664,
+            "output_edges": 1083,
+            "data_rises": 20146319,
+            "data_falls": 20146393,
+            "charging_pJ_cycle": {
+              "external_input": 15.710432,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.721316,
+              "logic_output": 124.94084,
+              "pin": 93.013333,
+              "wire": 92.708189
+            },
+            "total_charging_pJ_cycle": 185.721521,
+            "local_charging_pJ_cycle": 169.898469,
+            "local_charging_nJ": 700.151591,
+            "local_charging_fJ_MAC": 2670.86636
+          },
+          "qwen_window_17": {
+            "cycles": 4121,
+            "register_edges": 495120,
+            "output_edges": 1068,
+            "data_rises": 20072300,
+            "data_falls": 20071930,
+            "charging_pJ_cycle": {
+              "external_input": 15.623297,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.7086,
+              "logic_output": 124.476553,
+              "pin": 92.769349,
+              "wire": 92.388036
+            },
+            "total_charging_pJ_cycle": 185.157385,
+            "local_charging_pJ_cycle": 169.421467,
+            "local_charging_nJ": 698.185864,
+            "local_charging_fJ_MAC": 2663.367707
+          },
+          "qwen_window_18": {
+            "cycles": 4121,
+            "register_edges": 498143,
+            "output_edges": 1033,
+            "data_rises": 20052874,
+            "data_falls": 20052710,
+            "charging_pJ_cycle": {
+              "external_input": 15.75169,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.719164,
+              "logic_output": 124.478421,
+              "pin": 92.765022,
+              "wire": 92.533187
+            },
+            "total_charging_pJ_cycle": 185.298209,
+            "local_charging_pJ_cycle": 169.433899,
+            "local_charging_nJ": 698.237096,
+            "local_charging_fJ_MAC": 2663.56314
+          },
+          "qwen_window_19": {
+            "cycles": 4121,
+            "register_edges": 438294,
+            "output_edges": 964,
+            "data_rises": 19709368,
+            "data_falls": 19708393,
+            "charging_pJ_cycle": {
+              "external_input": 15.378419,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.479887,
+              "logic_output": 122.369402,
+              "pin": 91.582579,
+              "wire": 90.994064
+            },
+            "total_charging_pJ_cycle": 182.576643,
+            "local_charging_pJ_cycle": 167.085603,
+            "local_charging_nJ": 688.55977,
+            "local_charging_fJ_MAC": 2626.647073
+          },
+          "qwen_window_20": {
+            "cycles": 4121,
+            "register_edges": 497710,
+            "output_edges": 1112,
+            "data_rises": 20044125,
+            "data_falls": 20044325,
+            "charging_pJ_cycle": {
+              "external_input": 15.700547,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.721733,
+              "logic_output": 124.266603,
+              "pin": 92.662379,
+              "wire": 92.37544
+            },
+            "total_charging_pJ_cycle": 185.037818,
+            "local_charging_pJ_cycle": 169.22465,
+            "local_charging_nJ": 697.374783,
+            "local_charging_fJ_MAC": 2660.273677
+          },
+          "qwen_window_21": {
+            "cycles": 4121,
+            "register_edges": 496498,
+            "output_edges": 1068,
+            "data_rises": 20128712,
+            "data_falls": 20128110,
+            "charging_pJ_cycle": {
+              "external_input": 15.625256,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.719758,
+              "logic_output": 124.679927,
+              "pin": 92.90463,
+              "wire": 92.469245
+            },
+            "total_charging_pJ_cycle": 185.373875,
+            "local_charging_pJ_cycle": 169.635998,
+            "local_charging_nJ": 699.069949,
+            "local_charging_fJ_MAC": 2666.740224
+          },
+          "qwen_window_22": {
+            "cycles": 4121,
+            "register_edges": 498860,
+            "output_edges": 896,
+            "data_rises": 19997968,
+            "data_falls": 19997698,
+            "charging_pJ_cycle": {
+              "external_input": 15.627821,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.735399,
+              "logic_output": 124.068357,
+              "pin": 92.600276,
+              "wire": 92.180235
+            },
+            "total_charging_pJ_cycle": 184.780511,
+            "local_charging_pJ_cycle": 169.04007,
+            "local_charging_nJ": 696.614127,
+            "local_charging_fJ_MAC": 2657.372005
+          },
+          "qwen_window_23": {
+            "cycles": 4121,
+            "register_edges": 497501,
+            "output_edges": 913,
+            "data_rises": 19961214,
+            "data_falls": 19960978,
+            "charging_pJ_cycle": {
+              "external_input": 15.578226,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 1.728831,
+              "logic_output": 123.858479,
+              "pin": 92.462669,
+              "wire": 92.051801
+            },
+            "total_charging_pJ_cycle": 184.51447,
+            "local_charging_pJ_cycle": 168.823623,
+            "local_charging_nJ": 695.722151,
+            "local_charging_fJ_MAC": 2653.969386
+          },
+          "idle_held": {
+            "cycles": 256,
+            "register_edges": 0,
+            "output_edges": 0,
+            "data_rises": 0,
+            "data_falls": 0,
+            "charging_pJ_cycle": {
+              "external_input": 0.0,
+              "clock_root": 0.112621,
+              "clock_tree": 43.236313,
+              "register_output": 0.0,
+              "logic_output": 0.0,
+              "pin": 25.075974,
+              "wire": 18.27296
+            },
+            "total_charging_pJ_cycle": 43.348934,
+            "local_charging_pJ_cycle": 43.236313,
+            "local_charging_nJ": 11.068496,
+            "local_charging_fJ_MAC": null
+          }
+        }
+      },
+      "ideal_row_gate": {
+        "rows": 16,
+        "bits_per_row": 128,
+        "cell_types": {
+          "sg13g2_dfrbpq_1": 2048
+        },
+        "clock_leaves": 319,
+        "mixed_leaves": 318,
+        "leaves_with_non_result_flops": 93,
+        "exact_load_leaf_matches": 131,
+        "nominal_pin_fF": 2.76976,
+        "max_pin_fF": 3.16911,
+        "suppressed_edges": 8437760,
+        "nominal_saved_pin_nJ": 33.653621,
+        "max_saved_pin_nJ": 38.505873
+      },
+      "raw": {
+        "0.1": {
+          "period_ns": 10,
+          "setup_slack_ns": -6.12215,
+          "hold_slack_ns": 0.08333,
+          "annotated_inputs": 0,
+          "power_mW": {
+            "Sequential": {
+              "internal": 16.3539387,
+              "switching": 0.0,
+              "leakage": 0.00137932,
+              "total": 16.3553189
+            },
+            "Combinational": {
+              "internal": 101.054534,
+              "switching": 200.987041,
+              "leakage": 0.00631493,
+              "total": 302.047908
+            },
+            "Clock": {
+              "internal": 5.41709037,
+              "switching": 4.32363106,
+              "leakage": 0.00052065,
+              "total": 9.74124204
+            },
+            "Total": {
+              "internal": 122.82455,
+              "switching": 205.310628,
+              "leakage": 0.00821514,
+              "total": 328.143418
+            }
+          }
+        },
+        "0.3": {
+          "period_ns": 10,
+          "setup_slack_ns": -6.12215,
+          "hold_slack_ns": 0.08333,
+          "annotated_inputs": 0,
+          "power_mW": {
+            "Sequential": {
+              "internal": 16.3539387,
+              "switching": 0.0,
+              "leakage": 0.00137932,
+              "total": 16.3553189
+            },
+            "Combinational": {
+              "internal": 303.164244,
+              "switching": 602.961242,
+              "leakage": 0.00631493,
+              "total": 906.131804
+            },
+            "Clock": {
+              "internal": 5.41709037,
+              "switching": 4.32363106,
+              "leakage": 0.00052065,
+              "total": 9.74124204
+            },
+            "Total": {
+              "internal": 324.910194,
+              "switching": 607.284963,
+              "leakage": 0.00821514,
+              "total": 932.203412
+            }
+          }
+        },
+        "0.5": {
+          "period_ns": 10,
+          "setup_slack_ns": -6.12215,
+          "hold_slack_ns": 0.08333,
+          "annotated_inputs": 0,
+          "power_mW": {
+            "Sequential": {
+              "internal": 16.3539387,
+              "switching": 0.0,
+              "leakage": 0.00137932,
+              "total": 16.3553189
+            },
+            "Combinational": {
+              "internal": 505.269885,
+              "switching": 1004.93872,
+              "leakage": 0.00631493,
+              "total": 1510.21492
+            },
+            "Clock": {
+              "internal": 5.41709037,
+              "switching": 4.32363106,
+              "leakage": 0.00052065,
+              "total": 9.74124204
+            },
+            "Total": {
+              "internal": 527.008235,
+              "switching": 1009.2603,
+              "leakage": 0.00821514,
+              "total": 1536.2767
+            }
+          }
+        },
+        "inputs": {
+          "period_ns": 10,
+          "setup_slack_ns": -6.12215,
+          "hold_slack_ns": 0.08333,
+          "annotated_inputs": 801,
+          "power_mW": {
+            "Sequential": {
+              "internal": 16.3539387,
+              "switching": 0.0,
+              "leakage": 0.00137932,
+              "total": 16.3553189
+            },
+            "Combinational": {
+              "internal": 0.09566476,
+              "switching": 0.07560421,
+              "leakage": 0.00619298,
+              "total": 0.17746195
+            },
+            "Clock": {
+              "internal": 5.41709037,
+              "switching": 4.32363106,
+              "leakage": 0.00052065,
+              "total": 9.74124204
+            },
+            "Total": {
+              "internal": 21.8666494,
+              "switching": 4.39923629,
+              "leakage": 0.00809304,
+              "total": 26.2739789
+            }
+          }
+        },
+        "inputs_20": {
+          "period_ns": 20,
+          "setup_slack_ns": 3.87785,
+          "hold_slack_ns": 0.08333,
+          "annotated_inputs": 801,
+          "power_mW": {
+            "Sequential": {
+              "internal": 8.17696936,
+              "switching": 0.0,
+              "leakage": 0.00137932,
+              "total": 8.17834865
+            },
+            "Combinational": {
+              "internal": 0.04783238,
+              "switching": 0.0378021,
+              "leakage": 0.00619298,
+              "total": 0.09182746
+            },
+            "Clock": {
+              "internal": 2.70854519,
+              "switching": 2.16181553,
+              "leakage": 0.00052065,
+              "total": 4.87088133
+            },
+            "Total": {
+              "internal": 10.9333247,
+              "switching": 2.19961815,
+              "leakage": 0.00809304,
+              "total": 13.141036
+            }
+          }
+        }
+      },
+      "summary": {
+        "mean_local_nJ": 696.186039,
+        "min_local_nJ": 673.077521,
+        "max_local_nJ": 701.441325,
+        "mean_local_fJ_MAC": 2655.738979,
+        "mean_register_edges": 490612.25,
+        "clock_nJ": 178.176846,
+        "clock_percent": 25.59328,
+        "pin_gate_max_percent": 5.53097,
+        "power_clock_switching_pJ": 43.236311
+      },
+      "vector_sha256": "fc46e5f1a7b045bdba3261b8bbe17cb1eb9858c455d657d358a2b53b6448246d",
+      "counts_sha256": "1256443cc9276eec98716bf12ed191677448dc3947b99c3bba1b324f590acef5"
+    },
+    "pipe": {
+      "artifacts": {
+        "global.odb": "88bf6f3bd56e0eab5e967dc5b47f19166bc2ef6bfbcea5ad18d3a1ebee7a3e3f",
+        "post.v": "ffdd190775bdb8449e24c12ab8b90b2db20c6b9eb6cb653dac4051a7df99dd47"
+      },
+      "activity": {
+        "net_count": 53865,
+        "clock_nets": 1210,
+        "register_count": 5381,
+        "dummy_clock_loads": 615,
+        "phases": {
+          "qwen_window_0": {
+            "cycles": 4135,
+            "register_edges": 3620176,
+            "output_edges": 926,
+            "data_rises": 24541739,
+            "data_falls": 24541484,
+            "charging_pJ_cycle": {
+              "external_input": 14.772744,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.230467,
+              "logic_output": 127.77775,
+              "pin": 122.082649,
+              "wire": 117.59838
+            },
+            "total_charging_pJ_cycle": 239.681029,
+            "local_charging_pJ_cycle": 224.739913,
+            "local_charging_nJ": 929.29954,
+            "local_charging_fJ_MAC": 3544.996414
+          },
+          "qwen_window_1": {
+            "cycles": 4135,
+            "register_edges": 3622803,
+            "output_edges": 966,
+            "data_rises": 24547890,
+            "data_falls": 24547552,
+            "charging_pJ_cycle": {
+              "external_input": 14.899164,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.23486,
+              "logic_output": 127.933133,
+              "pin": 122.188552,
+              "wire": 117.778673
+            },
+            "total_charging_pJ_cycle": 239.967225,
+            "local_charging_pJ_cycle": 224.899689,
+            "local_charging_nJ": 929.960214,
+            "local_charging_fJ_MAC": 3547.516684
+          },
+          "qwen_window_2": {
+            "cycles": 4135,
+            "register_edges": 3409199,
+            "output_edges": 897,
+            "data_rises": 23112619,
+            "data_falls": 23112335,
+            "charging_pJ_cycle": {
+              "external_input": 14.207499,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 16.198561,
+              "logic_output": 121.525208,
+              "pin": 118.23079,
+              "wire": 113.600546
+            },
+            "total_charging_pJ_cycle": 231.831336,
+            "local_charging_pJ_cycle": 217.455465,
+            "local_charging_nJ": 899.178349,
+            "local_charging_fJ_MAC": 3430.09319
+          },
+          "qwen_window_3": {
+            "cycles": 4135,
+            "register_edges": 3625453,
+            "output_edges": 909,
+            "data_rises": 24360665,
+            "data_falls": 24360201,
+            "charging_pJ_cycle": {
+              "external_input": 14.796864,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.260395,
+              "logic_output": 127.021588,
+              "pin": 121.660974,
+              "wire": 117.317941
+            },
+            "total_charging_pJ_cycle": 238.978915,
+            "local_charging_pJ_cycle": 224.013679,
+            "local_charging_nJ": 926.296565,
+            "local_charging_fJ_MAC": 3533.540972
+          },
+          "qwen_window_4": {
+            "cycles": 4135,
+            "register_edges": 3608118,
+            "output_edges": 922,
+            "data_rises": 24478985,
+            "data_falls": 24479180,
+            "charging_pJ_cycle": {
+              "external_input": 14.852481,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.156059,
+              "logic_output": 127.659843,
+              "pin": 121.991748,
+              "wire": 117.576703
+            },
+            "total_charging_pJ_cycle": 239.568451,
+            "local_charging_pJ_cycle": 224.547598,
+            "local_charging_nJ": 928.504318,
+            "local_charging_fJ_MAC": 3541.962882
+          },
+          "qwen_window_5": {
+            "cycles": 4135,
+            "register_edges": 3618380,
+            "output_edges": 938,
+            "data_rises": 24560572,
+            "data_falls": 24560105,
+            "charging_pJ_cycle": {
+              "external_input": 14.839116,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.204018,
+              "logic_output": 127.860536,
+              "pin": 122.129681,
+              "wire": 117.674056
+            },
+            "total_charging_pJ_cycle": 239.803738,
+            "local_charging_pJ_cycle": 224.796249,
+            "local_charging_nJ": 929.532491,
+            "local_charging_fJ_MAC": 3545.885053
+          },
+          "qwen_window_6": {
+            "cycles": 4135,
+            "register_edges": 3631871,
+            "output_edges": 917,
+            "data_rises": 24595969,
+            "data_falls": 24595769,
+            "charging_pJ_cycle": {
+              "external_input": 14.762486,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.263313,
+              "logic_output": 128.133393,
+              "pin": 122.276269,
+              "wire": 117.782991
+            },
+            "total_charging_pJ_cycle": 240.05926,
+            "local_charging_pJ_cycle": 225.128402,
+            "local_charging_nJ": 930.90594,
+            "local_charging_fJ_MAC": 3551.124345
+          },
+          "qwen_window_7": {
+            "cycles": 4135,
+            "register_edges": 3571771,
+            "output_edges": 934,
+            "data_rises": 24379653,
+            "data_falls": 24379429,
+            "charging_pJ_cycle": {
+              "external_input": 14.871664,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.078901,
+              "logic_output": 127.330939,
+              "pin": 121.766958,
+              "wire": 117.414614
+            },
+            "total_charging_pJ_cycle": 239.181572,
+            "local_charging_pJ_cycle": 224.141536,
+            "local_charging_nJ": 926.82525,
+            "local_charging_fJ_MAC": 3535.557748
+          },
+          "qwen_window_8": {
+            "cycles": 4135,
+            "register_edges": 3629845,
+            "output_edges": 871,
+            "data_rises": 24548014,
+            "data_falls": 24547570,
+            "charging_pJ_cycle": {
+              "external_input": 14.841621,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.237753,
+              "logic_output": 127.93123,
+              "pin": 122.150371,
+              "wire": 117.7603
+            },
+            "total_charging_pJ_cycle": 239.910672,
+            "local_charging_pJ_cycle": 224.900679,
+            "local_charging_nJ": 929.964306,
+            "local_charging_fJ_MAC": 3547.532296
+          },
+          "qwen_window_9": {
+            "cycles": 4135,
+            "register_edges": 3636411,
+            "output_edges": 943,
+            "data_rises": 24574471,
+            "data_falls": 24574105,
+            "charging_pJ_cycle": {
+              "external_input": 14.753119,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.270733,
+              "logic_output": 127.892676,
+              "pin": 122.17901,
+              "wire": 117.637587
+            },
+            "total_charging_pJ_cycle": 239.816596,
+            "local_charging_pJ_cycle": 224.895105,
+            "local_charging_nJ": 929.941261,
+            "local_charging_fJ_MAC": 3547.444384
+          },
+          "qwen_window_10": {
+            "cycles": 4135,
+            "register_edges": 3623068,
+            "output_edges": 891,
+            "data_rises": 24408634,
+            "data_falls": 24408354,
+            "charging_pJ_cycle": {
+              "external_input": 14.773834,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.239452,
+              "logic_output": 127.201157,
+              "pin": 121.760946,
+              "wire": 117.353565
+            },
+            "total_charging_pJ_cycle": 239.114511,
+            "local_charging_pJ_cycle": 224.172305,
+            "local_charging_nJ": 926.952482,
+            "local_charging_fJ_MAC": 3536.043099
+          },
+          "qwen_window_11": {
+            "cycles": 4135,
+            "register_edges": 3620884,
+            "output_edges": 917,
+            "data_rises": 24302925,
+            "data_falls": 24302606,
+            "charging_pJ_cycle": {
+              "external_input": 14.801697,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.205536,
+              "logic_output": 126.677748,
+              "pin": 121.458944,
+              "wire": 117.126105
+            },
+            "total_charging_pJ_cycle": 238.585049,
+            "local_charging_pJ_cycle": 223.61498,
+            "local_charging_nJ": 924.647941,
+            "local_charging_fJ_MAC": 3527.251971
+          },
+          "qwen_window_12": {
+            "cycles": 4135,
+            "register_edges": 3404088,
+            "output_edges": 941,
+            "data_rises": 23076698,
+            "data_falls": 23076612,
+            "charging_pJ_cycle": {
+              "external_input": 14.196768,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 16.167726,
+              "logic_output": 121.438185,
+              "pin": 118.16677,
+              "wire": 113.535976
+            },
+            "total_charging_pJ_cycle": 231.702746,
+            "local_charging_pJ_cycle": 217.337606,
+            "local_charging_nJ": 898.691002,
+            "local_charging_fJ_MAC": 3428.234107
+          },
+          "qwen_window_13": {
+            "cycles": 4135,
+            "register_edges": 3626711,
+            "output_edges": 933,
+            "data_rises": 24438527,
+            "data_falls": 24437945,
+            "charging_pJ_cycle": {
+              "external_input": 14.784681,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.243483,
+              "logic_output": 127.425609,
+              "pin": 121.87523,
+              "wire": 117.47861
+            },
+            "total_charging_pJ_cycle": 239.35384,
+            "local_charging_pJ_cycle": 224.400787,
+            "local_charging_nJ": 927.897256,
+            "local_charging_fJ_MAC": 3539.647126
+          },
+          "qwen_window_14": {
+            "cycles": 4135,
+            "register_edges": 3643471,
+            "output_edges": 888,
+            "data_rises": 24549517,
+            "data_falls": 24549273,
+            "charging_pJ_cycle": {
+              "external_input": 14.803409,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.320844,
+              "logic_output": 127.762359,
+              "pin": 122.102448,
+              "wire": 117.684232
+            },
+            "total_charging_pJ_cycle": 239.78668,
+            "local_charging_pJ_cycle": 224.814899,
+            "local_charging_nJ": 929.609608,
+            "local_charging_fJ_MAC": 3546.179228
+          },
+          "qwen_window_15": {
+            "cycles": 4135,
+            "register_edges": 3628057,
+            "output_edges": 873,
+            "data_rises": 24415363,
+            "data_falls": 24415097,
+            "charging_pJ_cycle": {
+              "external_input": 14.822102,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.248628,
+              "logic_output": 127.136493,
+              "pin": 121.704847,
+              "wire": 117.402444
+            },
+            "total_charging_pJ_cycle": 239.107291,
+            "local_charging_pJ_cycle": 224.116817,
+            "local_charging_nJ": 926.723037,
+            "local_charging_fJ_MAC": 3535.167837
+          },
+          "qwen_window_16": {
+            "cycles": 4135,
+            "register_edges": 3634522,
+            "output_edges": 1083,
+            "data_rises": 24486697,
+            "data_falls": 24486900,
+            "charging_pJ_cycle": {
+              "external_input": 14.836275,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.269548,
+              "logic_output": 127.75557,
+              "pin": 122.043907,
+              "wire": 117.717554
+            },
+            "total_charging_pJ_cycle": 239.761461,
+            "local_charging_pJ_cycle": 224.756813,
+            "local_charging_nJ": 929.369423,
+            "local_charging_fJ_MAC": 3545.262998
+          },
+          "qwen_window_17": {
+            "cycles": 4135,
+            "register_edges": 3626277,
+            "output_edges": 1068,
+            "data_rises": 24407771,
+            "data_falls": 24407417,
+            "charging_pJ_cycle": {
+              "external_input": 14.725922,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.228853,
+              "logic_output": 127.259789,
+              "pin": 121.769087,
+              "wire": 117.345544
+            },
+            "total_charging_pJ_cycle": 239.114632,
+            "local_charging_pJ_cycle": 224.220338,
+            "local_charging_nJ": 927.151097,
+            "local_charging_fJ_MAC": 3536.800756
+          },
+          "qwen_window_18": {
+            "cycles": 4135,
+            "register_edges": 3630325,
+            "output_edges": 1033,
+            "data_rises": 24389358,
+            "data_falls": 24389445,
+            "charging_pJ_cycle": {
+              "external_input": 14.80405,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.240682,
+              "logic_output": 127.243582,
+              "pin": 121.759259,
+              "wire": 117.429124
+            },
+            "total_charging_pJ_cycle": 239.188382,
+            "local_charging_pJ_cycle": 224.21596,
+            "local_charging_nJ": 927.132996,
+            "local_charging_fJ_MAC": 3536.731706
+          },
+          "qwen_window_19": {
+            "cycles": 4135,
+            "register_edges": 3463081,
+            "output_edges": 964,
+            "data_rises": 23945888,
+            "data_falls": 23945046,
+            "charging_pJ_cycle": {
+              "external_input": 14.457061,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 16.636978,
+              "logic_output": 125.306798,
+              "pin": 120.498243,
+              "wire": 115.802662
+            },
+            "total_charging_pJ_cycle": 236.300905,
+            "local_charging_pJ_cycle": 221.675472,
+            "local_charging_nJ": 916.628078,
+            "local_charging_fJ_MAC": 3496.658623
+          },
+          "qwen_window_20": {
+            "cycles": 4135,
+            "register_edges": 3621755,
+            "output_edges": 1112,
+            "data_rises": 24359057,
+            "data_falls": 24358876,
+            "charging_pJ_cycle": {
+              "external_input": 14.780396,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.202812,
+              "logic_output": 127.023136,
+              "pin": 121.650516,
+              "wire": 117.255896
+            },
+            "total_charging_pJ_cycle": 238.906412,
+            "local_charging_pJ_cycle": 223.957644,
+            "local_charging_nJ": 926.064859,
+            "local_charging_fJ_MAC": 3532.657085
+          },
+          "qwen_window_21": {
+            "cycles": 4135,
+            "register_edges": 3623558,
+            "output_edges": 1068,
+            "data_rises": 24457460,
+            "data_falls": 24456985,
+            "charging_pJ_cycle": {
+              "external_input": 14.713692,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.236451,
+              "logic_output": 127.472168,
+              "pin": 121.909107,
+              "wire": 117.413273
+            },
+            "total_charging_pJ_cycle": 239.322379,
+            "local_charging_pJ_cycle": 224.440315,
+            "local_charging_nJ": 928.060703,
+            "local_charging_fJ_MAC": 3540.270627
+          },
+          "qwen_window_22": {
+            "cycles": 4135,
+            "register_edges": 3616294,
+            "output_edges": 896,
+            "data_rises": 24323618,
+            "data_falls": 24323488,
+            "charging_pJ_cycle": {
+              "external_input": 14.788813,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.198942,
+              "logic_output": 126.908998,
+              "pin": 121.58098,
+              "wire": 117.215841
+            },
+            "total_charging_pJ_cycle": 238.796821,
+            "local_charging_pJ_cycle": 223.839636,
+            "local_charging_nJ": 925.576894,
+            "local_charging_fJ_MAC": 3530.795647
+          },
+          "qwen_window_23": {
+            "cycles": 4135,
+            "register_edges": 3615124,
+            "output_edges": 913,
+            "data_rises": 24277945,
+            "data_falls": 24277847,
+            "charging_pJ_cycle": {
+              "external_input": 14.738951,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 17.184345,
+              "logic_output": 126.582663,
+              "pin": 121.425625,
+              "wire": 116.980402
+            },
+            "total_charging_pJ_cycle": 238.406027,
+            "local_charging_pJ_cycle": 223.498704,
+            "local_charging_nJ": 924.167142,
+            "local_charging_fJ_MAC": 3525.41787
+          },
+          "idle_held": {
+            "cycles": 256,
+            "register_edges": 0,
+            "output_edges": 0,
+            "data_rises": 0,
+            "data_falls": 0,
+            "charging_pJ_cycle": {
+              "external_input": 0.0,
+              "clock_root": 0.168372,
+              "clock_tree": 79.731696,
+              "register_output": 0.0,
+              "logic_output": 0.0,
+              "pin": 47.967308,
+              "wire": 31.93276
+            },
+            "total_charging_pJ_cycle": 79.900068,
+            "local_charging_pJ_cycle": 79.731696,
+            "local_charging_nJ": 20.411314,
+            "local_charging_fJ_MAC": null
+          }
+        }
+      },
+      "ideal_row_gate": {
+        "rows": 16,
+        "bits_per_row": 128,
+        "cell_types": {
+          "sg13g2_dfrbpq_1": 2048
+        },
+        "clock_leaves": 353,
+        "mixed_leaves": 353,
+        "leaves_with_non_result_flops": 88,
+        "exact_load_leaf_matches": 127,
+        "nominal_pin_fF": 2.76976,
+        "max_pin_fF": 3.16911,
+        "suppressed_edges": 8466432,
+        "nominal_saved_pin_nJ": 33.767978,
+        "max_saved_pin_nJ": 38.636718
+      },
+      "raw": {
+        "0.1": {
+          "period_ns": 10,
+          "setup_slack_ns": 3.62964,
+          "hold_slack_ns": 0.20541,
+          "annotated_inputs": 0,
+          "power_mW": {
+            "Sequential": {
+              "internal": 27.7120508,
+              "switching": 0.0,
+              "leakage": 0.0025055,
+              "total": 27.7145561
+            },
+            "Combinational": {
+              "internal": 2.15626508,
+              "switching": 3.73872533,
+              "leakage": 0.00744983,
+              "total": 5.90244029
+            },
+            "Clock": {
+              "internal": 10.8080413,
+              "switching": 7.97317456,
+              "leakage": 0.0010517,
+              "total": 18.7822673
+            },
+            "Total": {
+              "internal": 40.6763591,
+              "switching": 11.711874,
+              "leakage": 0.0110079,
+              "total": 52.3992404
+            }
+          }
+        },
+        "0.3": {
+          "period_ns": 10,
+          "setup_slack_ns": 3.62964,
+          "hold_slack_ns": 0.20541,
+          "annotated_inputs": 0,
+          "power_mW": {
+            "Sequential": {
+              "internal": 27.7120508,
+              "switching": 0.0,
+              "leakage": 0.0025055,
+              "total": 27.7145561
+            },
+            "Combinational": {
+              "internal": 6.46883342,
+              "switching": 11.2161944,
+              "leakage": 0.00744983,
+              "total": 17.6924784
+            },
+            "Clock": {
+              "internal": 10.8080413,
+              "switching": 7.97317456,
+              "leakage": 0.0010517,
+              "total": 18.7822673
+            },
+            "Total": {
+              "internal": 44.9890383,
+              "switching": 19.189328,
+              "leakage": 0.0110079,
+              "total": 64.189367
+            }
+          }
+        },
+        "0.5": {
+          "period_ns": 10,
+          "setup_slack_ns": 3.62964,
+          "hold_slack_ns": 0.20541,
+          "annotated_inputs": 0,
+          "power_mW": {
+            "Sequential": {
+              "internal": 27.7120508,
+              "switching": 0.0,
+              "leakage": 0.0025055,
+              "total": 27.7145561
+            },
+            "Combinational": {
+              "internal": 10.7813468,
+              "switching": 18.6936371,
+              "leakage": 0.00744983,
+              "total": 29.4824354
+            },
+            "Clock": {
+              "internal": 10.8080413,
+              "switching": 7.97317456,
+              "leakage": 0.0010517,
+              "total": 18.7822673
+            },
+            "Total": {
+              "internal": 49.3016504,
+              "switching": 26.666794,
+              "leakage": 0.0110079,
+              "total": 75.9794489
+            }
+          }
+        },
+        "inputs": {
+          "period_ns": 10,
+          "setup_slack_ns": 3.62964,
+          "hold_slack_ns": 0.20541,
+          "annotated_inputs": 801,
+          "power_mW": {
+            "Sequential": {
+              "internal": 27.7120508,
+              "switching": 0.0,
+              "leakage": 0.0025055,
+              "total": 27.7145561
+            },
+            "Combinational": {
+              "internal": 0.09477925,
+              "switching": 0.09088795,
+              "leakage": 0.00733406,
+              "total": 0.19300127
+            },
+            "Clock": {
+              "internal": 10.8080413,
+              "switching": 7.97317456,
+              "leakage": 0.0010517,
+              "total": 18.7822673
+            },
+            "Total": {
+              "internal": 38.6150554,
+              "switching": 8.06405675,
+              "leakage": 0.01089225,
+              "total": 46.6900058
+            }
+          }
+        },
+        "inputs_20": {
+          "period_ns": 20,
+          "setup_slack_ns": 13.62964,
+          "hold_slack_ns": 0.20541,
+          "annotated_inputs": 801,
+          "power_mW": {
+            "Sequential": {
+              "internal": 13.8560254,
+              "switching": 0.0,
+              "leakage": 0.0025055,
+              "total": 13.8585307
+            },
+            "Combinational": {
+              "internal": 0.04738963,
+              "switching": 0.04544398,
+              "leakage": 0.00733406,
+              "total": 0.10016767
+            },
+            "Clock": {
+              "internal": 5.40402066,
+              "switching": 3.98658728,
+              "leakage": 0.0010517,
+              "total": 9.39165894
+            },
+            "Total": {
+              "internal": 19.3075277,
+              "switching": 4.03202837,
+              "leakage": 0.01089225,
+              "total": 23.3504493
+            }
+          }
+        }
+      },
+      "summary": {
+        "mean_local_nJ": 924.961698,
+        "min_local_nJ": 898.691002,
+        "max_local_nJ": 930.90594,
+        "mean_local_fJ_MAC": 3528.44886,
+        "mean_register_edges": 3597968.417,
+        "clock_nJ": 329.690563,
+        "clock_percent": 35.6437,
+        "pin_gate_max_percent": 4.17712,
+        "power_clock_switching_pJ": 79.731746
+      },
+      "vector_sha256": "a320831e376df65076fdaf301c220a135fde9c1a5bfbdbd524ee6a7d6acc5e4b",
+      "counts_sha256": "be41ff44f9eeb7bbf99ec42c4a395768c981daa8208d355467d8c15ed386623c"
+    }
+  },
+  "delta": {
+    "mean_local_nJ": 228.775659,
+    "percent": 32.86128,
+    "clock_contribution_percent": 66.22808
+  }
+}

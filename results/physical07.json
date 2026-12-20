@@ -1,0 +1,243 @@
+{
+  "signoff": false,
+  "method": "pin-level geometry, platform layer RC, ideal clock",
+  "opensta": "2.0.17",
+  "script_sha256": "e3ef70e583665038ae6744a77738864285352d2989d6e7dbceb2c68cc7936e98",
+  "tcl_sha256": "1e9d901781aad7145346568c92f4899b783cdd5f1be7d98c0eac168fb94be805",
+  "lef_sha256": {
+    "NangateOpenCellLibrary.tech.lef": "834a79295054cd4209178d1bade67c353863c47bb4b3c22ee38b862b7cec37f2",
+    "NangateOpenCellLibrary.macro.mod.lef": "a43aea339f12a57a63497783e508ba16f3da2dc056d3247dec7d99707c2dedef"
+  },
+  "lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "def_sha256": "5af435df40c62c49010127f26c58b818c9b4e7683fea9d28b0af62de0e68902e",
+  "verilog_sha256": "5b342db3194b58a31a7923d213353fcf0c32f069e90c1142b3cef502a03718c2",
+  "physical": {
+    "cell_counts": {
+      "AND2_X4": 32,
+      "BUF_X1": 128,
+      "BUF_X4": 82,
+      "OR4_X1": 2,
+      "DFF_X1": 2
+    },
+    "cell_area_um2": 343.672,
+    "track_width_um": 3819.0,
+    "height_um": 18.2,
+    "signal_wire_um": {
+      "metal2": 199.2,
+      "metal3": 15.96,
+      "metal5": 391.97,
+      "metal7": 60298.4
+    },
+    "signal_vias": {
+      "via1_4": 500,
+      "via1_8": 32,
+      "via2_4": 368,
+      "via3_1": 354,
+      "via4_0": 354,
+      "via5_0": 352,
+      "via6_0": 352
+    },
+    "signal_via_count": 2312,
+    "wire_cap_fF": {
+      "data": 7095.266227,
+      "enable": 6.530497,
+      "other": 43.812732
+    },
+    "data_wire_fF_per_bit": 443.454139
+  },
+  "audit": {
+    "instances": 246,
+    "nets": 271,
+    "accesses": 532,
+    "shapes": 13527,
+    "spacing_comparisons": 201682,
+    "min_spacing_violations": 0,
+    "opens": 0,
+    "shorts": 0,
+    "placement_overlaps": 0
+  },
+  "function_cases": 4096,
+  "supply_tap_pairs": 17,
+  "timing": [
+    {
+      "rc_factor": 1,
+      "spef_sha256": "3cdf2c09d4915011247cce49bfdcf36a55512db2963eabed3e5a560f0ab76faf",
+      "paths": {
+        "data": {
+          "max": {
+            "endpoints": 128,
+            "arrival_ns": 0.6858721,
+            "slack_ns": 2.8141279,
+            "start": "a_3",
+            "end": "q7_3"
+          },
+          "min": {
+            "endpoints": 128,
+            "arrival_ns": 0.1833061,
+            "slack_ns": 0.1233061,
+            "start": "a_9",
+            "end": "q0_9"
+          }
+        },
+        "enable": {
+          "max": {
+            "endpoints": 128,
+            "arrival_ns": 0.4260911,
+            "slack_ns": 3.0739088,
+            "start": "ff1/Q",
+            "end": "q7_3"
+          },
+          "min": {
+            "endpoints": 128,
+            "arrival_ns": 0.2140597,
+            "slack_ns": 0.1540597,
+            "start": "ff0/Q",
+            "end": "q0_14"
+          }
+        },
+        "mask": {
+          "max": {
+            "endpoints": 2,
+            "arrival_ns": 0.5263086,
+            "slack_ns": 3.3302169,
+            "start": "mask_3",
+            "end": "ff0/D"
+          },
+          "min": {
+            "endpoints": 2,
+            "arrival_ns": 0.1135073,
+            "slack_ns": 0.0780471,
+            "start": "mask_0",
+            "end": "ff0/D"
+          }
+        }
+      },
+      "max_load_fF": {
+        "a_": 52.439762,
+        "b": 66.46141,
+        "en": 59.928292
+      },
+      "load_checks": 271,
+      "peak_load_difference_fF": 5.5e-06,
+      "cap_violations": 0,
+      "transition_violations": 0,
+      "positive_slack": true
+    },
+    {
+      "rc_factor": 2,
+      "spef_sha256": "afb49b6247be8dfccedeca87d0a694bd850ad05ec129e6e5ba7cf84be9faaf89",
+      "paths": {
+        "data": {
+          "max": {
+            "endpoints": 128,
+            "arrival_ns": 0.8452739,
+            "slack_ns": 2.654726,
+            "start": "a_3",
+            "end": "q7_3"
+          },
+          "min": {
+            "endpoints": 128,
+            "arrival_ns": 0.2094884,
+            "slack_ns": 0.1494884,
+            "start": "a_9",
+            "end": "q0_9"
+          }
+        },
+        "enable": {
+          "max": {
+            "endpoints": 128,
+            "arrival_ns": 0.5880151,
+            "slack_ns": 2.9119849,
+            "start": "ff1/Q",
+            "end": "q7_3"
+          },
+          "min": {
+            "endpoints": 128,
+            "arrival_ns": 0.2404817,
+            "slack_ns": 0.1804817,
+            "start": "ff0/Q",
+            "end": "q0_14"
+          }
+        },
+        "mask": {
+          "max": {
+            "endpoints": 2,
+            "arrival_ns": 0.5269695,
+            "slack_ns": 3.329479,
+            "start": "mask_3",
+            "end": "ff0/D"
+          },
+          "min": {
+            "endpoints": 2,
+            "arrival_ns": 0.1140439,
+            "slack_ns": 0.0785094,
+            "start": "mask_0",
+            "end": "ff0/D"
+          }
+        }
+      },
+      "max_load_fF": {
+        "a_": 98.48881,
+        "b": 128.546262,
+        "en": 63.272561
+      },
+      "load_checks": 271,
+      "peak_load_difference_fF": 1.14e-05,
+      "cap_violations": 0,
+      "transition_violations": 0,
+      "positive_slack": true
+    }
+  ],
+  "tiled": {
+    "timing": [
+      {
+        "rc_factor": 1,
+        "variant_checks": 18,
+        "max_data_propagation_ns": 0.2858721,
+        "max_enable_arrival_ns": 0.4262343,
+        "min_setup_ns": 2.8141279,
+        "min_hold_ns": 0.0780471,
+        "cap_violations": 0,
+        "slew_violations": 0,
+        "max_load_error_fF": 5.5e-06
+      },
+      {
+        "rc_factor": 2,
+        "variant_checks": 18,
+        "max_data_propagation_ns": 0.4452739,
+        "max_enable_arrival_ns": 0.5883153,
+        "min_setup_ns": 2.654726,
+        "min_hold_ns": 0.0785094,
+        "cap_violations": 0,
+        "slew_violations": 0,
+        "max_load_error_fF": 1.14e-05
+      }
+    ],
+    "tiles": 80,
+    "bits": 1280,
+    "variants": 18,
+    "abutments": 76,
+    "seam_checks": 1324357,
+    "seam_spacing_errors": 0,
+    "coincident_supply_cuts_merged": 3876,
+    "clear_bands_um": [
+      [
+        247.8,
+        263.2
+      ],
+      [
+        700.0,
+        707.0
+      ],
+      [
+        1089.2,
+        1103.2
+      ]
+    ],
+    "top_row_um": 1503.6,
+    "channel_height_um": 1520,
+    "available_tracks": 1383,
+    "global_track_headroom": 0.07447577729573396,
+    "plan_sha256": "39700d213e3f51db1dffa3095ea1cb457368db56069367daddbfa436bd6c1a56"
+  }
+}

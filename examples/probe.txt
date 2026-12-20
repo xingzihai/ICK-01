@@ -1,0 +1,12 @@
+雨停以后，路边的树叶上还挂着水珠。孩子们穿上雨靴跑到院子里，数着水面上的波纹。
+如果一本书有一百二十页，每天读十五页，那么读完这本书一共需要八天。
+在数据库中建立索引能够减少查询时需要扫描的记录数量，但也会增加写入和更新的成本。
+这家小店每天早上七点开门。周末的顾客比较多，店主通常会提前半小时开始准备早餐。
+生成模型一次预测一个词元。上一个位置的输出可以作为下一个位置的输入，但同一层的权重不需要修改。
+将一杯热水放在桌面上，随着时间的推移，水温会逐渐接近周围空气的温度。
+When the morning train arrived at the station, the passengers stepped onto the platform and looked for the exit.
+A binary search on a sorted array compares the target with the middle element and discards one half of the remaining interval.
+The program reads a list of integers, removes duplicates, and prints the remaining numbers in ascending order.
+In a small kitchen, the most useful tools are often the simplest ones. A sharp knife and a clean cutting board are a good start.
+def sum_of_squares(values): return sum(value * value for value in values)
+SELECT department, COUNT(*) AS employee_count FROM employees GROUP BY department ORDER BY employee_count DESC;

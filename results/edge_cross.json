@@ -1,0 +1,41 @@
+{
+  "mode": "cross",
+  "script_sha256": "d0aed77eb32b4de49522181f23a9b217d46f9ec03d8dfbe1d389050e746ace78",
+  "tb_sha256": "5b7cae31153b5decc75bcc26945f2c4cb5bffba681890d5d3b0418090b71bacd",
+  "rtl_sha256": "7303b7132a2418e8b1169f94ebcd7753cb8924846026b3015fea1a9e0a409a48",
+  "fixture_sha256": "a1045bb9b52f8b1faf9d5c415fd8b3869a6595c9db9933426f5b5094ce1acd59",
+  "matched": 640,
+  "main_sha256": null,
+  "trace_sha256": "25daf03745a6590fe2c4cc247003732c015705f003ab4838a58f0c7db3f2c890",
+  "jobs": [
+    {
+      "job": 0,
+      "wave": 0,
+      "tokens": 8,
+      "mask": 15,
+      "cycles": 5147,
+      "compute_edges": 16484,
+      "weight_edges": 16392,
+      "input_stalls": 0,
+      "blocked0": 1024,
+      "source_toggles": 2145842,
+      "low_toggles": 2145842,
+      "high_toggles": 0
+    },
+    {
+      "job": 1,
+      "wave": 0,
+      "tokens": 8,
+      "mask": 128,
+      "cycles": 5493,
+      "compute_edges": 5444,
+      "weight_edges": 4098,
+      "input_stalls": 1367,
+      "blocked0": 0,
+      "source_toggles": 2145842,
+      "low_toggles": 0,
+      "high_toggles": 2145842
+    }
+  ],
+  "recovered": false
+}

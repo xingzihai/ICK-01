@@ -1,0 +1,5 @@
+-r requirements.txt
+torch>=2.6,<3
+safetensors>=0.5,<1
+tokenizers>=0.21,<1
+transformers>=4.51,<6

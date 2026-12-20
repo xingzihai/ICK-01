@@ -1,0 +1,329 @@
+{
+  "dataset": "synthetic-20261220",
+  "rtl_input_sha256": "b1d84e02cfd01edcbc1550d15cf7f390de7dfbbad9e0c70f09fe229a1435382d",
+  "matrix": {
+    "batch": 4,
+    "outputs": 16,
+    "inputs": 4096,
+    "group": 128,
+    "mac": 262144
+  },
+  "booth_pairs": 16384,
+  "integer_comparisons": 65536,
+  "scale_comparisons": 16384,
+  "host_fp32_rescale": true,
+  "designs": {
+    "pe01": {
+      "interval": 1,
+      "mac_per_cycle_steady": 64.0,
+      "ram_bits": 0,
+      "passes": [
+        {
+          "output_fp32_sha256": "1ea022958a6c1de4043d0206f2169953958095562c26834dd1094009b92c6cc4",
+          "cycles": 4097,
+          "first_output_edge": 8,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "0f194ecaa8ba8ae3e63ba7c1e3b06487c4771076e6aa999987eaf6b4fae88398",
+          "cycles": 4097,
+          "first_output_edge": 8,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "a877b7b9e2bd57b9d0d89509551ae6587d11297af216daa1a64a55b218c007a9",
+          "cycles": 5690,
+          "first_output_edge": 11,
+          "stalled_output_cycles": 254,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "3e17a42059aff1c627a69ca44b04983c8702c2cfd7784ac6ac3787835841f9c4",
+          "cycles": 5580,
+          "first_output_edge": 14,
+          "stalled_output_cycles": 216,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        }
+      ]
+    },
+    "pe02": {
+      "interval": 6,
+      "mac_per_cycle_steady": 10.666666666666666,
+      "ram_bits": 0,
+      "passes": [
+        {
+          "output_fp32_sha256": "1ea022958a6c1de4043d0206f2169953958095562c26834dd1094009b92c6cc4",
+          "cycles": 24578,
+          "first_output_edge": 49,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "0f194ecaa8ba8ae3e63ba7c1e3b06487c4771076e6aa999987eaf6b4fae88398",
+          "cycles": 24578,
+          "first_output_edge": 49,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "a877b7b9e2bd57b9d0d89509551ae6587d11297af216daa1a64a55b218c007a9",
+          "cycles": 24878,
+          "first_output_edge": 49,
+          "stalled_output_cycles": 249,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "3e17a42059aff1c627a69ca44b04983c8702c2cfd7784ac6ac3787835841f9c4",
+          "cycles": 24883,
+          "first_output_edge": 49,
+          "stalled_output_cycles": 244,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        }
+      ]
+    },
+    "pe03": {
+      "interval": 8,
+      "mac_per_cycle_steady": 8.0,
+      "ram_bits": 0,
+      "passes": [
+        {
+          "output_fp32_sha256": "1ea022958a6c1de4043d0206f2169953958095562c26834dd1094009b92c6cc4",
+          "cycles": 32770,
+          "first_output_edge": 65,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "0f194ecaa8ba8ae3e63ba7c1e3b06487c4771076e6aa999987eaf6b4fae88398",
+          "cycles": 32770,
+          "first_output_edge": 65,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "a877b7b9e2bd57b9d0d89509551ae6587d11297af216daa1a64a55b218c007a9",
+          "cycles": 33015,
+          "first_output_edge": 66,
+          "stalled_output_cycles": 231,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "3e17a42059aff1c627a69ca44b04983c8702c2cfd7784ac6ac3787835841f9c4",
+          "cycles": 33038,
+          "first_output_edge": 67,
+          "stalled_output_cycles": 260,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        }
+      ]
+    },
+    "pe04": {
+      "interval": 1,
+      "mac_per_cycle_steady": 64.0,
+      "ram_bits": 0,
+      "passes": [
+        {
+          "output_fp32_sha256": "1ea022958a6c1de4043d0206f2169953958095562c26834dd1094009b92c6cc4",
+          "cycles": 4097,
+          "first_output_edge": 8,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "0f194ecaa8ba8ae3e63ba7c1e3b06487c4771076e6aa999987eaf6b4fae88398",
+          "cycles": 4097,
+          "first_output_edge": 8,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "a877b7b9e2bd57b9d0d89509551ae6587d11297af216daa1a64a55b218c007a9",
+          "cycles": 5690,
+          "first_output_edge": 11,
+          "stalled_output_cycles": 254,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "3e17a42059aff1c627a69ca44b04983c8702c2cfd7784ac6ac3787835841f9c4",
+          "cycles": 5580,
+          "first_output_edge": 14,
+          "stalled_output_cycles": 216,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        }
+      ]
+    },
+    "pe05": {
+      "interval": 1,
+      "mac_per_cycle_steady": 64.0,
+      "ram_bits": 401408,
+      "passes": [
+        {
+          "output_fp32_sha256": "1ea022958a6c1de4043d0206f2169953958095562c26834dd1094009b92c6cc4",
+          "cycles": 4098,
+          "first_output_edge": 9,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "0f194ecaa8ba8ae3e63ba7c1e3b06487c4771076e6aa999987eaf6b4fae88398",
+          "cycles": 4098,
+          "first_output_edge": 9,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 0
+        },
+        {
+          "output_fp32_sha256": "a877b7b9e2bd57b9d0d89509551ae6587d11297af216daa1a64a55b218c007a9",
+          "cycles": 5688,
+          "first_output_edge": 12,
+          "stalled_output_cycles": 255,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "3e17a42059aff1c627a69ca44b04983c8702c2cfd7784ac6ac3787835841f9c4",
+          "cycles": 5580,
+          "first_output_edge": 15,
+          "stalled_output_cycles": 228,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 0
+        }
+      ]
+    },
+    "pe06": {
+      "interval": 1,
+      "mac_per_cycle_steady": 64.0,
+      "ram_bits": 401408,
+      "passes": [
+        {
+          "output_fp32_sha256": "1ea022958a6c1de4043d0206f2169953958095562c26834dd1094009b92c6cc4",
+          "cycles": 4099,
+          "first_output_edge": 10,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "0f194ecaa8ba8ae3e63ba7c1e3b06487c4771076e6aa999987eaf6b4fae88398",
+          "cycles": 4099,
+          "first_output_edge": 10,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 0
+        },
+        {
+          "output_fp32_sha256": "a877b7b9e2bd57b9d0d89509551ae6587d11297af216daa1a64a55b218c007a9",
+          "cycles": 5676,
+          "first_output_edge": 14,
+          "stalled_output_cycles": 236,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "3e17a42059aff1c627a69ca44b04983c8702c2cfd7784ac6ac3787835841f9c4",
+          "cycles": 5602,
+          "first_output_edge": 12,
+          "stalled_output_cycles": 232,
+          "source_activation_payload_B": 262144,
+          "external_weight_payload_B": 0
+        }
+      ]
+    },
+    "pe01a": {
+      "interval": 1,
+      "mac_per_cycle_steady": 64.0,
+      "ram_bits": 4096,
+      "passes": [
+        {
+          "output_fp32_sha256": "1ea022958a6c1de4043d0206f2169953958095562c26834dd1094009b92c6cc4",
+          "cycles": 4098,
+          "first_output_edge": 9,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 16384,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "0f194ecaa8ba8ae3e63ba7c1e3b06487c4771076e6aa999987eaf6b4fae88398",
+          "cycles": 4098,
+          "first_output_edge": 9,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 16384,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "a877b7b9e2bd57b9d0d89509551ae6587d11297af216daa1a64a55b218c007a9",
+          "cycles": 5688,
+          "first_output_edge": 12,
+          "stalled_output_cycles": 255,
+          "source_activation_payload_B": 16384,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "3e17a42059aff1c627a69ca44b04983c8702c2cfd7784ac6ac3787835841f9c4",
+          "cycles": 5580,
+          "first_output_edge": 15,
+          "stalled_output_cycles": 228,
+          "source_activation_payload_B": 16384,
+          "external_weight_payload_B": 50176
+        }
+      ]
+    },
+    "pe04a": {
+      "interval": 1,
+      "mac_per_cycle_steady": 64.0,
+      "ram_bits": 4096,
+      "passes": [
+        {
+          "output_fp32_sha256": "1ea022958a6c1de4043d0206f2169953958095562c26834dd1094009b92c6cc4",
+          "cycles": 4098,
+          "first_output_edge": 9,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 16384,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "0f194ecaa8ba8ae3e63ba7c1e3b06487c4771076e6aa999987eaf6b4fae88398",
+          "cycles": 4098,
+          "first_output_edge": 9,
+          "stalled_output_cycles": 0,
+          "source_activation_payload_B": 16384,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "a877b7b9e2bd57b9d0d89509551ae6587d11297af216daa1a64a55b218c007a9",
+          "cycles": 5688,
+          "first_output_edge": 12,
+          "stalled_output_cycles": 255,
+          "source_activation_payload_B": 16384,
+          "external_weight_payload_B": 50176
+        },
+        {
+          "output_fp32_sha256": "3e17a42059aff1c627a69ca44b04983c8702c2cfd7784ac6ac3787835841f9c4",
+          "cycles": 5580,
+          "first_output_edge": 15,
+          "stalled_output_cycles": 228,
+          "source_activation_payload_B": 16384,
+          "external_weight_payload_B": 50176
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "sim": "gate",
+  "dataset": "synthetic",
+  "rtl_sha256": "900e37b552ec3e6e1905e46ce41711ec90fdb55f7915caed7852f3c8d4925c7d",
+  "matched_fp32": 128,
+  "output_fp32_sha256": "d166930a80e3376b34a9450452b5d8813f27ace9b2e449501c5c606453a8a883",
+  "mac_per_tile": 262144,
+  "cycles_no_stalls": 4121,
+  "timing": [
+    {
+      "tile": 0,
+      "cycles": 4121,
+      "first_transfer_edge": 4105,
+      "input_bubbles": 0,
+      "output_stalls": 0
+    },
+    {
+      "tile": 1,
+      "cycles": 5556,
+      "first_transfer_edge": 5540,
+      "input_bubbles": 1418,
+      "output_stalls": 17
+    }
+  ],
+  "netlist_sha256": "682c1586b9b058c5b75a09fcbf0e6b8e123d3b6a860ed3d45542e9ea865751cd"
+}

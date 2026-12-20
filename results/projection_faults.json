@@ -1,0 +1,608 @@
+{
+  "simulator": "Icarus Verilog version 12.0 (stable) ()",
+  "cases": 64,
+  "sources": {
+    "external": 58,
+    "force_row_valid": 3,
+    "reset": 3
+  },
+  "fault_codes": {
+    "0": "NONE",
+    "1": "BAD_SEQ",
+    "2": "BAD_LAST",
+    "3": "BAD_EPOCH",
+    "4": "BAD_W",
+    "5": "BAD_A",
+    "6": "NONFINITE",
+    "7": "BAD_ROW",
+    "8": "DRAIN_TIMEOUT"
+  },
+  "outcomes": {
+    "BAD_SEQ": 2,
+    "BAD_LAST": 2,
+    "BAD_EPOCH": 2,
+    "BAD_W": 9,
+    "BAD_A": 33,
+    "NONFINITE": 10,
+    "BAD_ROW": 2,
+    "DRAIN_TIMEOUT": 1,
+    "NONE": 3
+  },
+  "sticky_cycles_per_fault": 24,
+  "post_reset_idle_cycles": 20,
+  "rejected_tile_publications": 0,
+  "recovery_tiles": 64,
+  "recovery_rows": 1024,
+  "recovery_fp32_comparisons": 4096,
+  "stimulus_sha256": "77d656cc20574ba69174e74c3b69e4dffae9d20ff2788f8a54ba6fee46cdf4c2",
+  "source_sha256": {
+    "rtl/w4a8_group.sv": "6d7cb2520860088fcf62b861295b0c26d991669ee4ec63ac9604736441f4ae36",
+    "rtl/pe04.sv": "4fb1481128c3b829793fbc3030ece574489154205358d9c3f2278e200b6d1fea",
+    "rtl/ick_dot_scale.sv": "cc71f45c59877ab271c807f25f44ea86cbd9aba16c5fc2b1a9cf4f50c7f893eb",
+    "rtl/ick_fmul.sv": "e0ccd3dfe1ccf0d5d31d20ecb5ac51553eb8ede61e6625a41bac0bd9123a1953",
+    "rtl/ick_fadd.sv": "efc74c581ee8d3413ebe55cbdddc6e288a99b2a84d524825fc2e2835d537fdb4",
+    "rtl/ick_reduce.sv": "192f5e0507a62702fcee16832e0a27a3efed02cfa8ded65558ce5ac7cfe30240",
+    "rtl/ick_projection.sv": "8dfe096aca8571d277d7667e39eb1b87641b140262dbc05e39f435bd0524ac8a",
+    "tests/projection_fault_tb.sv": "c39844afea236b123d1fe171f3d3a5a573e3185161807ecd3f9f894b889d8987",
+    "tools/projection_faults.py": "b8c18e75a374db8a17fb58e6a82dfa986b719a63005d5f9177909c0827b952a5"
+  },
+  "events": [
+    {
+      "name": "skip_sequence",
+      "source": "external",
+      "fault": "BAD_SEQ",
+      "inputs_accepted": 28,
+      "write_index": 0,
+      "injection_beat": 27
+    },
+    {
+      "name": "repeat_sequence",
+      "source": "external",
+      "fault": "BAD_SEQ",
+      "inputs_accepted": 76,
+      "write_index": 0,
+      "injection_beat": 75
+    },
+    {
+      "name": "early_last",
+      "source": "external",
+      "fault": "BAD_LAST",
+      "inputs_accepted": 42,
+      "write_index": 0,
+      "injection_beat": 41
+    },
+    {
+      "name": "missing_last",
+      "source": "external",
+      "fault": "BAD_LAST",
+      "inputs_accepted": 4096,
+      "write_index": 15,
+      "injection_beat": 4095
+    },
+    {
+      "name": "switch_epoch_mid_tile",
+      "source": "external",
+      "fault": "BAD_EPOCH",
+      "inputs_accepted": 2050,
+      "write_index": 7,
+      "injection_beat": 2049
+    },
+    {
+      "name": "switch_epoch_final_beat",
+      "source": "external",
+      "fault": "BAD_EPOCH",
+      "inputs_accepted": 4096,
+      "write_index": 15,
+      "injection_beat": 4095
+    },
+    {
+      "name": "weight_positive_zero",
+      "source": "external",
+      "fault": "BAD_W",
+      "inputs_accepted": 1,
+      "write_index": 0,
+      "injection_beat": 0,
+      "scale_bits": "0x0000"
+    },
+    {
+      "name": "activation0_positive_zero",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 1,
+      "write_index": 0,
+      "injection_beat": 0,
+      "scale_bits": "0x00000000"
+    },
+    {
+      "name": "activation1_positive_zero",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 1,
+      "write_index": 0,
+      "injection_beat": 0,
+      "scale_bits": "0x00000000"
+    },
+    {
+      "name": "activation2_positive_zero",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 1,
+      "write_index": 0,
+      "injection_beat": 0,
+      "scale_bits": "0x00000000"
+    },
+    {
+      "name": "activation3_positive_zero",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 1,
+      "write_index": 0,
+      "injection_beat": 0,
+      "scale_bits": "0x00000000"
+    },
+    {
+      "name": "weight_negative_zero",
+      "source": "external",
+      "fault": "BAD_W",
+      "inputs_accepted": 9,
+      "write_index": 0,
+      "injection_beat": 8,
+      "scale_bits": "0x8000"
+    },
+    {
+      "name": "activation0_negative_zero",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 9,
+      "write_index": 0,
+      "injection_beat": 8,
+      "scale_bits": "0x80000000"
+    },
+    {
+      "name": "activation1_negative_zero",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 9,
+      "write_index": 0,
+      "injection_beat": 8,
+      "scale_bits": "0x80000000"
+    },
+    {
+      "name": "activation2_negative_zero",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 9,
+      "write_index": 0,
+      "injection_beat": 8,
+      "scale_bits": "0x80000000"
+    },
+    {
+      "name": "activation3_negative_zero",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 9,
+      "write_index": 0,
+      "injection_beat": 8,
+      "scale_bits": "0x80000000"
+    },
+    {
+      "name": "weight_negative_one",
+      "source": "external",
+      "fault": "BAD_W",
+      "inputs_accepted": 17,
+      "write_index": 0,
+      "injection_beat": 16,
+      "scale_bits": "0xbc00"
+    },
+    {
+      "name": "activation0_negative_one",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 17,
+      "write_index": 0,
+      "injection_beat": 16,
+      "scale_bits": "0xbf800000"
+    },
+    {
+      "name": "activation1_negative_one",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 17,
+      "write_index": 0,
+      "injection_beat": 16,
+      "scale_bits": "0xbf800000"
+    },
+    {
+      "name": "activation2_negative_one",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 17,
+      "write_index": 0,
+      "injection_beat": 16,
+      "scale_bits": "0xbf800000"
+    },
+    {
+      "name": "activation3_negative_one",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 17,
+      "write_index": 0,
+      "injection_beat": 16,
+      "scale_bits": "0xbf800000"
+    },
+    {
+      "name": "weight_negative_subnormal",
+      "source": "external",
+      "fault": "BAD_W",
+      "inputs_accepted": 25,
+      "write_index": 0,
+      "injection_beat": 24,
+      "scale_bits": "0x8001"
+    },
+    {
+      "name": "activation0_negative_subnormal",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 25,
+      "write_index": 0,
+      "injection_beat": 24,
+      "scale_bits": "0x80000001"
+    },
+    {
+      "name": "activation1_negative_subnormal",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 25,
+      "write_index": 0,
+      "injection_beat": 24,
+      "scale_bits": "0x80000001"
+    },
+    {
+      "name": "activation2_negative_subnormal",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 25,
+      "write_index": 0,
+      "injection_beat": 24,
+      "scale_bits": "0x80000001"
+    },
+    {
+      "name": "activation3_negative_subnormal",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 25,
+      "write_index": 0,
+      "injection_beat": 24,
+      "scale_bits": "0x80000001"
+    },
+    {
+      "name": "weight_positive_inf",
+      "source": "external",
+      "fault": "BAD_W",
+      "inputs_accepted": 33,
+      "write_index": 0,
+      "injection_beat": 32,
+      "scale_bits": "0x7c00"
+    },
+    {
+      "name": "activation0_positive_inf",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 33,
+      "write_index": 0,
+      "injection_beat": 32,
+      "scale_bits": "0x7f800000"
+    },
+    {
+      "name": "activation1_positive_inf",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 33,
+      "write_index": 0,
+      "injection_beat": 32,
+      "scale_bits": "0x7f800000"
+    },
+    {
+      "name": "activation2_positive_inf",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 33,
+      "write_index": 0,
+      "injection_beat": 32,
+      "scale_bits": "0x7f800000"
+    },
+    {
+      "name": "activation3_positive_inf",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 33,
+      "write_index": 0,
+      "injection_beat": 32,
+      "scale_bits": "0x7f800000"
+    },
+    {
+      "name": "weight_negative_inf",
+      "source": "external",
+      "fault": "BAD_W",
+      "inputs_accepted": 41,
+      "write_index": 0,
+      "injection_beat": 40,
+      "scale_bits": "0xfc00"
+    },
+    {
+      "name": "activation0_negative_inf",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 41,
+      "write_index": 0,
+      "injection_beat": 40,
+      "scale_bits": "0xff800000"
+    },
+    {
+      "name": "activation1_negative_inf",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 41,
+      "write_index": 0,
+      "injection_beat": 40,
+      "scale_bits": "0xff800000"
+    },
+    {
+      "name": "activation2_negative_inf",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 41,
+      "write_index": 0,
+      "injection_beat": 40,
+      "scale_bits": "0xff800000"
+    },
+    {
+      "name": "activation3_negative_inf",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 41,
+      "write_index": 0,
+      "injection_beat": 40,
+      "scale_bits": "0xff800000"
+    },
+    {
+      "name": "weight_quiet_nan",
+      "source": "external",
+      "fault": "BAD_W",
+      "inputs_accepted": 49,
+      "write_index": 0,
+      "injection_beat": 48,
+      "scale_bits": "0x7e00"
+    },
+    {
+      "name": "activation0_quiet_nan",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 49,
+      "write_index": 0,
+      "injection_beat": 48,
+      "scale_bits": "0x7fc00000"
+    },
+    {
+      "name": "activation1_quiet_nan",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 49,
+      "write_index": 0,
+      "injection_beat": 48,
+      "scale_bits": "0x7fc00000"
+    },
+    {
+      "name": "activation2_quiet_nan",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 49,
+      "write_index": 0,
+      "injection_beat": 48,
+      "scale_bits": "0x7fc00000"
+    },
+    {
+      "name": "activation3_quiet_nan",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 49,
+      "write_index": 0,
+      "injection_beat": 48,
+      "scale_bits": "0x7fc00000"
+    },
+    {
+      "name": "weight_signaling_nan",
+      "source": "external",
+      "fault": "BAD_W",
+      "inputs_accepted": 57,
+      "write_index": 0,
+      "injection_beat": 56,
+      "scale_bits": "0x7c01"
+    },
+    {
+      "name": "activation0_signaling_nan",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 57,
+      "write_index": 0,
+      "injection_beat": 56,
+      "scale_bits": "0x7f800001"
+    },
+    {
+      "name": "activation1_signaling_nan",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 57,
+      "write_index": 0,
+      "injection_beat": 56,
+      "scale_bits": "0x7f800001"
+    },
+    {
+      "name": "activation2_signaling_nan",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 57,
+      "write_index": 0,
+      "injection_beat": 56,
+      "scale_bits": "0x7f800001"
+    },
+    {
+      "name": "activation3_signaling_nan",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 57,
+      "write_index": 0,
+      "injection_beat": 56,
+      "scale_bits": "0x7f800001"
+    },
+    {
+      "name": "last_head_weight_nan",
+      "source": "external",
+      "fault": "BAD_W",
+      "inputs_accepted": 4089,
+      "write_index": 15,
+      "injection_beat": 4088,
+      "scale_bits": "0x7e00"
+    },
+    {
+      "name": "last_head_activation3_zero",
+      "source": "external",
+      "fault": "BAD_A",
+      "inputs_accepted": 4089,
+      "write_index": 15,
+      "injection_beat": 4088,
+      "scale_bits": "0x00000000"
+    },
+    {
+      "name": "mul_overflow_lane0",
+      "source": "external",
+      "fault": "NONFINITE",
+      "inputs_accepted": 13,
+      "write_index": 0,
+      "injection_beat": 0
+    },
+    {
+      "name": "add_overflow_lane0",
+      "source": "external",
+      "fault": "NONFINITE",
+      "inputs_accepted": 21,
+      "write_index": 0,
+      "injection_beat": 0
+    },
+    {
+      "name": "mul_overflow_lane1",
+      "source": "external",
+      "fault": "NONFINITE",
+      "inputs_accepted": 14,
+      "write_index": 0,
+      "injection_beat": 0
+    },
+    {
+      "name": "add_overflow_lane1",
+      "source": "external",
+      "fault": "NONFINITE",
+      "inputs_accepted": 22,
+      "write_index": 0,
+      "injection_beat": 0
+    },
+    {
+      "name": "mul_overflow_lane2",
+      "source": "external",
+      "fault": "NONFINITE",
+      "inputs_accepted": 15,
+      "write_index": 0,
+      "injection_beat": 0
+    },
+    {
+      "name": "add_overflow_lane2",
+      "source": "external",
+      "fault": "NONFINITE",
+      "inputs_accepted": 23,
+      "write_index": 0,
+      "injection_beat": 0
+    },
+    {
+      "name": "mul_overflow_lane3",
+      "source": "external",
+      "fault": "NONFINITE",
+      "inputs_accepted": 16,
+      "write_index": 0,
+      "injection_beat": 0
+    },
+    {
+      "name": "add_overflow_lane3",
+      "source": "external",
+      "fault": "NONFINITE",
+      "inputs_accepted": 24,
+      "write_index": 0,
+      "injection_beat": 0
+    },
+    {
+      "name": "mul_overflow_final_lane",
+      "source": "external",
+      "fault": "NONFINITE",
+      "inputs_accepted": 4096,
+      "write_index": 15,
+      "injection_beat": 4088,
+      "drain_cycles": 8
+    },
+    {
+      "name": "add_overflow_final_lane",
+      "source": "external",
+      "fault": "NONFINITE",
+      "inputs_accepted": 4096,
+      "write_index": 15,
+      "injection_beat": 4080,
+      "drain_cycles": 8
+    },
+    {
+      "name": "extra_row",
+      "source": "force_row_valid",
+      "fault": "BAD_ROW",
+      "inputs_accepted": 3848,
+      "write_index": 15,
+      "injection_beat": 8
+    },
+    {
+      "name": "missing_first_row",
+      "source": "force_row_valid",
+      "fault": "BAD_ROW",
+      "inputs_accepted": 4096,
+      "write_index": 14,
+      "injection_beat": 255,
+      "drain_cycles": 8
+    },
+    {
+      "name": "missing_final_row",
+      "source": "force_row_valid",
+      "fault": "DRAIN_TIMEOUT",
+      "inputs_accepted": 4096,
+      "write_index": 15,
+      "drain_cycles": 16
+    },
+    {
+      "name": "reset_partial_load",
+      "source": "reset",
+      "fault": "NONE",
+      "inputs_accepted": 321,
+      "write_index": 1
+    },
+    {
+      "name": "reset_in_drain",
+      "source": "reset",
+      "fault": "NONE",
+      "inputs_accepted": 4096,
+      "write_index": 15,
+      "drain_cycles": 3
+    },
+    {
+      "name": "reset_blocked_send",
+      "source": "reset",
+      "fault": "NONE",
+      "inputs_accepted": 4096,
+      "write_index": 0,
+      "drain_cycles": 9,
+      "blocked_send_cycles": 24
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "source_sha256": {
+    "rtl/ick_weight_store.sv": "01ee340cedb083764f4f51571cc389a95c5c262252b6d2a07f1f3e6db318c5d8",
+    "rtl/array_sram.sv": "064de9d19902529b26d8e7e6321b23c86cac9c65a0ba723ed510eb360989f163",
+    "tests/weight_store_tb.sv": "1877f70cee92ce760f0ba2851bfae4882395060fec51beaa5e45d455298fbfc0",
+    "tools/weight_store.py": "9decdcb466d056cd2290e220912f9249f731fa0b6950882b4459f87dd6eeabcb"
+  },
+  "versions": {
+    "iverilog": "Icarus Verilog version 12.0 (stable) ()",
+    "verilator": "Verilator 5.020 2024-01-01 rev (Debian 5.020-1)",
+    "yosys": "Yosys 0.33 (git sha1 2584903a060)"
+  },
+  "simulation": {
+    "coverage": {
+      "cycles": 126079,
+      "commits": 23,
+      "grants": 38,
+      "weight_reads": 39956,
+      "scale_reads": 5006,
+      "held_output_cycles": 82019,
+      "concurrent_read_write_cycles": 28186,
+      "blocked_fill_cycles": 4097,
+      "reads_after_fault": 640,
+      "fault_cases": 16
+    },
+    "injected_faults": [
+      {
+        "fault": "BAD_SEQ",
+        "beat": 0,
+        "reader_slot": 0,
+        "received_seq": 1
+      },
+      {
+        "fault": "BAD_SEQ",
+        "beat": 71,
+        "reader_slot": 1,
+        "received_seq": 70
+      },
+      {
+        "fault": "BAD_LAST",
+        "beat": 17,
+        "reader_slot": 0
+      },
+      {
+        "fault": "BAD_LAST",
+        "beat": 4095,
+        "reader_slot": 1
+      },
+      {
+        "fault": "BAD_EPOCH",
+        "beat": 2049,
+        "reader_slot": 0
+      },
+      {
+        "fault": "BAD_SCALE",
+        "beat": 0,
+        "reader_slot": 1,
+        "scale_bits": "0x0000"
+      },
+      {
+        "fault": "BAD_SCALE",
+        "beat": 8,
+        "reader_slot": 0,
+        "scale_bits": "0x8000"
+      },
+      {
+        "fault": "BAD_SCALE",
+        "beat": 16,
+        "reader_slot": 1,
+        "scale_bits": "0xbc00"
+      },
+      {
+        "fault": "BAD_SCALE",
+        "beat": 24,
+        "reader_slot": 0,
+        "scale_bits": "0x8001"
+      },
+      {
+        "fault": "BAD_SCALE",
+        "beat": 32,
+        "reader_slot": 1,
+        "scale_bits": "0x7c00"
+      },
+      {
+        "fault": "BAD_SCALE",
+        "beat": 40,
+        "reader_slot": 0,
+        "scale_bits": "0xfc00"
+      },
+      {
+        "fault": "BAD_SCALE",
+        "beat": 48,
+        "reader_slot": 1,
+        "scale_bits": "0x7c01"
+      },
+      {
+        "fault": "BAD_SCALE",
+        "beat": 4088,
+        "reader_slot": 0,
+        "scale_bits": "0x7e00"
+      },
+      {
+        "fault": "BAD_TILE",
+        "beat": 4095,
+        "reader_slot": 1
+      },
+      {
+        "fault": "BAD_SLOT",
+        "beat": 83,
+        "reader_slot": 0
+      },
+      {
+        "fault": "BAD_CHECK",
+        "beat": 4095,
+        "reader_slot": 1
+      }
+    ]
+  },
+  "inferred": {
+    "lint": "passed",
+    "simulation": "passed",
+    "synthesis": {
+      "memory_bits": 802816,
+      "flip_flop_bits": 151,
+      "synchronous_memories_depth_width": {
+        "bank[0].scales": [
+          512,
+          16
+        ],
+        "bank[0].weights": [
+          4096,
+          96
+        ],
+        "bank[1].scales": [
+          512,
+          16
+        ],
+        "bank[1].weights": [
+          4096,
+          96
+        ]
+      }
+    }
+  },
+  "macro": {
+    "lint": "passed",
+    "simulation": "passed",
+    "synthesis": {
+      "memory_bits": 802816,
+      "flip_flop_bits": 157,
+      "blackboxes": {
+        "fakeram45_1024x32": 24,
+        "fakeram45_256x16": 4
+      }
+    }
+  }
+}

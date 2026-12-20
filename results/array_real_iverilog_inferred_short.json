@@ -1,0 +1,49 @@
+{
+  "rtl_sha256": "d18acf91ab150895f87a06ffa79a06b4dd2bce2c43482a32ad123ef3838a397a",
+  "tb_sha256": "bffb214e692b407b18ea5494ef7a65348c21a6858cb8ae69e439c873ebf14205",
+  "sim": "iverilog",
+  "macro": false,
+  "short": true,
+  "real_fixture_sha256": "e9567d9fc3bd8b946a03695317b9b8da2060be874385952b88957b37fbfbb4f4",
+  "expected_sha256": "bf814be5f73abd68ae40ff674a9b74a2e806b903de29be5633fc2d2fb94a6a38",
+  "observed_sha256": "a179e5012446f350f254a569bf07b565f0a3120080c1c7b64064e3ed45a1adad",
+  "jobs": [
+    {
+      "block": 0,
+      "tokens": 9,
+      "wave_offset": 0,
+      "cycles": 8245,
+      "first_output_offset": 4107,
+      "blocked_cycles": 0,
+      "prefetch_beats": 4096,
+      "w_read_beats": 8192,
+      "useful_macs": 589824,
+      "active_lane_fraction": 0.5625
+    },
+    {
+      "block": 1,
+      "tokens": 9,
+      "wave_offset": 0,
+      "cycles": 8267,
+      "first_output_offset": 4118,
+      "blocked_cycles": 22,
+      "prefetch_beats": 0,
+      "w_read_beats": 8192,
+      "useful_macs": 589824,
+      "active_lane_fraction": 0.5625
+    }
+  ],
+  "load_events": [
+    {
+      "before": 0,
+      "cycles": 4096,
+      "w_beats": 4096,
+      "a_beats": 512
+    }
+  ],
+  "activation_faults": [],
+  "command_faults": [],
+  "outputs_checked": 288,
+  "output_mismatches": 0,
+  "total_stall_cycles": 22
+}

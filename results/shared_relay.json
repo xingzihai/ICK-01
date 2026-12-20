@@ -1,0 +1,118 @@
+{
+  "source_sha256": {
+    "tools/shared_relay.py": "f0dd525ea9564e631299918bf3d23b2ba92d6ba534b81f6d34cc8b57628a57cf",
+    "tools/shared_pins.py": "15d4cd0ef9f2e64e25604312eee472359e8cbd3e1976bdcb80d05c86415929b0",
+    "results/shared_map.json": "cef0bece25197b292366d1482d0a46c9daa63cebacf3c792c5d07be254ddc036",
+    "results/shared_power.json": "f2b4220e2088d2cc9c417db64b1838ea23c2230f65dcb1c3d7f561cff75d663b"
+  },
+  "lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "rtl_sha256": "74eab960afce214b2421e5e5a0091f1a6e9982291f9f76117fbb711ff95bcf1c",
+  "command_cycles": 16493,
+  "load_cycles": 1024,
+  "bus_bits": 1280,
+  "period_ns": 4.0,
+  "volt_V": 1.1,
+  "clock_slew_ns": 0.05,
+  "data_slew_ns": 0.05,
+  "projection_pin_range_fF": [
+    0.974659,
+    7.747718
+  ],
+  "scenarios": {
+    "late_data": {
+      "late": true
+    },
+    "qn_omitted": {
+      "qn": false
+    },
+    "feedback_opposite": {
+      "previous_feedback": true
+    },
+    "early_fast": {
+      "ck": 0.02,
+      "data": 0.01
+    },
+    "late_slow": {
+      "ck": 0.1,
+      "data": 0.15,
+      "late": true
+    },
+    "low_state_bias": {
+      "bias": 0.0
+    },
+    "high_state_bias": {
+      "bias": 1.0
+    },
+    "one_fF_each_ck_d_q": {
+      "stub": 1.0
+    }
+  },
+  "per_extra_idle_cycle_nJ": 0.011469168238406244,
+  "traces": [
+    {
+      "layer": 0,
+      "command_nJ": 302.9889981100781,
+      "load_nJ": 11.744428276127994,
+      "relay_nJ": 314.73342638620613,
+      "per_extra_idle_cycle_nJ": 0.011469168238406244,
+      "command_terms_fJ": {
+        "ck_internal_fJ": 159020003.64251134,
+        "ck_pin_fJ": 24258276.587635204,
+        "select_tree_fJ": 3860.332291612474,
+        "leakage_fJ": 9916763.444868691,
+        "mux_internal_fJ": 25090292.12262617,
+        "d_internal_fJ": 106016.31187896756,
+        "d_pin_fJ": 5926991.112001851,
+        "q_feedback_fJ": 4919295.028651301,
+        "q_internal_fJ": 37209584.2855258,
+        "qn_internal_fJ": 36537915.24208722
+      },
+      "events": 8591393,
+      "select_buffers": 143,
+      "sensitivities": {
+        "late_data": 318.5194557009507,
+        "qn_omitted": 278.19551114411894,
+        "feedback_opposite": 314.71459739262593,
+        "early_fast": 304.35087251969975,
+        "late_slow": 346.298195962388,
+        "low_state_bias": 315.02356686945836,
+        "high_state_bias": 314.44328590295385,
+        "one_fF_each_ck_d_q": 352.8526779498219
+      }
+    },
+    {
+      "layer": 17,
+      "command_nJ": 302.7718733886134,
+      "load_nJ": 11.744428276127994,
+      "relay_nJ": 314.51630166474143,
+      "per_extra_idle_cycle_nJ": 0.011469168238406244,
+      "command_terms_fJ": {
+        "ck_internal_fJ": 159012315.02713028,
+        "ck_pin_fJ": 24258276.587635204,
+        "select_tree_fJ": 3860.332291612474,
+        "leakage_fJ": 9916763.444868691,
+        "mux_internal_fJ": 25042430.526851468,
+        "d_internal_fJ": 105774.91702990467,
+        "d_pin_fJ": 5915695.781259001,
+        "q_feedback_fJ": 4909920.109182001,
+        "q_internal_fJ": 37138541.5636242,
+        "qn_internal_fJ": 36468295.098741025
+      },
+      "events": 8575020,
+      "select_buffers": 143,
+      "sensitivities": {
+        "late_data": 318.29512190952516,
+        "qn_omitted": 278.04800656600037,
+        "feedback_opposite": 314.49750841363004,
+        "early_fast": 304.13496385010257,
+        "late_slow": 346.0646441344667,
+        "low_state_bias": 314.80678562912703,
+        "high_state_bias": 314.22581770035566,
+        "one_fF_each_ck_d_q": 352.614739588178
+      }
+    }
+  ],
+  "measured_on_silicon": false,
+  "includes_upstream_mux_B_cap": false,
+  "includes_projection_pin_charge": false
+}

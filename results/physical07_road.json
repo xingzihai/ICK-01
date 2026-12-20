@@ -1,0 +1,208 @@
+{
+  "signoff": false,
+  "openroad": "v2.0-17598-ga008522d8",
+  "verifier_sha256": "669a8e130807f575e8fd603a8d4d64ea0284b2fbb641ac45d38d8e6775acdd20",
+  "layout_sha256": "e3ef70e583665038ae6744a77738864285352d2989d6e7dbceb2c68cc7936e98",
+  "script_sha256": "e482bd1b919ee4d2f97a30ff170e0b61152e474fc5e50aee2fb1e15283f8d75f",
+  "tcl_sha256": "b13e761252dd55098421402928c6623966156f225ac81c1be31204a8fe0ce668",
+  "tile_sta_sha256": "697fab1031d81b98f717aa072802487be1565c5ce65a2827c476755053eb5b91",
+  "long_sta_sha256": "1e9d901781aad7145346568c92f4899b783cdd5f1be7d98c0eac168fb94be805",
+  "rcx_sha256": "2f65fafbe2c704b378563c53a680b93cef080c2799997019d43df7d1e5a563e9",
+  "lef_sha256": {
+    "NangateOpenCellLibrary.tech.lef": "834a79295054cd4209178d1bade67c353863c47bb4b3c22ee38b862b7cec37f2",
+    "NangateOpenCellLibrary.macro.mod.lef": "a43aea339f12a57a63497783e508ba16f3da2dc056d3247dec7d99707c2dedef"
+  },
+  "lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "opensta": "2.0.17",
+  "tile": {
+    "cells": 38,
+    "audit": {
+      "signal_pins": 116,
+      "ports": 57,
+      "signal_nets": 63,
+      "supply_nets": 2,
+      "signal_vias": 239,
+      "supply_via_stacks": 102,
+      "contacts": 2301,
+      "signal_length_um": {
+        "metal1": 1.33,
+        "metal2": 214.26,
+        "metal3": 338.17
+      },
+      "total_signal_length_um": 553.76,
+      "pin_map_errors": 0,
+      "opens": 0,
+      "shorts": 0,
+      "placement_overlaps": 0
+    },
+    "cell_area_um2": 92.568,
+    "nets": 63,
+    "extracted_nets": 63,
+    "skipped_output_vias": 0,
+    "extracted": {
+      "resistors": 167,
+      "ground_caps": 230,
+      "coupling_entries": 788,
+      "data_ground_fF_per_bit": 1.147343,
+      "data_coupled_fF_per_bit": 1.085364,
+      "coupling_pairs": 394
+    },
+    "def_sha256": "d0eeac3617c6e323313a24552a353f71411f521e13cd553944b6841394a40c1e",
+    "spef_sha256": "9ec4ef90382a96745336a7b2c32d18d6d7e23abeb9a1acf933993413609787f9",
+    "diagnostics": [],
+    "timing": {
+      "paths": {
+        "data_max": {
+          "endpoints": 32,
+          "start": "a_1",
+          "end": "b0_1",
+          "slack_ns": 3.021075,
+          "arrival_ns": 0.4789249
+        },
+        "enable_max": {
+          "endpoints": 32,
+          "start": "ff0/Q",
+          "end": "b0_3",
+          "slack_ns": 3.2795937,
+          "arrival_ns": 0.2204061
+        },
+        "mask_max": {
+          "endpoints": 2,
+          "start": "mask_7",
+          "end": "ff1/D",
+          "slack_ns": 3.3257308,
+          "arrival_ns": 0.5303096
+        },
+        "data_min": {
+          "endpoints": 32,
+          "start": "a_5",
+          "end": "b3_5",
+          "slack_ns": 0.0741903,
+          "arrival_ns": 0.1341903
+        },
+        "enable_min": {
+          "endpoints": 32,
+          "start": "ff1/Q",
+          "end": "b3_2",
+          "slack_ns": 0.1054214,
+          "arrival_ns": 0.1654214
+        },
+        "mask_min": {
+          "endpoints": 2,
+          "start": "mask_0",
+          "end": "ff0/D",
+          "slack_ns": 0.0802846,
+          "arrival_ns": 0.1161571
+        }
+      },
+      "cap_violations": 0,
+      "slew_violations": 0,
+      "loads_checked": 63,
+      "max_load_fF": {
+        "a_": 8.651806,
+        "b": 67.468979,
+        "en": 60.238144
+      },
+      "max_load_error_fF": 8e-06,
+      "worst_load_difference": "b0_14"
+    },
+    "routing_violations": 0,
+    "core_area_um2": 304.304,
+    "loaded_spef_sha256": "4e940a7fba7725238956bfbaf4a6e4fa8265860b3aed7b945a663df309814746"
+  },
+  "long": {
+    "cells": 246,
+    "audit": {
+      "signal_pins": 532,
+      "ports": 153,
+      "signal_nets": 271,
+      "supply_nets": 2,
+      "signal_vias": 2312,
+      "supply_via_stacks": 714,
+      "contacts": 9517,
+      "signal_length_um": {
+        "metal2": 199.2,
+        "metal3": 15.96,
+        "metal5": 391.97,
+        "metal7": 60298.4
+      },
+      "total_signal_length_um": 60905.53,
+      "pin_map_errors": 0,
+      "opens": 0,
+      "shorts": 0,
+      "placement_overlaps": 0
+    },
+    "cell_area_um2": 343.672,
+    "nets": 271,
+    "extracted_nets": 271,
+    "skipped_output_vias": 0,
+    "extracted": {
+      "resistors": 702,
+      "ground_caps": 973,
+      "coupling_entries": 1486,
+      "data_ground_fF_per_bit": 181.065415,
+      "data_coupled_fF_per_bit": 362.445229,
+      "coupling_pairs": 743
+    },
+    "def_sha256": "0d3f4494ac1dc25225481f54f1462b0c79655f431689d6105a934ed1b07786e3",
+    "spef_sha256": "1a441066a3d7c5180b655d8a8437690ec7409f1100279ceb6cc1a6da437d7b19",
+    "diagnostics": [],
+    "timing": {
+      "paths": {
+        "data_max": {
+          "endpoints": 128,
+          "start": "a_10",
+          "end": "q7_10",
+          "slack_ns": 2.7504125,
+          "arrival_ns": 0.7495875
+        },
+        "enable_max": {
+          "endpoints": 128,
+          "start": "ff1/Q",
+          "end": "q7_1",
+          "slack_ns": 3.0114713,
+          "arrival_ns": 0.4885287
+        },
+        "mask_max": {
+          "endpoints": 2,
+          "start": "mask_3",
+          "end": "ff0/D",
+          "slack_ns": 3.3304374,
+          "arrival_ns": 0.5261121
+        },
+        "data_min": {
+          "endpoints": 128,
+          "start": "a_15",
+          "end": "q0_15",
+          "slack_ns": 0.1183984,
+          "arrival_ns": 0.1783984
+        },
+        "enable_min": {
+          "endpoints": 128,
+          "start": "ff0/Q",
+          "end": "q0_15",
+          "slack_ns": 0.1488664,
+          "arrival_ns": 0.2088665
+        },
+        "mask_min": {
+          "endpoints": 2,
+          "start": "mask_4",
+          "end": "ff1/D",
+          "slack_ns": 0.0778852,
+          "arrival_ns": 0.113318
+        }
+      },
+      "cap_violations": 0,
+      "slew_violations": 0,
+      "loads_checked": 271,
+      "max_load_fF": {
+        "a_": 72.897431,
+        "b": 94.050771,
+        "en": 59.485098
+      },
+      "max_load_error_fF": 0.000169,
+      "worst_load_difference": "a_4"
+    },
+    "data_wire_fF_per_bit": 543.5105
+  }
+}

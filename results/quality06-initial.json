@@ -1,0 +1,44 @@
+{
+  "model": "qwen3-06",
+  "probe_sha256": "2518ef5db2078a39104d3ee5b5106815034936597308e38d7a796aedae24e6e4",
+  "lines": 12,
+  "predictions": 263,
+  "reference": "BF16 checkpoint expanded to FP32",
+  "variants": {
+    "reference": {
+      "ppl": 26.415483603573566,
+      "ppl_change": 0.0,
+      "top1_match": 1.0,
+      "top1_accuracy": 0.44106462597846985
+    },
+    "w4": {
+      "ppl": 40.416719385503605,
+      "ppl_change": 0.530038972295624,
+      "top1_match": 0.5779467821121216,
+      "top1_accuracy": 0.32699620723724365
+    },
+    "w4a8kv8": {
+      "ppl": 48.11335134637354,
+      "ppl_change": 0.8214071742326392,
+      "top1_match": 0.5399239659309387,
+      "top1_accuracy": 0.3346007466316223
+    },
+    "w4a8kv8_vocab8": {
+      "ppl": 44.15926228064781,
+      "ppl_change": 0.6717188654715303,
+      "top1_match": 0.5969581604003906,
+      "top1_accuracy": 0.3726235628128052
+    },
+    "w8a8kv8": {
+      "ppl": 29.675427527417558,
+      "ppl_change": 0.12341034420444902,
+      "top1_match": 0.8365018963813782,
+      "top1_accuracy": 0.4220532178878784
+    }
+  },
+  "reference_check": {
+    "max_abs_logit": 1.049041748046875e-05,
+    "mean_abs_logit": 1.1156439327919543e-08,
+    "top1_match": 1.0
+  }
+}

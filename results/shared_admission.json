@@ -1,0 +1,47 @@
+{
+  "script_sha256": "b42397cc674555b3fe5f301f1d26a6404563e6675459ec5894f22186e145ae75",
+  "tb_sha256": "9d2dceac3b1398b626f4ceeabadf4acf600fec4ce1dadf25d13d3b0994e9560d",
+  "rtl_sha256": "74eab960afce214b2421e5e5a0091f1a6e9982291f9f76117fbb711ff95bcf1c",
+  "runs": [
+    {
+      "macro": false,
+      "rejected_codes_and_masks": [
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "2"
+        ]
+      ],
+      "held_cycles": 4096,
+      "rejected_spare": true,
+      "reset_recovered": true
+    },
+    {
+      "macro": true,
+      "rejected_codes_and_masks": [
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "2"
+        ]
+      ],
+      "held_cycles": 4096,
+      "rejected_spare": true,
+      "reset_recovered": true
+    }
+  ]
+}

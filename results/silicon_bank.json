@@ -1,0 +1,1804 @@
+{
+  "schema": 1,
+  "macro": "RM_IHPSG13_1P_256x64_c2_bm_bist",
+  "pdk_commit": "e73adb4045731ddec21634146d536380057f6a26",
+  "sources": {
+    "configs/sg13g2.json": "7557b39f8db7b1f4b2688b7b453ef81b9d8d3288e7f4c9bac54aca94086ecff7",
+    "rtl/ick_silicon_bank.sv": "29b114fdefd6803750edd735c313c3b117e72056589b4fde138f2686afa3ee48",
+    "tests/silicon_bank_tb.sv": "7215ce572dd672b417177c43b84a5cc10c9ef313cfd2f6097bfc3f0b41c91209",
+    "constraints/silicon_bank.tcl": "79dcaaa8254cd40e76cfd6a05ae95058ed4d8c824f4ffaac25a7ba348c01c862",
+    "tools/silicon_bank.py": "49520f9bbf31bb4376abef3297daf7ac44b9c186e9775d25ea72f276c8ce6b7b",
+    "tools/silicon_bank_power.py": "ec8840610e4828b06c7444995da6bd87895af92cb6d7b3aa96cf573dd5672bd2"
+  },
+  "clock_period_ns": 6.0,
+  "rcx": "IHP_rcx_patterns.rules / nominal only",
+  "corner_order": [
+    "V",
+    "logic_degC",
+    "sram_degC"
+  ],
+  "functional_simulation": {
+    "rtl": "BANK_OK cycles=2953 writes=1025 reads=1389",
+    "mapped": "BANK_OK cycles=2953 writes=1025 reads=1389",
+    "routed_10": "BANK_OK cycles=2953 writes=1025 reads=1389",
+    "routed_15": "BANK_OK cycles=2953 writes=1025 reads=1389"
+  },
+  "limitations": [
+    "fast uses different logic and SRAM temperatures",
+    "No independent signoff DRC, LVS, corner RC, OCV or dynamic supply analysis",
+    "OpenSTA misses black-box output switching. Adjusted pin charging and SRAM events only",
+    "PDNSim uses static four-corner taps and equal split across macro supply pins"
+  ],
+  "layouts": [
+    {
+      "rows": 10,
+      "die_um": [
+        810.24,
+        177.66
+      ],
+      "area_mm2": 0.1439472384,
+      "openroad_version": "v2.0-17598-ga008522d8",
+      "cell_area_um2": 111198,
+      "cell_counts": {
+        "sg13g2_and2_1": 5,
+        "sg13g2_nor2b_1": 1,
+        "sg13g2_dfrbpq_1": 205,
+        "sg13g2_tiehi": 206,
+        "sg13g2_tielo": 141,
+        "sg13g2_buf_16": 5,
+        "sg13g2_buf_8": 28,
+        "sg13g2_inv_2": 1,
+        "sg13g2_dlygate4sd3_1": 276,
+        "RM_IHPSG13_1P_256x64_c2_bm_bist": 1
+      },
+      "macro_origin_um": [
+        12.88,
+        49.14
+      ],
+      "macro_pg": {
+        "VDD!": {
+          "ports": 68,
+          "min_via_arrays": 1,
+          "via_arrays": 80
+        },
+        "VDDARRAY!": {
+          "ports": 64,
+          "min_via_arrays": 3,
+          "via_arrays": 192
+        },
+        "VSS!": {
+          "ports": 68,
+          "min_via_arrays": 4,
+          "via_arrays": 272
+        }
+      },
+      "clock_loads": 3,
+      "cts_buffers": 31,
+      "hold_buffers": 276,
+      "wire_um": 21467,
+      "vias": 3406,
+      "drt_violations": 0,
+      "antenna_violations": 0,
+      "psm_connected": [
+        "VDD",
+        "VSS"
+      ],
+      "warnings": {
+        "RSZ-0065": 2,
+        "DRT-0349": 10
+      },
+      "spef_nets": 1069,
+      "spef_sum_D_NET_pF_including_repeated_coupling": 2.6280198,
+      "timing": {
+        "typ": {
+          "voltage_logicC_sramC": [
+            1.2,
+            25,
+            25
+          ],
+          "unannotated_dummy_outputs": 3,
+          "unconstrained_tied_bist": 139,
+          "slew_slack_ns": 0.37297,
+          "cap_slack_fF": 54.07,
+          "pulse_slack_ns": 2.78121,
+          "setup_skew_including_uncertainty_ns": 0.12097,
+          "hold": {
+            "slack_ns": 0.20208,
+            "start": "_529_/Q",
+            "end": "u_ram/A_BM[20]",
+            "groups": {
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 0.2021
+              },
+              "internal_ff": {
+                "endpoints": 2,
+                "worst_ns": 0.2266
+              },
+              "input_ff": {
+                "endpoints": 139,
+                "worst_ns": 0.2896
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 0.3812
+              },
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 3.006
+              }
+            }
+          },
+          "setup": {
+            "slack_ns": 2.65834,
+            "start": "u_ram/A_DOUT[6]",
+            "end": "_378_/D",
+            "groups": {
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 2.658
+              },
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 4.245
+              },
+              "input_ff": {
+                "endpoints": 141,
+                "worst_ns": 4.642
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 4.777
+              }
+            }
+          },
+          "zero_setup_slack_period_ns": 3.34166
+        },
+        "slow": {
+          "voltage_logicC_sramC": [
+            1.08,
+            125,
+            125
+          ],
+          "unannotated_dummy_outputs": 3,
+          "unconstrained_tied_bist": 139,
+          "slew_slack_ns": 0.42729,
+          "cap_slack_fF": 54.16,
+          "pulse_slack_ns": 2.59103,
+          "setup_skew_including_uncertainty_ns": 0.13096,
+          "hold": {
+            "slack_ns": 0.14875,
+            "start": "wdata[23]",
+            "end": "_468_/D",
+            "groups": {
+              "input_ff": {
+                "endpoints": 141,
+                "worst_ns": 0.1487
+              },
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 0.3048
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 0.6279
+              },
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 5.06
+              }
+            }
+          },
+          "setup": {
+            "slack_ns": 0.46002,
+            "start": "u_ram/A_DOUT[6]",
+            "end": "_378_/D",
+            "groups": {
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 0.46
+              },
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 3.877
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 4.506
+              },
+              "input_ff": {
+                "endpoints": 141,
+                "worst_ns": 4.574
+              }
+            }
+          },
+          "zero_setup_slack_period_ns": 5.53998
+        },
+        "fast": {
+          "voltage_logicC_sramC": [
+            1.32,
+            -40,
+            -55
+          ],
+          "unannotated_dummy_outputs": 3,
+          "unconstrained_tied_bist": 139,
+          "slew_slack_ns": 0.31432,
+          "cap_slack_fF": 54.02,
+          "pulse_slack_ns": 2.87502,
+          "setup_skew_including_uncertainty_ns": 0.1153,
+          "hold": {
+            "slack_ns": 0.13731,
+            "start": "_576_/Q",
+            "end": "_436_/D",
+            "groups": {
+              "internal_ff": {
+                "endpoints": 2,
+                "worst_ns": 0.1373
+              },
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 0.1396
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 0.2403
+              },
+              "input_ff": {
+                "endpoints": 139,
+                "worst_ns": 0.3663
+              },
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 1.827
+              }
+            }
+          },
+          "setup": {
+            "slack_ns": 3.90654,
+            "start": "u_ram/A_DOUT[13]",
+            "end": "_385_/D",
+            "groups": {
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 3.907
+              },
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 4.389
+              },
+              "input_ff": {
+                "endpoints": 141,
+                "worst_ns": 4.674
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 4.939
+              }
+            }
+          },
+          "zero_setup_slack_period_ns": 2.09346
+        }
+      },
+      "sha256": {
+        "routed.v": "993c32409177c20d30b4e529116658b20c0e33d6cecb50fd88b7b59012cb1c6e",
+        "routed.def": "a79b8034018185e8ce3c74b7aaa9a5e5418b5fbc689c521b5244324455531670",
+        "bank.spef": "903758b2970ea5ed2147080f108f06fa5a6bc87e84f51ae62dcd7b8d270194aa"
+      },
+      "tt_profiles": {
+        "idle": {
+          "transitions": {
+            "A_CLK": 512,
+            "A_WEN": 0,
+            "A_REN": 0,
+            "A_MEN": 0,
+            "A_ADDR": 0,
+            "A_DIN": 0,
+            "A_DOUT": 0,
+            "A_BM": 0,
+            "rdata": 0
+          },
+          "sram_clk_pJ": 0.0,
+          "sram_inputs_pJ": 0.0,
+          "sram_output_wire_and_d_pJ": 0.0,
+          "ff_output_wire_and_port_pJ": 0.0,
+          "annotated_pins": 2358,
+          "opensta_raw_pJ": 14.88141,
+          "opensta_clock_group_pJ": 5.281501,
+          "opensta_macro_raw_internal_pJ": 0.0,
+          "macro_leakage_nW": 198.0155,
+          "adjusted_estimate_pJ": 14.88141,
+          "adjusted_mW": 2.480235,
+          "dc": {
+            "VDD": {
+              "source_xy_um": [
+                [
+                  2.72,
+                  2.6
+                ],
+                [
+                  2.72,
+                  175.06
+                ],
+                [
+                  806.0,
+                  2.6
+                ],
+                [
+                  806.0,
+                  175.06
+                ]
+              ],
+              "current_mA": 2.066864,
+              "macro_mA": {
+                "VDDARRAY!": 8.25e-05,
+                "VDD!": 8.25e-05
+              },
+              "worst_terminal_mV": 4.297,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    268.4,
+                    2.6
+                  ],
+                  [
+                    542.0,
+                    2.6
+                  ],
+                  [
+                    268.4,
+                    175.06
+                  ],
+                  [
+                    542.0,
+                    175.06
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    69.72
+                  ],
+                  [
+                    609.2,
+                    69.72
+                  ],
+                  [
+                    201.2,
+                    123.48
+                  ],
+                  [
+                    609.2,
+                    123.48
+                  ]
+                ],
+                "terminal_max_error_uV": 0.55556,
+                "max_kcl_error_A": 4.8127204524878806e-14,
+                "raw_spice_loss_uW": 7.585962,
+                "source_mA": [
+                  0.9029903,
+                  0.1404463,
+                  0.8825733,
+                  0.1408545
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": 0.2,
+                    "worst_mV": 4.30689,
+                    "loss_uW": 7.606888,
+                    "eight_ring_taps_worst_mV": 1.78817,
+                    "eight_taps_worst_mV": 4.20194,
+                    "eight_taps_loss_uW": 7.389095
+                  },
+                  {
+                    "non_array_share": 0.5,
+                    "worst_mV": 4.30689,
+                    "loss_uW": 7.606902,
+                    "eight_ring_taps_worst_mV": 1.78818,
+                    "eight_taps_worst_mV": 4.20194,
+                    "eight_taps_loss_uW": 7.3891
+                  },
+                  {
+                    "non_array_share": 0.8,
+                    "worst_mV": 4.30689,
+                    "loss_uW": 7.606915,
+                    "eight_ring_taps_worst_mV": 1.78818,
+                    "eight_taps_worst_mV": 4.20194,
+                    "eight_taps_loss_uW": 7.389104
+                  }
+                ]
+              },
+              "worst_grid_mV": 4.3
+            },
+            "VSS": {
+              "source_xy_um": [
+                [
+                  5.16,
+                  5.04
+                ],
+                [
+                  5.16,
+                  172.62
+                ],
+                [
+                  803.64,
+                  5.04
+                ],
+                [
+                  803.64,
+                  172.62
+                ]
+              ],
+              "current_mA": 2.066864,
+              "macro_mA": {
+                "VSS!": 0.000165
+              },
+              "worst_terminal_mV": 4.198,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    270.84,
+                    5.04
+                  ],
+                  [
+                    539.64,
+                    5.04
+                  ],
+                  [
+                    270.84,
+                    172.62
+                  ],
+                  [
+                    539.64,
+                    172.62
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    63.84
+                  ],
+                  [
+                    609.2,
+                    63.84
+                  ],
+                  [
+                    201.2,
+                    144.48
+                  ],
+                  [
+                    609.2,
+                    144.48
+                  ]
+                ],
+                "terminal_max_error_uV": 0.51568,
+                "max_kcl_error_A": 3.697400871647253e-14,
+                "raw_spice_loss_uW": 7.450533,
+                "source_mA": [
+                  0.9682034,
+                  0.1111661,
+                  0.8742683,
+                  0.1132266
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": null,
+                    "worst_mV": 4.19835,
+                    "loss_uW": 7.451248,
+                    "eight_ring_taps_worst_mV": 1.74921,
+                    "eight_taps_worst_mV": 4.1267,
+                    "eight_taps_loss_uW": 7.304153
+                  }
+                ]
+              },
+              "worst_grid_mV": 4.2
+            }
+          }
+        },
+        "read": {
+          "transitions": {
+            "A_CLK": 512,
+            "A_WEN": 0,
+            "A_REN": 0,
+            "A_MEN": 0,
+            "A_ADDR": 510,
+            "A_DIN": 0,
+            "A_DOUT": 8226,
+            "A_BM": 0,
+            "rdata": 8226
+          },
+          "sram_clk_pJ": 49.634,
+          "sram_inputs_pJ": 0.0118535,
+          "sram_output_wire_and_d_pJ": 0.123126,
+          "ff_output_wire_and_port_pJ": 0.2208791,
+          "annotated_pins": 2358,
+          "opensta_raw_pJ": 64.509272,
+          "opensta_clock_group_pJ": 5.281501,
+          "opensta_macro_raw_internal_pJ": 49.64585,
+          "macro_leakage_nW": 198.0155,
+          "adjusted_estimate_pJ": 64.853278,
+          "adjusted_mW": 10.80888,
+          "dc": {
+            "VDD": {
+              "source_xy_um": [
+                [
+                  2.72,
+                  2.6
+                ],
+                [
+                  2.72,
+                  175.06
+                ],
+                [
+                  806.0,
+                  2.6
+                ],
+                [
+                  806.0,
+                  175.06
+                ]
+              ],
+              "current_mA": 9.006866,
+              "macro_mA": {
+                "VDDARRAY!": 3.456,
+                "VDD!": 3.456
+              },
+              "worst_terminal_mV": 12.195,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    268.4,
+                    2.6
+                  ],
+                  [
+                    542.0,
+                    2.6
+                  ],
+                  [
+                    268.4,
+                    175.06
+                  ],
+                  [
+                    542.0,
+                    175.06
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    69.72
+                  ],
+                  [
+                    609.2,
+                    69.72
+                  ],
+                  [
+                    201.2,
+                    123.48
+                  ],
+                  [
+                    609.2,
+                    123.48
+                  ]
+                ],
+                "terminal_max_error_uV": 1.01943,
+                "max_kcl_error_A": 5.774122499579981e-13,
+                "raw_spice_loss_uW": 95.236706,
+                "source_mA": [
+                  2.6840961,
+                  1.8365258,
+                  2.6395268,
+                  1.8467176
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": 0.2,
+                    "worst_mV": 20.55902,
+                    "loss_uW": 132.858761,
+                    "eight_ring_taps_worst_mV": 19.75809,
+                    "eight_taps_worst_mV": 4.62099,
+                    "eight_taps_loss_uW": 22.191828
+                  },
+                  {
+                    "non_array_share": 0.5,
+                    "worst_mV": 22.3669,
+                    "loss_uW": 137.674412,
+                    "eight_ring_taps_worst_mV": 21.47771,
+                    "eight_taps_worst_mV": 4.66234,
+                    "eight_taps_loss_uW": 22.062199
+                  },
+                  {
+                    "non_array_share": 0.8,
+                    "worst_mV": 25.92796,
+                    "loss_uW": 159.654066,
+                    "eight_ring_taps_worst_mV": 25.00281,
+                    "eight_taps_worst_mV": 4.70369,
+                    "eight_taps_loss_uW": 26.547327
+                  }
+                ]
+              },
+              "worst_grid_mV": 12.2
+            },
+            "VSS": {
+              "source_xy_um": [
+                [
+                  5.16,
+                  5.04
+                ],
+                [
+                  5.16,
+                  172.62
+                ],
+                [
+                  803.64,
+                  5.04
+                ],
+                [
+                  803.64,
+                  172.62
+                ]
+              ],
+              "current_mA": 9.007866,
+              "macro_mA": {
+                "VSS!": 6.913
+              },
+              "worst_terminal_mV": 12.519,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    270.84,
+                    5.04
+                  ],
+                  [
+                    539.64,
+                    5.04
+                  ],
+                  [
+                    270.84,
+                    172.62
+                  ],
+                  [
+                    539.64,
+                    172.62
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    63.84
+                  ],
+                  [
+                    609.2,
+                    63.84
+                  ],
+                  [
+                    201.2,
+                    144.48
+                  ],
+                  [
+                    609.2,
+                    144.48
+                  ]
+                ],
+                "terminal_max_error_uV": 0.77262,
+                "max_kcl_error_A": 6.439822633486081e-13,
+                "raw_spice_loss_uW": 98.834945,
+                "source_mA": [
+                  2.7731871,
+                  1.8494152,
+                  2.5304965,
+                  1.8547676
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": null,
+                    "worst_mV": 21.53365,
+                    "loss_uW": 137.785295,
+                    "eight_ring_taps_worst_mV": 20.88377,
+                    "eight_taps_worst_mV": 4.48488,
+                    "eight_taps_loss_uW": 21.839886
+                  }
+                ]
+              },
+              "worst_grid_mV": 12.5
+            }
+          }
+        },
+        "write": {
+          "transitions": {
+            "A_CLK": 512,
+            "A_WEN": 0,
+            "A_REN": 0,
+            "A_MEN": 0,
+            "A_ADDR": 510,
+            "A_DIN": 8122,
+            "A_DOUT": 0,
+            "A_BM": 0,
+            "rdata": 0
+          },
+          "sram_clk_pJ": 63.4365,
+          "sram_inputs_pJ": 5.300141,
+          "sram_output_wire_and_d_pJ": 0.0,
+          "ff_output_wire_and_port_pJ": 0.0,
+          "annotated_pins": 2358,
+          "opensta_raw_pJ": 83.784744,
+          "opensta_clock_group_pJ": 5.281501,
+          "opensta_macro_raw_internal_pJ": 67.135289,
+          "macro_leakage_nW": 198.0155,
+          "adjusted_estimate_pJ": 85.386093,
+          "adjusted_mW": 14.231016,
+          "dc": {
+            "VDD": {
+              "source_xy_um": [
+                [
+                  2.72,
+                  2.6
+                ],
+                [
+                  2.72,
+                  175.06
+                ],
+                [
+                  806.0,
+                  2.6
+                ],
+                [
+                  806.0,
+                  175.06
+                ]
+              ],
+              "current_mA": 11.858259,
+              "macro_mA": {
+                "VDDARRAY!": 4.773,
+                "VDD!": 4.773
+              },
+              "worst_terminal_mV": 16.609,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    268.4,
+                    2.6
+                  ],
+                  [
+                    542.0,
+                    2.6
+                  ],
+                  [
+                    268.4,
+                    175.06
+                  ],
+                  [
+                    542.0,
+                    175.06
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    69.72
+                  ],
+                  [
+                    609.2,
+                    69.72
+                  ],
+                  [
+                    201.2,
+                    123.48
+                  ],
+                  [
+                    609.2,
+                    123.48
+                  ]
+                ],
+                "terminal_max_error_uV": 1.76347,
+                "max_kcl_error_A": 1.0514653384086081e-12,
+                "raw_spice_loss_uW": 171.923746,
+                "source_mA": [
+                  3.4522145,
+                  2.4973752,
+                  3.3973261,
+                  2.5113428
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": 0.2,
+                    "worst_mV": 28.17631,
+                    "loss_uW": 243.833192,
+                    "eight_ring_taps_worst_mV": 27.20165,
+                    "eight_taps_worst_mV": 5.17305,
+                    "eight_taps_loss_uW": 36.427177
+                  },
+                  {
+                    "non_array_share": 0.5,
+                    "worst_mV": 30.65393,
+                    "loss_uW": 252.802262,
+                    "eight_ring_taps_worst_mV": 29.5694,
+                    "eight_taps_worst_mV": 5.23016,
+                    "eight_taps_loss_uW": 36.114044
+                  },
+                  {
+                    "non_array_share": 0.8,
+                    "worst_mV": 35.56754,
+                    "loss_uW": 294.509469,
+                    "eight_ring_taps_worst_mV": 34.43552,
+                    "eight_taps_worst_mV": 5.54363,
+                    "eight_taps_loss_uW": 44.602968
+                  }
+                ]
+              },
+              "worst_grid_mV": 16.6
+            },
+            "VSS": {
+              "source_xy_um": [
+                [
+                  5.16,
+                  5.04
+                ],
+                [
+                  5.16,
+                  172.62
+                ],
+                [
+                  803.64,
+                  5.04
+                ],
+                [
+                  803.64,
+                  172.62
+                ]
+              ],
+              "current_mA": 11.859259,
+              "macro_mA": {
+                "VSS!": 9.547
+              },
+              "worst_terminal_mV": 17.106,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    270.84,
+                    5.04
+                  ],
+                  [
+                    539.64,
+                    5.04
+                  ],
+                  [
+                    270.84,
+                    172.62
+                  ],
+                  [
+                    539.64,
+                    172.62
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    63.84
+                  ],
+                  [
+                    609.2,
+                    63.84
+                  ],
+                  [
+                    201.2,
+                    144.48
+                  ],
+                  [
+                    609.2,
+                    144.48
+                  ]
+                ],
+                "terminal_max_error_uV": 0.52244,
+                "max_kcl_error_A": 5.813405312693476e-13,
+                "raw_spice_loss_uW": 179.643746,
+                "source_mA": [
+                  3.5571185,
+                  2.5232649,
+                  3.2488002,
+                  2.5300749
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": null,
+                    "worst_mV": 29.55403,
+                    "loss_uW": 253.919988,
+                    "eight_ring_taps_worst_mV": 28.76906,
+                    "eight_taps_worst_mV": 4.99415,
+                    "eight_taps_loss_uW": 35.93394
+                  }
+                ]
+              },
+              "worst_grid_mV": 17.1
+            }
+          }
+        }
+      }
+    },
+    {
+      "rows": 15,
+      "die_um": [
+        810.24,
+        196.56
+      ],
+      "area_mm2": 0.1592607744,
+      "openroad_version": "v2.0-17598-ga008522d8",
+      "cell_area_um2": 111214,
+      "cell_counts": {
+        "sg13g2_and2_1": 5,
+        "sg13g2_nor2b_1": 1,
+        "sg13g2_dfrbpq_1": 204,
+        "sg13g2_dfrbpq_2": 1,
+        "sg13g2_tiehi": 206,
+        "sg13g2_tielo": 141,
+        "sg13g2_buf_16": 5,
+        "sg13g2_buf_8": 28,
+        "sg13g2_inv_2": 1,
+        "sg13g2_dlygate4sd3_1": 276,
+        "RM_IHPSG13_1P_256x64_c2_bm_bist": 1,
+        "sg13g2_buf_4": 1
+      },
+      "macro_origin_um": [
+        12.88,
+        68.04
+      ],
+      "macro_pg": {
+        "VDD!": {
+          "ports": 68,
+          "min_via_arrays": 2,
+          "via_arrays": 148
+        },
+        "VDDARRAY!": {
+          "ports": 64,
+          "min_via_arrays": 3,
+          "via_arrays": 192
+        },
+        "VSS!": {
+          "ports": 68,
+          "min_via_arrays": 4,
+          "via_arrays": 272
+        }
+      },
+      "clock_loads": 3,
+      "cts_buffers": 31,
+      "hold_buffers": 276,
+      "wire_um": 40435,
+      "vias": 3900,
+      "drt_violations": 0,
+      "antenna_violations": 0,
+      "psm_connected": [
+        "VDD",
+        "VSS"
+      ],
+      "warnings": {
+        "RSZ-0065": 2,
+        "DRT-0349": 10
+      },
+      "spef_nets": 1070,
+      "spef_sum_D_NET_pF_including_repeated_coupling": 5.5899538,
+      "timing": {
+        "typ": {
+          "voltage_logicC_sramC": [
+            1.2,
+            25,
+            25
+          ],
+          "unannotated_dummy_outputs": 3,
+          "unconstrained_tied_bist": 139,
+          "slew_slack_ns": 0.36345,
+          "cap_slack_fF": 49.96,
+          "pulse_slack_ns": 2.79475,
+          "setup_skew_including_uncertainty_ns": 0.22289,
+          "hold": {
+            "slack_ns": 0.10345,
+            "start": "_560_/Q",
+            "end": "u_ram/A_BM[51]",
+            "groups": {
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 0.1034
+              },
+              "input_ff": {
+                "endpoints": 139,
+                "worst_ns": 0.1997
+              },
+              "internal_ff": {
+                "endpoints": 2,
+                "worst_ns": 0.2317
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 0.3839
+              },
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 3.027
+              }
+            }
+          },
+          "setup": {
+            "slack_ns": 2.54455,
+            "start": "u_ram/A_DOUT[16]",
+            "end": "_388_/D",
+            "groups": {
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 2.545
+              },
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 4.339
+              },
+              "input_ff": {
+                "endpoints": 141,
+                "worst_ns": 4.58
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 4.676
+              }
+            }
+          },
+          "zero_setup_slack_period_ns": 3.45545
+        },
+        "slow": {
+          "voltage_logicC_sramC": [
+            1.08,
+            125,
+            125
+          ],
+          "unannotated_dummy_outputs": 3,
+          "unconstrained_tied_bist": 139,
+          "slew_slack_ns": 0.40778,
+          "cap_slack_fF": 50.04,
+          "pulse_slack_ns": 2.61579,
+          "setup_skew_including_uncertainty_ns": 0.288,
+          "hold": {
+            "slack_ns": 0.00329,
+            "start": "wdata[18]",
+            "end": "_463_/D",
+            "groups": {
+              "input_ff": {
+                "endpoints": 141,
+                "worst_ns": 0.003287
+              },
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 0.1498
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 0.6301
+              },
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 5.087
+              }
+            }
+          },
+          "setup": {
+            "slack_ns": 0.28471,
+            "start": "u_ram/A_DOUT[16]",
+            "end": "_388_/D",
+            "groups": {
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 0.2847
+              },
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 4.025
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 4.342
+              },
+              "input_ff": {
+                "endpoints": 141,
+                "worst_ns": 4.476
+              }
+            }
+          },
+          "zero_setup_slack_period_ns": 5.71529
+        },
+        "fast": {
+          "voltage_logicC_sramC": [
+            1.32,
+            -40,
+            -55
+          ],
+          "unannotated_dummy_outputs": 3,
+          "unconstrained_tied_bist": 139,
+          "slew_slack_ns": 0.30937,
+          "cap_slack_fF": 49.91,
+          "pulse_slack_ns": 2.88485,
+          "setup_skew_including_uncertainty_ns": 0.18689,
+          "hold": {
+            "slack_ns": 0.06426,
+            "start": "_574_/Q",
+            "end": "u_ram/A_WEN",
+            "groups": {
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 0.06426
+              },
+              "internal_ff": {
+                "endpoints": 2,
+                "worst_ns": 0.1389
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 0.2428
+              },
+              "input_ff": {
+                "endpoints": 139,
+                "worst_ns": 0.3061
+              },
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 1.844
+              }
+            }
+          },
+          "setup": {
+            "slack_ns": 3.82725,
+            "start": "u_ram/A_DOUT[16]",
+            "end": "_388_/D",
+            "groups": {
+              "sram_read": {
+                "endpoints": 64,
+                "worst_ns": 3.827
+              },
+              "sram_inputs": {
+                "endpoints": 139,
+                "worst_ns": 4.454
+              },
+              "input_ff": {
+                "endpoints": 141,
+                "worst_ns": 4.635
+              },
+              "outputs": {
+                "endpoints": 65,
+                "worst_ns": 4.872
+              }
+            }
+          },
+          "zero_setup_slack_period_ns": 2.17275
+        }
+      },
+      "sha256": {
+        "routed.v": "0f997b2ccb10b6b01ccc2380d242de19abd6c39f49c71a063609825d8e8ab872",
+        "routed.def": "0dad90deddeb226680f53b5d34d127182ffdf2db2ead904c74ebcbe09160f374",
+        "bank.spef": "1383c433ab427b6e6b408ce39f186aac9b56e751ca1d079481528494c4b1c51c"
+      },
+      "tt_profiles": {
+        "idle": {
+          "transitions": {
+            "A_CLK": 512,
+            "A_WEN": 0,
+            "A_REN": 0,
+            "A_MEN": 0,
+            "A_ADDR": 0,
+            "A_DIN": 0,
+            "A_DOUT": 0,
+            "A_BM": 0,
+            "rdata": 0
+          },
+          "sram_clk_pJ": 0.0,
+          "sram_inputs_pJ": 0.0,
+          "sram_output_wire_and_d_pJ": 0.0,
+          "ff_output_wire_and_port_pJ": 0.0,
+          "annotated_pins": 2360,
+          "opensta_raw_pJ": 14.975079,
+          "opensta_clock_group_pJ": 5.376702,
+          "opensta_macro_raw_internal_pJ": 0.0,
+          "macro_leakage_nW": 198.0155,
+          "adjusted_estimate_pJ": 14.975079,
+          "adjusted_mW": 2.495846,
+          "dc": {
+            "VDD": {
+              "source_xy_um": [
+                [
+                  2.72,
+                  2.6
+                ],
+                [
+                  2.72,
+                  193.96
+                ],
+                [
+                  806.0,
+                  2.6
+                ],
+                [
+                  806.0,
+                  193.96
+                ]
+              ],
+              "current_mA": 2.079888,
+              "macro_mA": {
+                "VDDARRAY!": 8.25e-05,
+                "VDD!": 8.25e-05
+              },
+              "worst_terminal_mV": 4.356,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    268.4,
+                    2.6
+                  ],
+                  [
+                    542.0,
+                    2.6
+                  ],
+                  [
+                    268.4,
+                    193.96
+                  ],
+                  [
+                    542.0,
+                    193.96
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    96.6
+                  ],
+                  [
+                    609.2,
+                    96.6
+                  ],
+                  [
+                    201.2,
+                    150.36
+                  ],
+                  [
+                    609.2,
+                    150.36
+                  ]
+                ],
+                "terminal_max_error_uV": 0.58833,
+                "max_kcl_error_A": 4.135677125990881e-14,
+                "raw_spice_loss_uW": 7.502819,
+                "source_mA": [
+                  0.9255143,
+                  0.1338068,
+                  0.886504,
+                  0.1340625
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": 0.2,
+                    "worst_mV": 4.37154,
+                    "loss_uW": 7.535321,
+                    "eight_ring_taps_worst_mV": 1.80613,
+                    "eight_taps_worst_mV": 4.27424,
+                    "eight_taps_loss_uW": 7.33309
+                  },
+                  {
+                    "non_array_share": 0.5,
+                    "worst_mV": 4.37154,
+                    "loss_uW": 7.535337,
+                    "eight_ring_taps_worst_mV": 1.80613,
+                    "eight_taps_worst_mV": 4.27424,
+                    "eight_taps_loss_uW": 7.333096
+                  },
+                  {
+                    "non_array_share": 0.8,
+                    "worst_mV": 4.37155,
+                    "loss_uW": 7.535352,
+                    "eight_ring_taps_worst_mV": 1.80613,
+                    "eight_taps_worst_mV": 4.27424,
+                    "eight_taps_loss_uW": 7.333102
+                  }
+                ]
+              },
+              "worst_grid_mV": 4.36
+            },
+            "VSS": {
+              "source_xy_um": [
+                [
+                  5.16,
+                  5.04
+                ],
+                [
+                  5.16,
+                  191.52
+                ],
+                [
+                  803.64,
+                  5.04
+                ],
+                [
+                  803.64,
+                  191.52
+                ]
+              ],
+              "current_mA": 2.079888,
+              "macro_mA": {
+                "VSS!": 0.000165
+              },
+              "worst_terminal_mV": 3.816,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    270.84,
+                    5.04
+                  ],
+                  [
+                    539.64,
+                    5.04
+                  ],
+                  [
+                    270.84,
+                    191.52
+                  ],
+                  [
+                    539.64,
+                    191.52
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    90.72
+                  ],
+                  [
+                    609.2,
+                    90.72
+                  ],
+                  [
+                    201.2,
+                    144.48
+                  ],
+                  [
+                    609.2,
+                    144.48
+                  ]
+                ],
+                "terminal_max_error_uV": 0.53305,
+                "max_kcl_error_A": 3.1533915895809266e-14,
+                "raw_spice_loss_uW": 6.619645,
+                "source_mA": [
+                  0.9395229,
+                  0.1476249,
+                  0.8427733,
+                  0.1499665
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": null,
+                    "worst_mV": 3.81597,
+                    "loss_uW": 6.620418,
+                    "eight_ring_taps_worst_mV": 1.72911,
+                    "eight_taps_worst_mV": 3.71173,
+                    "eight_taps_loss_uW": 6.403683
+                  }
+                ]
+              },
+              "worst_grid_mV": 3.82
+            }
+          }
+        },
+        "read": {
+          "transitions": {
+            "A_CLK": 512,
+            "A_WEN": 0,
+            "A_REN": 0,
+            "A_MEN": 0,
+            "A_ADDR": 510,
+            "A_DIN": 0,
+            "A_DOUT": 8226,
+            "A_BM": 0,
+            "rdata": 8226
+          },
+          "sram_clk_pJ": 49.634,
+          "sram_inputs_pJ": 0.0118535,
+          "sram_output_wire_and_d_pJ": 0.2061278,
+          "ff_output_wire_and_port_pJ": 0.2517085,
+          "annotated_pins": 2360,
+          "opensta_raw_pJ": 64.605832,
+          "opensta_clock_group_pJ": 5.376702,
+          "opensta_macro_raw_internal_pJ": 49.64585,
+          "macro_leakage_nW": 198.0155,
+          "adjusted_estimate_pJ": 65.063669,
+          "adjusted_mW": 10.843945,
+          "dc": {
+            "VDD": {
+              "source_xy_um": [
+                [
+                  2.72,
+                  2.6
+                ],
+                [
+                  2.72,
+                  193.96
+                ],
+                [
+                  806.0,
+                  2.6
+                ],
+                [
+                  806.0,
+                  193.96
+                ]
+              ],
+              "current_mA": 9.036578,
+              "macro_mA": {
+                "VDDARRAY!": 3.462,
+                "VDD!": 3.462
+              },
+              "worst_terminal_mV": 11.492,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    268.4,
+                    2.6
+                  ],
+                  [
+                    542.0,
+                    2.6
+                  ],
+                  [
+                    268.4,
+                    193.96
+                  ],
+                  [
+                    542.0,
+                    193.96
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    96.6
+                  ],
+                  [
+                    609.2,
+                    96.6
+                  ],
+                  [
+                    201.2,
+                    150.36
+                  ],
+                  [
+                    609.2,
+                    150.36
+                  ]
+                ],
+                "terminal_max_error_uV": 0.55031,
+                "max_kcl_error_A": 5.197300922965553e-13,
+                "raw_spice_loss_uW": 91.00807,
+                "source_mA": [
+                  2.5249154,
+                  2.017779,
+                  2.466451,
+                  2.0274327
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": 0.2,
+                    "worst_mV": 18.73034,
+                    "loss_uW": 123.744229,
+                    "eight_ring_taps_worst_mV": 18.05698,
+                    "eight_taps_worst_mV": 4.62019,
+                    "eight_taps_loss_uW": 20.677087
+                  },
+                  {
+                    "non_array_share": 0.5,
+                    "worst_mV": 18.63675,
+                    "loss_uW": 122.429124,
+                    "eight_ring_taps_worst_mV": 17.88887,
+                    "eight_taps_worst_mV": 4.68089,
+                    "eight_taps_loss_uW": 19.726282
+                  },
+                  {
+                    "non_array_share": 0.8,
+                    "worst_mV": 20.30186,
+                    "loss_uW": 133.1099,
+                    "eight_ring_taps_worst_mV": 19.5082,
+                    "eight_taps_worst_mV": 4.74159,
+                    "eight_taps_loss_uW": 22.449185
+                  }
+                ]
+              },
+              "worst_grid_mV": 11.5
+            },
+            "VSS": {
+              "source_xy_um": [
+                [
+                  5.16,
+                  5.04
+                ],
+                [
+                  5.16,
+                  191.52
+                ],
+                [
+                  803.64,
+                  5.04
+                ],
+                [
+                  803.64,
+                  191.52
+                ]
+              ],
+              "current_mA": 9.036578,
+              "macro_mA": {
+                "VSS!": 6.924
+              },
+              "worst_terminal_mV": 12.198,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    270.84,
+                    5.04
+                  ],
+                  [
+                    539.64,
+                    5.04
+                  ],
+                  [
+                    270.84,
+                    191.52
+                  ],
+                  [
+                    539.64,
+                    191.52
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    90.72
+                  ],
+                  [
+                    609.2,
+                    90.72
+                  ],
+                  [
+                    201.2,
+                    144.48
+                  ],
+                  [
+                    609.2,
+                    144.48
+                  ]
+                ],
+                "terminal_max_error_uV": 0.53069,
+                "max_kcl_error_A": 5.88265547385447e-13,
+                "raw_spice_loss_uW": 96.895541,
+                "source_mA": [
+                  2.6721453,
+                  1.9827308,
+                  2.3919004,
+                  1.9898015
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": null,
+                    "worst_mV": 21.21775,
+                    "loss_uW": 135.888241,
+                    "eight_ring_taps_worst_mV": 20.36075,
+                    "eight_taps_worst_mV": 4.12351,
+                    "eight_taps_loss_uW": 21.016956
+                  }
+                ]
+              },
+              "worst_grid_mV": 12.2
+            }
+          }
+        },
+        "write": {
+          "transitions": {
+            "A_CLK": 512,
+            "A_WEN": 0,
+            "A_REN": 0,
+            "A_MEN": 0,
+            "A_ADDR": 510,
+            "A_DIN": 8122,
+            "A_DOUT": 0,
+            "A_BM": 0,
+            "rdata": 0
+          },
+          "sram_clk_pJ": 63.4365,
+          "sram_inputs_pJ": 5.300141,
+          "sram_output_wire_and_d_pJ": 0.0,
+          "ff_output_wire_and_port_pJ": 0.0,
+          "annotated_pins": 2360,
+          "opensta_raw_pJ": 83.944307,
+          "opensta_clock_group_pJ": 5.376702,
+          "opensta_macro_raw_internal_pJ": 67.135289,
+          "macro_leakage_nW": 198.0155,
+          "adjusted_estimate_pJ": 85.545657,
+          "adjusted_mW": 14.257609,
+          "dc": {
+            "VDD": {
+              "source_xy_um": [
+                [
+                  2.72,
+                  2.6
+                ],
+                [
+                  2.72,
+                  193.96
+                ],
+                [
+                  806.0,
+                  2.6
+                ],
+                [
+                  806.0,
+                  193.96
+                ]
+              ],
+              "current_mA": 11.880437,
+              "macro_mA": {
+                "VDDARRAY!": 4.773,
+                "VDD!": 4.773
+              },
+              "worst_terminal_mV": 15.636,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    268.4,
+                    2.6
+                  ],
+                  [
+                    542.0,
+                    2.6
+                  ],
+                  [
+                    268.4,
+                    193.96
+                  ],
+                  [
+                    542.0,
+                    193.96
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    96.6
+                  ],
+                  [
+                    609.2,
+                    96.6
+                  ],
+                  [
+                    201.2,
+                    150.36
+                  ],
+                  [
+                    609.2,
+                    150.36
+                  ]
+                ],
+                "terminal_max_error_uV": 1.51032,
+                "max_kcl_error_A": 9.750819943143973e-13,
+                "raw_spice_loss_uW": 163.857736,
+                "source_mA": [
+                  3.222587,
+                  2.7450713,
+                  3.1544469,
+                  2.7583321
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": 0.2,
+                    "worst_mV": 25.63325,
+                    "loss_uW": 226.279228,
+                    "eight_ring_taps_worst_mV": 24.81999,
+                    "eight_taps_worst_mV": 5.14119,
+                    "eight_taps_loss_uW": 33.63135
+                  },
+                  {
+                    "non_array_share": 0.5,
+                    "worst_mV": 25.48882,
+                    "loss_uW": 223.531546,
+                    "eight_ring_taps_worst_mV": 24.58222,
+                    "eight_taps_worst_mV": 5.22488,
+                    "eight_taps_loss_uW": 31.728377
+                  },
+                  {
+                    "non_array_share": 0.8,
+                    "worst_mV": 27.777,
+                    "loss_uW": 243.585231,
+                    "eight_ring_taps_worst_mV": 26.81167,
+                    "eight_taps_worst_mV": 5.30856,
+                    "eight_taps_loss_uW": 36.808263
+                  }
+                ]
+              },
+              "worst_grid_mV": 15.6
+            },
+            "VSS": {
+              "source_xy_um": [
+                [
+                  5.16,
+                  5.04
+                ],
+                [
+                  5.16,
+                  191.52
+                ],
+                [
+                  803.64,
+                  5.04
+                ],
+                [
+                  803.64,
+                  191.52
+                ]
+              ],
+              "current_mA": 11.881437,
+              "macro_mA": {
+                "VSS!": 9.547
+              },
+              "worst_terminal_mV": 16.601,
+              "solver": {
+                "extra_ring_taps_xy_um": [
+                  [
+                    270.84,
+                    5.04
+                  ],
+                  [
+                    539.64,
+                    5.04
+                  ],
+                  [
+                    270.84,
+                    191.52
+                  ],
+                  [
+                    539.64,
+                    191.52
+                  ]
+                ],
+                "extra_taps_xy_um": [
+                  [
+                    201.2,
+                    90.72
+                  ],
+                  [
+                    609.2,
+                    90.72
+                  ],
+                  [
+                    201.2,
+                    144.48
+                  ],
+                  [
+                    609.2,
+                    144.48
+                  ]
+                ],
+                "terminal_max_error_uV": 0.55257,
+                "max_kcl_error_A": 6.204203817361531e-13,
+                "raw_spice_loss_uW": 175.33455,
+                "source_mA": [
+                  3.4219572,
+                  2.6934372,
+                  3.0634608,
+                  2.702582
+                ],
+                "separated_stripes": [
+                  {
+                    "non_array_share": null,
+                    "worst_mV": 29.03731,
+                    "loss_uW": 249.473388,
+                    "eight_ring_taps_worst_mV": 27.9854,
+                    "eight_taps_worst_mV": 4.61846,
+                    "eight_taps_loss_uW": 34.829456
+                  }
+                ]
+              },
+              "worst_grid_mV": 16.6
+            }
+          }
+        }
+      }
+    }
+  ]
+}

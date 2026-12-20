@@ -1,0 +1,599 @@
+{
+  "hz": 250000000,
+  "rtl": {
+    "cases": [
+      {
+        "accepted": 4096,
+        "cycles": 16385,
+        "delivered": 131072,
+        "checked": 131072,
+        "stalled_cycles": 0
+      },
+      {
+        "accepted": 4096,
+        "cycles": 25653,
+        "delivered": 131072,
+        "checked": 131072,
+        "stalled_cycles": 9155
+      },
+      {
+        "accepted": 4096,
+        "cycles": 11143,
+        "delivered": 24576,
+        "checked": 24576,
+        "stalled_cycles": 2261
+      }
+    ],
+    "generic_logic_cells": 532,
+    "source_sha256": {
+      "rtl/ick_weight_multicast.sv": "ca090a0fc21372dceaf9997e3d3eb26ed24f78bc82474761f025ee822810cde6",
+      "rtl/ick_weight_store.sv": "01ee340cedb083764f4f51571cc389a95c5c262252b6d2a07f1f3e6db318c5d8",
+      "tests/multicast_tb.sv": "25cbde79e6132aa66dd1f69647a8e51e03c3b2f99925d80a8becabc8b9aadc4e",
+      "tools/array_multicast.py": "09286b9ceda1616f01344606ba1400d33b9433071d344a2d6508b202d0dc48e3"
+    }
+  },
+  "ideal_source_comparison": {
+    "original_W_B": 21747884032,
+    "replayed_W_B": 5794324480,
+    "saved_W_fraction": 0.7335683567433877,
+    "original_modeled_ms": 883.80064
+  },
+  "assumptions": {
+    "w_ports": 8,
+    "w_destinations_per_port": 32,
+    "w_receivers_per_cycle_per_port": 8,
+    "w_first_record_cycles": 4,
+    "w_record_buffers_B": 1568,
+    "w_line_staging_B": 1408,
+    "a_ports": 4,
+    "a_fanout": 8,
+    "a_record_buffers_B": 8448,
+    "body_prefetch_slack": 99,
+    "independent_sources": true,
+    "phase_barriers": true
+  },
+  "default": {
+    "rows": 8,
+    "clusters": 256,
+    "rounds": 14435,
+    "weight_source_B": 5794324480,
+    "weight_link_B": 6149079040,
+    "peak_lines_per_stripe": 13,
+    "weight_fill_B": 170647773184,
+    "activation_source_B": 934315008,
+    "output_B_per_cycle": 256,
+    "output_buffer_B": 524288,
+    "body_transfer_cycles": 16385,
+    "projection_and_drain_cycles": 227326782,
+    "kv_lookup_cycles": 104497,
+    "serial_merge_cycles": 37748736,
+    "modeled_ms": 909.725116,
+    "modeled_with_serial_merge_ms": 1060.72006,
+    "stages": [
+      {
+        "op": "q",
+        "part": 0,
+        "rounds": 48,
+        "cycles": 809909,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "o",
+        "part": 0,
+        "rounds": 32,
+        "cycles": 546085,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "gate",
+        "part": 0,
+        "rounds": 192,
+        "cycles": 3184325,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "down",
+        "part": 0,
+        "rounds": 32,
+        "cycles": 546085,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "down",
+        "part": 1,
+        "rounds": 32,
+        "cycles": 546085,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "down",
+        "part": 2,
+        "rounds": 32,
+        "cycles": 546085,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "lm_head",
+        "part": 0,
+        "rounds": 1187,
+        "cycles": 4898118,
+        "repeats": 1,
+        "w_dma_per_round": 4101,
+        "a_dma_per_phase": 264,
+        "command": 4123
+      }
+    ]
+  },
+  "smaller": [
+    {
+      "rows": 2,
+      "clusters": 64,
+      "rounds": 57740,
+      "weight_source_B": 5794324480,
+      "weight_link_B": 7568097280,
+      "peak_lines_per_stripe": 4,
+      "weight_fill_B": 170647773184,
+      "activation_source_B": 934315008,
+      "output_B_per_cycle": 256,
+      "output_buffer_B": 131072,
+      "body_transfer_cycles": 16385,
+      "projection_and_drain_cycles": 897015813,
+      "kv_lookup_cycles": 104497,
+      "serial_merge_cycles": 37748736,
+      "modeled_ms": 3588.48124,
+      "modeled_with_serial_merge_ms": 3739.476184,
+      "stages": [
+        {
+          "op": "q",
+          "part": 0,
+          "rounds": 192,
+          "cycles": 3182789,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "o",
+          "part": 0,
+          "rounds": 128,
+          "cycles": 2127493,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "gate",
+          "part": 0,
+          "rounds": 768,
+          "cycles": 12680453,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "down",
+          "part": 0,
+          "rounds": 128,
+          "cycles": 2127493,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "down",
+          "part": 1,
+          "rounds": 128,
+          "cycles": 2127493,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "down",
+          "part": 2,
+          "rounds": 128,
+          "cycles": 2127493,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "lm_head",
+          "part": 0,
+          "rounds": 4748,
+          "cycles": 19580109,
+          "repeats": 1,
+          "w_dma_per_round": 4101,
+          "a_dma_per_phase": 264,
+          "command": 4123
+        }
+      ]
+    },
+    {
+      "rows": 4,
+      "clusters": 128,
+      "rounds": 28870,
+      "weight_source_B": 5794324480,
+      "weight_link_B": 6622085120,
+      "peak_lines_per_stripe": 7,
+      "weight_fill_B": 170647773184,
+      "activation_source_B": 934315008,
+      "output_B_per_cycle": 256,
+      "output_buffer_B": 262144,
+      "body_transfer_cycles": 16385,
+      "projection_and_drain_cycles": 450445863,
+      "kv_lookup_cycles": 104497,
+      "serial_merge_cycles": 37748736,
+      "modeled_ms": 1802.20144,
+      "modeled_with_serial_merge_ms": 1953.196384,
+      "stages": [
+        {
+          "op": "q",
+          "part": 0,
+          "rounds": 96,
+          "cycles": 1600357,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "o",
+          "part": 0,
+          "rounds": 64,
+          "cycles": 1072709,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "gate",
+          "part": 0,
+          "rounds": 384,
+          "cycles": 6349189,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "down",
+          "part": 0,
+          "rounds": 64,
+          "cycles": 1072709,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "down",
+          "part": 1,
+          "rounds": 64,
+          "cycles": 1072709,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "down",
+          "part": 2,
+          "rounds": 64,
+          "cycles": 1072709,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "lm_head",
+          "part": 0,
+          "rounds": 2374,
+          "cycles": 9792111,
+          "repeats": 1,
+          "w_dma_per_round": 4101,
+          "a_dma_per_phase": 264,
+          "command": 4123
+        }
+      ]
+    },
+    {
+      "rows": 6,
+      "clusters": 192,
+      "rounds": 19295,
+      "weight_source_B": 5794324480,
+      "weight_link_B": 6385598464,
+      "peak_lines_per_stripe": 11,
+      "weight_fill_B": 170647773184,
+      "activation_source_B": 934315008,
+      "output_B_per_cycle": 256,
+      "output_buffer_B": 393216,
+      "body_transfer_cycles": 16385,
+      "projection_and_drain_cycles": 302382058,
+      "kv_lookup_cycles": 104497,
+      "serial_merge_cycles": 37748736,
+      "modeled_ms": 1209.94622,
+      "modeled_with_serial_merge_ms": 1360.941164,
+      "stages": [
+        {
+          "op": "q",
+          "part": 0,
+          "rounds": 64,
+          "cycles": 1073221,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "o",
+          "part": 0,
+          "rounds": 43,
+          "cycles": 726440,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "gate",
+          "part": 0,
+          "rounds": 256,
+          "cycles": 4239109,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "down",
+          "part": 0,
+          "rounds": 43,
+          "cycles": 726440,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "down",
+          "part": 1,
+          "rounds": 43,
+          "cycles": 726440,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "down",
+          "part": 2,
+          "rounds": 43,
+          "cycles": 726440,
+          "repeats": 36,
+          "w_dma_per_round": 16389,
+          "a_dma_per_phase": 8200,
+          "command": 16489
+        },
+        {
+          "op": "lm_head",
+          "part": 0,
+          "rounds": 1583,
+          "cycles": 6530818,
+          "repeats": 1,
+          "w_dma_per_round": 4101,
+          "a_dma_per_phase": 264,
+          "command": 4123
+        }
+      ]
+    }
+  ],
+  "stressed_transfer": {
+    "rows": 8,
+    "clusters": 256,
+    "rounds": 14435,
+    "weight_source_B": 5794324480,
+    "weight_link_B": 6149079040,
+    "peak_lines_per_stripe": 13,
+    "weight_fill_B": 170647773184,
+    "activation_source_B": 934315008,
+    "output_B_per_cycle": 256,
+    "output_buffer_B": 524288,
+    "body_transfer_cycles": 25653,
+    "projection_and_drain_cycles": 348819078,
+    "kv_lookup_cycles": 104497,
+    "serial_merge_cycles": 37748736,
+    "modeled_ms": 1395.6943,
+    "modeled_with_serial_merge_ms": 1546.689244,
+    "stages": [
+      {
+        "op": "q",
+        "part": 0,
+        "rounds": 48,
+        "cycles": 1250120,
+        "repeats": 36,
+        "w_dma_per_round": 25657,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "o",
+        "part": 0,
+        "rounds": 32,
+        "cycles": 839592,
+        "repeats": 36,
+        "w_dma_per_round": 25657,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "gate",
+        "part": 0,
+        "rounds": 192,
+        "cycles": 4944872,
+        "repeats": 36,
+        "w_dma_per_round": 25657,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "down",
+        "part": 0,
+        "rounds": 32,
+        "cycles": 839592,
+        "repeats": 36,
+        "w_dma_per_round": 25657,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "down",
+        "part": 1,
+        "rounds": 32,
+        "cycles": 839592,
+        "repeats": 36,
+        "w_dma_per_round": 25657,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "down",
+        "part": 2,
+        "rounds": 32,
+        "cycles": 839592,
+        "repeats": 36,
+        "w_dma_per_round": 25657,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "lm_head",
+        "part": 0,
+        "rounds": 1187,
+        "cycles": 4898118,
+        "repeats": 1,
+        "w_dma_per_round": 4101,
+        "a_dma_per_phase": 264,
+        "command": 4123
+      }
+    ]
+  },
+  "narrow_drain": {
+    "rows": 8,
+    "clusters": 256,
+    "rounds": 14435,
+    "weight_source_B": 5794324480,
+    "weight_link_B": 6149079040,
+    "peak_lines_per_stripe": 13,
+    "weight_fill_B": 170647773184,
+    "activation_source_B": 934315008,
+    "output_B_per_cycle": 16,
+    "output_buffer_B": 524288,
+    "body_transfer_cycles": 16385,
+    "projection_and_drain_cycles": 607472694,
+    "kv_lookup_cycles": 104497,
+    "serial_merge_cycles": 37748736,
+    "modeled_ms": 2430.308764,
+    "modeled_with_serial_merge_ms": 2581.303708,
+    "stages": [
+      {
+        "op": "q",
+        "part": 0,
+        "rounds": 48,
+        "cycles": 2187696,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "o",
+        "part": 0,
+        "rounds": 32,
+        "cycles": 1465296,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "gate",
+        "part": 0,
+        "rounds": 192,
+        "cycles": 8689296,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "down",
+        "part": 0,
+        "rounds": 32,
+        "cycles": 1465296,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "down",
+        "part": 1,
+        "rounds": 32,
+        "cycles": 1465296,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "down",
+        "part": 2,
+        "rounds": 32,
+        "cycles": 1465296,
+        "repeats": 36,
+        "w_dma_per_round": 16389,
+        "a_dma_per_phase": 8200,
+        "command": 16489
+      },
+      {
+        "op": "lm_head",
+        "part": 0,
+        "rounds": 1187,
+        "cycles": 4898358,
+        "repeats": 1,
+        "w_dma_per_round": 4101,
+        "a_dma_per_phase": 264,
+        "command": 4123
+      }
+    ]
+  },
+  "includes_attention_math": false,
+  "full_array_simulated": false
+}

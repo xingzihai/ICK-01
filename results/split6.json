@@ -1,0 +1,19 @@
+{
+  "wbits": 6,
+  "kv_bus_bits": 96,
+  "kv_gib": 6,
+  "kv_fits": true,
+  "stage_mib": 8,
+  "kv_bandwidth_gbs": 71.67719999999998,
+  "target_per_user_tps": 25,
+  "weight_only_lower_bound_gbs": 148.5727442051282,
+  "min_serial_weight_gbs": 265,
+  "min_staged_weight_gbs": 223,
+  "trial_weight_gbs": 250.0,
+  "trial_prefetched_MB": 294.1952,
+  "trial_per_user_tps": 26.886651127216496,
+  "trial_total_tps": 107.54660450886598,
+  "meets_target": true,
+  "net_extra_cost_cap_vs_192_usd": 60,
+  "weight_read_w_per_pj_bit": 1.246322544622415
+}

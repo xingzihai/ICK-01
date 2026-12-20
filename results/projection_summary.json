@@ -1,0 +1,39 @@
+{
+  "version": "0.4",
+  "scope": "prelayout W6A8 projection block",
+  "status": "block regression passed",
+  "production_qualified": false,
+  "rtl_sha256": "900e37b552ec3e6e1905e46ce41711ec90fdb55f7915caed7852f3c8d4925c7d",
+  "netlist_sha256": "682c1586b9b058c5b75a09fcbf0e6b8e123d3b6a860ed3d45542e9ea865751cd",
+  "scalar_checks": {
+    "fadd": 285872,
+    "fmul": 368932,
+    "dot_scale": 63606
+  },
+  "fp32_per_rtl_simulator": 2048,
+  "gate_fp32": 256,
+  "controller_proof": "safety only, abstract datapath",
+  "fault_and_reset_cases": 64,
+  "period_ns": 4.0,
+  "setup_ns": 0.78928,
+  "hold_ns": 0.02506,
+  "one_ns_setup_ns": -2.21072,
+  "evidence_sha256": {
+    "projection_mapped.json": "f248e225269915bf38aedf0ce14a4b1a62590f6a54e3d4d6b35b5c526c0f6b50",
+    "projection_fixtures.json": "6392089d03485137e14ebe7b41e992c3a162d4aac4c01afe3e77347f996bdb3f",
+    "projection_synthetic_iverilog.json": "e5bdc380b34dcbab0471e222f1dadaa5614b835a97b8a6f57c9d1295306091b5",
+    "projection_synthetic_verilator.json": "6d633bba5497e8a9eda0a9bf373aba170a57e7143a982c5cb874e811dbdb5e95",
+    "projection_synthetic_gate.json": "13a34c415d394cee4be7dd658c7e4c213c51d384c0647bd5b3abfa598d329e79",
+    "projection_real_iverilog.json": "47ab29152c67e8fa2e4d3efda63c0f99225df95bdddcf8b145f5d4000b804347",
+    "projection_real_verilator.json": "96d1ab5939e7722450f4519e34274bef0d3a907cefd61d63ea1723360e3de469",
+    "projection_real_gate.json": "b300c2b633fdb3dda637c02877a2fd5c2d498b5db2dabddf89fb62acb9116a11",
+    "projection_activity.json": "1db4b7bcfd82a8ef68467f991f3f7fa8d9d411126f9bb3e7063e0262669d68e5",
+    "projection_timing.json": "a708e9982477ecd2cbf6487f7efe965c0d8a3b7c2ff0a9d25180982e593150cb",
+    "projection_faults.json": "48a9475d20806448e90d0bb24c3f2c57217407dc0d5742939dbe2a9b1e8a56ff",
+    "projection_formal.json": "a91ed6ad64b657573840b530720b410bbcf25dd64499a5a662c4e0cd9646ad40",
+    "fadd.json": "04e703b9e4a766bc971503e7b69bcd6634568cec54c66c72b78fe2c6e2abe07e",
+    "fmul.json": "ea4bd8687748a58111068191169e25a29f58eaae6e779306293cb7b39f87c642",
+    "dot_scale.json": "428a396cfa65bd69ba8f3d620150d9f25f4d834b7ecdf1bde18785843e442130",
+    "projection_budget.json": "d68a8f6c6b6b8eb069b80c87281c20e9398818a925200b7b36fa117ed7e2e482"
+  }
+}

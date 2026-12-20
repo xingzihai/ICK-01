@@ -1,0 +1,1410 @@
+{
+  "source_sha256": {
+    "tools/pipe_flow.py": "ad991e66ada1fa64f6db2026e22773225568808518210b9f73edda07b6468144",
+    "configs/sg13g2.json": "7557b39f8db7b1f4b2688b7b453ef81b9d8d3288e7f4c9bac54aca94086ecff7",
+    "results/pipe_map.json": "2161da305dcbef4a9220ef720a1c5e8a2d821c30737ccc1d51925a6ac7aeb352",
+    "tools/silicon_links.py": "67dd36a7ac5a9c511ac4ec562bc5ff3edd05e4a620682e967a17da8b005bf362",
+    "tools/silicon_flow.py": "f4bf76e7b4a1141ed0f3d2a4ef96928398659ab837171019d9fff5925a670623",
+    "tools/pipe_map.py": "ccc9bf12021e7d149153a2ed805e70cfe61700393713a2195373e27b5e83e149",
+    "tools/pipe_abstract.py": "0d7664f5e550b238ebfb6afffbbd1426d963bae802069101e8c8bfe46ec3047d",
+    "tools/silicon_map.py": "56ec220e71f0ba33586ad47ce3a973794f0d4e8fe8497198feb71064e2b482ef",
+    "tools/array_map.py": "51849d208c9a27979389b46c05212aab1de5fe04d8c24ab11ec704b2c3498f9d",
+    "constraints/pipe_common.tcl": "48786fbc9d02c47030ec3d2c2580acd30d4d8ba26824bf477e7015d504721ab7",
+    "constraints/pipe_floor.tcl": "dc2b45d0f83c6a215c79562b8ea3cfdff08bdcf3afdc8c527d4cba2bda38cb4e",
+    "constraints/pipe_pe.tcl": "08a40077201e47aab9775df8f748f7a15561fbed7155cab0edb2e7d2e63ad60b",
+    "constraints/pipe_place.tcl": "e2f3f2b8386df86367c509d0c25716530c3c055f6d0ee8ab77af7e9be626eb6c",
+    "constraints/pipe_route.tcl": "e584c47e49a8bf0892ee6c83a0cb512b940bd343b5cbf933be64ae4a736fc8bd",
+    "constraints/pipe_pins.tcl": "a92fd0861f5ad859c513e8a9c371c3cdab9d701a992bb1d32955b1679e1a4311",
+    "constraints/pipe_top_pins.tcl": "c6134cf753234c0bf615bc7af182b9786fecc51e1951484cbda6fc8ebba804c8",
+    "constraints/pipe_eco.tcl": "ffe77766537ca62fc4d70510ef071b8b9fd437da2f1609704e7a687d31ea21a4",
+    "constraints/pipe_pg.tcl": "fc83defb1512fe4b778c93b0fc93b53571374430a5234f01df6f90970a9d7ad4",
+    "constraints/pipe_paths.tcl": "9fbc159c756872a14d29cd41dbd74c04727df622e288c023e4ca2110848fb0fd",
+    "constraints/pipe_pvt.tcl": "7ec5efe164e58541bf1502c938557420c30c1de20d79753aa6d60b5fed8b8c11",
+    "constraints/pipe_refine.tcl": "36af8559ded99e7588b2f73696d5a0b39e342542df7a3397f03dbf44d3703e53",
+    "constraints/silicon_empty.tcl": "1f00ca130b00f4b73ee8315355368e4d3fe5f64f7d0679b7330986e3f1ef5f6d",
+    "constraints/silicon_detail.tcl": "84bac208ab75683b43a9c07db6c492557d9db0c7e371cf1dfcf9d4b810efa615"
+  },
+  "outputs": {
+    "pe/map.ys": "5b53bc8f6ba6daa76a1d1c26e8b616ed776d7ea588d44c885863c09fc190bd33",
+    "pe/abc.constr": "3669b3dc7a282112d9553367efea241c4572a36226faa81570cc394fb8dc13ef",
+    "pe/map.abc": "6e6ce36ec84e0f3617c282e42173c3da44c1001ec6933aa694fe12814152d644",
+    "pe/mapped.json": "0eb79b246d48d42310362a012379ba267789fd21fa1da0ac912f53f4cb5cae22",
+    "pe/netlist.v": "6dc2b34c1f4af4fcc688e8d6eb7990fa418f4aa3960951aed694dd6360bf45ff",
+    "pe/placed.def": "cee6dd28ca857436c38756b7cae92b25173a4f71e64b480448a1e1e9463b8018",
+    "pe/floor.def": "c6f98914abc0426de40bfd76d226e1eea234708bbc01f0ba320e8ca3b196dac1",
+    "pe/global.def": "e941f2aa7dd7fa6347607c3defa49073830e1517cf05e2d76fd00cefaa93dc97",
+    "pe/pe.guide": "3fd719f4a1e383fbefd97b9c9781a38fec57d3f1bf214b0c46d611fe745e42eb",
+    "pe/VDD.log": "b4e10eed0f5783ec4a7c251e4574d3ecde5d84b2d4a0a86fdca9cc627fd846ed",
+    "pe/VSS.log": "f33e7022f23dac2182cb5a577b6e7344e8462ec9edf5d3fd9f424eda95adaf00",
+    "pe/global_typ.log": "6197b216432f69ce00a05ed9199d5ef033e4a2a009149eeb3c4e9c053269e65c",
+    "pe/global_slow.log": "c5d70082238cac508007d91e91a0297426ed0ae543474f4af990d470bd97006d",
+    "pe/global_fast.log": "160806720222a6381e48cdb2414f7366210449c2bbab76cd1a8434eda95dc40f",
+    "pe/abstract.lef": "86b6e3c0bbfd9c514606a90fd6a078c7d2d02a5a6091e9d425816266272c59d7",
+    "pe/pe_typ.lib": "19184def0a1f7b2d4d6d7322e5b7a039ba9d892dd0b1f2e37780be7cc1e7c779",
+    "pe/pe_slow.lib": "14160e0c71fc1c321ae4ce3dfa50d5119a7ac5b933c0d209a04d03dfb3723063",
+    "pe/pe_fast.lib": "7e65adb8350ea8419d9be8331bc2e09d850ce5ac708b38f787f2b459965bece4",
+    "lane/map.ys": "4aa9e4dddf33284f6564a3bc8efd3272016066cf3ea0203cbb121ca8e2af98ec",
+    "lane/abc.constr": "3669b3dc7a282112d9553367efea241c4572a36226faa81570cc394fb8dc13ef",
+    "lane/map.abc": "6e6ce36ec84e0f3617c282e42173c3da44c1001ec6933aa694fe12814152d644",
+    "lane/mapped.json": "349cbe43dfeb915e22159e0be5cd9600fcf364992a64e6b9567fff5c6914bce2",
+    "lane/netlist.v": "2e3df731a347842c935ad77774431142b47548f59e496da16d11e8d808bdf627",
+    "lane/placed.def": "d3d61f6cb0992bdeedad8a4ec8b5c85b2f7e67abf69a1f6b76c4a89967c25952",
+    "lane/floor.def": "555ba7ff13c1ca9a4fd06a691e07ca789289ddce80790bef9836b4b983654892",
+    "lane/global.def": "f3574fe57b205c4c45a84f4648096ea17869fe8f61671829a6af2e8f794ce5b2",
+    "lane/lane.guide": "c7ac3831978731f1d5d91f7627df340269ccd5ffed0932d587d233434f437a72",
+    "lane/VDD.log": "b4e10eed0f5783ec4a7c251e4574d3ecde5d84b2d4a0a86fdca9cc627fd846ed",
+    "lane/VSS.log": "f33e7022f23dac2182cb5a577b6e7344e8462ec9edf5d3fd9f424eda95adaf00",
+    "lane/global_typ.log": "88874c812b7a4797f9ee749fd26f55635b6be0aa6c34e304ebf46ef8cc866648",
+    "lane/global_slow.log": "f7c4e13d9149a6059c7c920e6454747a95f0c96528e171b1df3fbd4d5ac7e63f",
+    "lane/global_fast.log": "5c6adaaeee5aa08ba32d83fcabf93c027d529b67e341b75da963c53602486d1d",
+    "lane/abstract.lef": "2592b6d013f58d568956ccbb2d583d4cb01c0f68bf5df5ee68e60214abe97d87",
+    "lane/lane_typ.lib": "3463ab2aa1dc5bf4f3e1e5562f2d40064bf44d845ef99a3fb5d09e581c68de95",
+    "lane/lane_slow.lib": "f3aa0513f556fab5a381a77f981a95c2ba6986172c5b44d98872c35e69b6c3ac",
+    "lane/lane_fast.lib": "f019884ccd65c13b4cee6b07cd878603604132ab7b2ada1f5fcdc9c9ae2d3d31",
+    "lane/placed.v": "078bab003e88aab3491a6d552fd5484f547f6a67da9b916dd04a21ceb54aba8d",
+    "lane/partition.lef": "f4c270fe67218c90212a33d2d89026aa4f890505625e3a7ee8d253f6d44de6b8",
+    "lane/floor.log": "e43aad39549efbaf100dc8ef188ac2f30cf8ecb30c0232068de54c803a962129",
+    "lane/place.log": "f91fc681cd161b3e43d1d4065133d5d89a09f72cb207017469e41c162313ab70",
+    "lane/route.log": "654b098772bff10185a2dc7ccbfcee22f8938deafcf513d42d125ab0da6fbf4a",
+    "lane/overflow.rpt": "475edb4dba921922679b5a9e0e6e6c65374ab755b0e6e99125043555150cc64f",
+    "lane/paths_typ.log": "a7d6a112222c68d1dfe799d85f67237aa0fced2a7ae70ebb20a3aa4e9ddf1e5d",
+    "lane/paths_slow.log": "36bf342735adfd876009418081a0aa1f771bb43ad21a23245a0543d9033c4624",
+    "lane/paths_fast.log": "daff0526625e10baaae4b64e3c6c8a0e84eeb6c0a672342622f1d313cd8fb00e",
+    "lane/eco.log": "f838824d7f18c0073a34d3e2fdd7e73a4a480f78e0707a58d433d137219c49de",
+    "lane/io.sv": "d72f1255fe5a792efc0cbe3371f13a1a0bd8404a84b26fba88e8cfb951480b6d",
+    "lane/cells.v": "53c74e633980b44a60ffc5e9b5d1e7afcfc0deb2f3366cdca97d8ffb76786ea5",
+    "lane/initial_route.log": "97d521a77634c0f5c8d1bb693233dba95a0b9a7dc22e94efa9bb1f417527cf98",
+    "lane/initial_global.def": "f3574fe57b205c4c45a84f4648096ea17869fe8f61671829a6af2e8f794ce5b2",
+    "lane/initial_abstract.lef": "2592b6d013f58d568956ccbb2d583d4cb01c0f68bf5df5ee68e60214abe97d87",
+    "lane/initial_lane_typ.lib": "cb2013c345e9809cee9fb20eb76b2695c761a8ca40050ef90c8ff22601394cca",
+    "lane/initial_lane.guide": "08bade74888ef0960ede60d8f8d86a80267c75ecdaf3e14179b2c6467b7c7b5d",
+    "lane/initial_overflow.rpt": "ffff002430bb2e8a471429d08bc207c7f28b26379b1bf4375b419a8f1dbebdd8",
+    "fabric/map.ys": "f6e6be241c161c7ffed1a0da623170d54da9a5a0a64d7a37aa131f7b406ea4d7",
+    "fabric/abc.constr": "3669b3dc7a282112d9553367efea241c4572a36226faa81570cc394fb8dc13ef",
+    "fabric/map.abc": "6e6ce36ec84e0f3617c282e42173c3da44c1001ec6933aa694fe12814152d644",
+    "fabric/mapped.json": "f51340b3d39e82f556cac7778746cc14d2a6126f85c05070ced070299e1c86f6",
+    "fabric/netlist.v": "4fe14c3ed53bae22293b738d9ced364c5fc7510e88bb30b640adae73d02d3207",
+    "fabric/placed.def": "9f4a6d86a395bfd95be07e4b60ff5c7dcd25258902ad256347afb1d12577e7bc",
+    "fabric/floor.def": "a68d36e4ceba59911d6c4b9ba1c06c81e8c6504d0a9df2f312394b874de8c905",
+    "fabric/global.def": "005feef4f7fdec49a4df698db21cc364f36c1325be38020df3926a6e40e341fa",
+    "fabric/fabric.guide": "83036ef6967930240830a7e7707f9d27a1315852a722e8db8a67125032076030",
+    "fabric/VDD.log": "b4e10eed0f5783ec4a7c251e4574d3ecde5d84b2d4a0a86fdca9cc627fd846ed",
+    "fabric/VSS.log": "f33e7022f23dac2182cb5a577b6e7344e8462ec9edf5d3fd9f424eda95adaf00",
+    "fabric/global_typ.log": "f936e10a0fddc4f97ec7d3e17b2a3e8f5b67bc4ba894260c2de857792948f93d",
+    "fabric/global_slow.log": "f26318f777a3bdd2f7d46158739fb65c1e4174976f44008cbe1656e2660520c9",
+    "fabric/global_fast.log": "43e776c74598ee5ba7c055d25aff4fb7f90515f5e5bd33c6cb023b1004ab5645",
+    "fabric/placed.v": "a4ce5c5d480a525738b8d295e6c2c9197befa979fd2a34cd14138901e9337dfa",
+    "fabric/partition.lef": "ca1b2d564ec90ed78b0da486cfdfee902173e99f58352480a547d677b1941a7f",
+    "fabric/floor.log": "382ac07402ea5929a1e13c232bdb9ab7334300334ed6bd6f1c40a76e8339287d",
+    "fabric/place.log": "0f620371140df6e43dbba29c1dcccb32c8250595010dfe57b6b50f87c89e6051",
+    "fabric/route.log": "ac29ed8c978a803e474032ab8b9fe4218ec0205b9d09ace8459c360fc0b658c4",
+    "fabric/overflow.rpt": "200883af5e40aed389ae93bc4f4302762c0d58aafcd2ba5e4a84206b09063989",
+    "fabric/paths_typ.log": "df6eca9aa3ff04017551db8f8f844659a2c4337deb5e404ff7d977272ccbe78e",
+    "fabric/paths_slow.log": "2fc2ea58b25a02b3382a5bbf84d446df1b802d62af4ac5dc502e574f27b053c7",
+    "fabric/paths_fast.log": "e94c1b4b937b6b00fb24c748f273c99601ab437c5623adff5ff1fd26da2cdc71",
+    "pe/pe.log": "ce3b62c68bce45ecba351c4d593404b349955b9e1b1047b06600b6a337f28f93",
+    "pe/post.v": "ffdd190775bdb8449e24c12ab8b90b2db20c6b9eb6cb653dac4051a7df99dd47"
+  },
+  "partitions": {
+    "pe": {
+      "links": {
+        "original": 48383,
+        "placed": 53679,
+        "resized": 5175,
+        "added_buffers": 4681,
+        "dummy_loads": 615,
+        "net_sets": 49184,
+        "pins_checked": 158251,
+        "mismatches": 0
+      },
+      "die_mm2": 1.2628224,
+      "width_um": 1113.6,
+      "height_um": 1134.0,
+      "routing": {
+        "macros": 0,
+        "wire_um": 3291630,
+        "via_count": 389848,
+        "routed_nets": 53854,
+        "layers": {
+          "Metal1": {
+            "resources": 0,
+            "usage": 0,
+            "utilization_pct": 0.0,
+            "max_h": 0,
+            "max_v": 0,
+            "overflow": 0
+          },
+          "Metal2": {
+            "resources": 345176,
+            "usage": 146797,
+            "utilization_pct": 42.53,
+            "max_h": 0,
+            "max_v": 0,
+            "overflow": 0
+          },
+          "Metal3": {
+            "resources": 407908,
+            "usage": 158659,
+            "utilization_pct": 38.9,
+            "max_h": 0,
+            "max_v": 0,
+            "overflow": 0
+          },
+          "Metal4": {
+            "resources": 329393,
+            "usage": 53191,
+            "utilization_pct": 16.15,
+            "max_h": 0,
+            "max_v": 0,
+            "overflow": 0
+          },
+          "Metal5": {
+            "resources": 375396,
+            "usage": 27190,
+            "utilization_pct": 7.24,
+            "max_h": 0,
+            "max_v": 0,
+            "overflow": 0
+          },
+          "Total": {
+            "resources": 1457873,
+            "usage": 385837,
+            "utilization_pct": 26.47,
+            "max_h": 0,
+            "max_v": 0,
+            "overflow": 0
+          }
+        }
+      },
+      "area_with_children_um2": 824641,
+      "pvt": {
+        "typ": {
+          "period_ns": 10,
+          "paths": {
+            "setup": {
+              "start": "weights[20]",
+              "end": "_84007_",
+              "slack_ns": 3.62964,
+              "buffer_steps": 4
+            },
+            "hold": {
+              "start": "weights[19]",
+              "end": "_85869_",
+              "slack_ns": 0.20541,
+              "buffer_steps": 3
+            }
+          },
+          "setup_tns_ns": 0.0,
+          "setup_skew_ns": 0.31474,
+          "hold_skew_ns": -0.19635,
+          "violations": {
+            "max_slew": 0,
+            "max_capacitance": 0,
+            "min_delay": 0,
+            "max_delay": 0,
+            "min_pulse_width": 0,
+            "min_period": 0,
+            "clock_gating_setup": 0,
+            "clock_gating_hold": 0
+          },
+          "unconstrained": {
+            "checked": 0,
+            "by_driver": {},
+            "pins_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "dynamic": 0
+          }
+        },
+        "slow": {
+          "period_ns": 10,
+          "paths": {
+            "setup": {
+              "start": "_85438_",
+              "end": "_85758_",
+              "slack_ns": 0.71509,
+              "buffer_steps": 6
+            },
+            "hold": {
+              "start": "weights[19]",
+              "end": "_85869_",
+              "slack_ns": 0.12911,
+              "buffer_steps": 3
+            }
+          },
+          "setup_tns_ns": 0.0,
+          "setup_skew_ns": 0.37479,
+          "hold_skew_ns": -0.25996,
+          "violations": {
+            "max_slew": 0,
+            "max_capacitance": 0,
+            "min_delay": 0,
+            "max_delay": 0,
+            "min_pulse_width": 0,
+            "min_period": 0,
+            "clock_gating_setup": 0,
+            "clock_gating_hold": 0
+          },
+          "unconstrained": {
+            "checked": 0,
+            "by_driver": {},
+            "pins_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "dynamic": 0
+          }
+        },
+        "fast": {
+          "period_ns": 10,
+          "paths": {
+            "setup": {
+              "start": "weights[20]",
+              "end": "_84007_",
+              "slack_ns": 5.04985,
+              "buffer_steps": 4
+            },
+            "hold": {
+              "start": "_85119_",
+              "end": "_81357_",
+              "slack_ns": 0.12012,
+              "buffer_steps": 0
+            }
+          },
+          "setup_tns_ns": 0.0,
+          "setup_skew_ns": 0.28288,
+          "hold_skew_ns": -0.1611,
+          "violations": {
+            "max_slew": 0,
+            "max_capacitance": 0,
+            "min_delay": 0,
+            "max_delay": 0,
+            "min_pulse_width": 0,
+            "min_period": 0,
+            "clock_gating_setup": 0,
+            "clock_gating_hold": 0
+          },
+          "unconstrained": {
+            "checked": 0,
+            "by_driver": {},
+            "pins_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "dynamic": 0
+          }
+        }
+      },
+      "grid_connected": true
+    },
+    "lane": {
+      "links": {
+        "original": 7340,
+        "placed": 9962,
+        "resized": 2208,
+        "added_buffers": 2518,
+        "dummy_loads": 104,
+        "net_sets": 9639,
+        "pins_checked": 24738,
+        "mismatches": 0
+      },
+      "die_mm2": 8.08206336,
+      "width_um": 2784.0,
+      "height_um": 2903.04,
+      "routing": {
+        "macros": 12,
+        "wire_um": 3115847,
+        "via_count": 83487,
+        "routed_nets": 12154,
+        "layers": {
+          "Metal1": {
+            "resources": 0,
+            "usage": 0,
+            "utilization_pct": 0.0,
+            "max_h": 0,
+            "max_v": 0,
+            "overflow": 0
+          },
+          "Metal2": {
+            "resources": 728203,
+            "usage": 160903,
+            "utilization_pct": 22.1,
+            "max_h": 0,
+            "max_v": 1,
+            "overflow": 5
+          },
+          "Metal3": {
+            "resources": 849406,
+            "usage": 186340,
+            "utilization_pct": 21.94,
+            "max_h": 1,
+            "max_v": 0,
+            "overflow": 1
+          },
+          "Metal4": {
+            "resources": 703106,
+            "usage": 38786,
+            "utilization_pct": 5.52,
+            "max_h": 0,
+            "max_v": 1,
+            "overflow": 3
+          },
+          "Metal5": {
+            "resources": 1190439,
+            "usage": 66301,
+            "utilization_pct": 5.57,
+            "max_h": 1,
+            "max_v": 0,
+            "overflow": 2
+          },
+          "Total": {
+            "resources": 3471154,
+            "usage": 452330,
+            "utilization_pct": 13.03,
+            "max_h": 2,
+            "max_v": 2,
+            "overflow": 11
+          }
+        }
+      },
+      "area_with_children_um2": 5928022,
+      "pvt": {
+        "typ": {
+          "period_ns": 10,
+          "paths": {
+            "setup": {
+              "start": "w_tile[13]",
+              "end": "store.bank[0].page[0].narrow",
+              "slack_ns": 0.42665,
+              "buffer_steps": 3
+            },
+            "hold": {
+              "start": "_08183_",
+              "end": "store.bank[0].scale_ram",
+              "slack_ns": -1.31558,
+              "buffer_steps": 3
+            }
+          },
+          "setup_tns_ns": 0.0,
+          "setup_skew_ns": 1.57916,
+          "hold_skew_ns": 1.2688,
+          "violations": {
+            "max_slew": 84,
+            "max_capacitance": 83,
+            "min_delay": 1309,
+            "max_delay": 0,
+            "min_pulse_width": 0,
+            "min_period": 0,
+            "clock_gating_setup": 0,
+            "clock_gating_hold": 0
+          },
+          "unconstrained": {
+            "checked": 1394,
+            "by_driver": {
+              "sg13g2_tielo": 975,
+              "case_scan_0": 3,
+              "sg13g2_tiehi": 416
+            },
+            "dynamic": 0,
+            "pins_sha256": "43bd12da262cdc1be11972e2159f8fba272365c127d6d8e56958001b3a63f755"
+          }
+        },
+        "slow": {
+          "period_ns": 10,
+          "paths": {
+            "setup": {
+              "start": "_08744_",
+              "end": "store.bank[0].page[0].narrow",
+              "slack_ns": -5.02821,
+              "buffer_steps": 9
+            },
+            "hold": {
+              "start": "source[943]",
+              "end": "_07781_",
+              "slack_ns": -1.42728,
+              "buffer_steps": 0
+            }
+          },
+          "setup_tns_ns": -624.5304,
+          "setup_skew_ns": 2.18764,
+          "hold_skew_ns": 1.88148,
+          "violations": {
+            "max_slew": 146,
+            "max_capacitance": 81,
+            "min_delay": 1310,
+            "max_delay": 271,
+            "min_pulse_width": 0,
+            "min_period": 0,
+            "clock_gating_setup": 0,
+            "clock_gating_hold": 0
+          },
+          "unconstrained": {
+            "checked": 1394,
+            "by_driver": {
+              "sg13g2_tielo": 975,
+              "case_scan_0": 3,
+              "sg13g2_tiehi": 416
+            },
+            "dynamic": 0,
+            "pins_sha256": "43bd12da262cdc1be11972e2159f8fba272365c127d6d8e56958001b3a63f755"
+          }
+        },
+        "fast": {
+          "period_ns": 10,
+          "paths": {
+            "setup": {
+              "start": "w_tile[13]",
+              "end": "store.bank[1].page[0].wide",
+              "slack_ns": 2.81399,
+              "buffer_steps": 6
+            },
+            "hold": {
+              "start": "_08183_",
+              "end": "store.bank[0].scale_ram",
+              "slack_ns": -1.25393,
+              "buffer_steps": 3
+            }
+          },
+          "setup_tns_ns": 0.0,
+          "setup_skew_ns": 1.27508,
+          "hold_skew_ns": 0.97336,
+          "violations": {
+            "max_slew": 62,
+            "max_capacitance": 86,
+            "min_delay": 1307,
+            "max_delay": 0,
+            "min_pulse_width": 0,
+            "min_period": 0,
+            "clock_gating_setup": 0,
+            "clock_gating_hold": 0
+          },
+          "unconstrained": {
+            "checked": 1394,
+            "by_driver": {
+              "sg13g2_tielo": 975,
+              "case_scan_0": 3,
+              "sg13g2_tiehi": 416
+            },
+            "dynamic": 0,
+            "pins_sha256": "43bd12da262cdc1be11972e2159f8fba272365c127d6d8e56958001b3a63f755"
+          }
+        }
+      },
+      "grid_connected": true,
+      "ports": 1831,
+      "pdn_missing_via_warnings": 38,
+      "path_groups": {
+        "typ": {
+          "control": {
+            "setup": {
+              "start": "_08744_",
+              "end": "_08751_",
+              "slack_ns": 1.57122,
+              "buffer_steps": 8
+            },
+            "hold": {
+              "start": "_08186_",
+              "end": "_08257_",
+              "slack_ns": 0.15605,
+              "buffer_steps": 1
+            }
+          },
+          "response": {
+            "setup": {
+              "start": "store.bank[1].page[0].narrow",
+              "end": "_08582_",
+              "slack_ns": 3.41659,
+              "buffer_steps": 5
+            },
+            "hold": {
+              "start": "store.bank[1].scale_ram",
+              "end": "_08486_",
+              "slack_ns": 4.19796,
+              "buffer_steps": 0
+            }
+          },
+          "to_pe": {
+            "setup": {
+              "start": "_08327_",
+              "end": "lo",
+              "slack_ns": 1.8585,
+              "buffer_steps": 1
+            },
+            "hold": {
+              "start": "_07966_",
+              "end": "lo",
+              "slack_ns": 0.59854,
+              "buffer_steps": 0
+            }
+          },
+          "gate": {
+            "setup": {
+              "start": "rst_n",
+              "end": "gp.icg",
+              "slack_ns": 4.06583,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "publish",
+              "end": "gp.icg",
+              "slack_ns": 0.92136,
+              "buffer_steps": 0
+            }
+          },
+          "weight_addr": {
+            "setup": {
+              "start": "_08744_",
+              "end": "store.bank[0].page[0].narrow",
+              "slack_ns": 0.63733,
+              "buffer_steps": 9
+            },
+            "hold": {
+              "start": "_08183_",
+              "end": "store.bank[0].scale_ram",
+              "slack_ns": -1.31558,
+              "buffer_steps": 3
+            }
+          },
+          "interlock": {
+            "setup": {
+              "start": "lo",
+              "end": "_08118_",
+              "slack_ns": 6.32821,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "lo",
+              "end": "_08189_",
+              "slack_ns": 0.70104,
+              "buffer_steps": 0
+            }
+          },
+          "write": {
+            "setup": {
+              "start": "w_tile[13]",
+              "end": "store.bank[0].page[0].narrow",
+              "slack_ns": 0.42665,
+              "buffer_steps": 3
+            },
+            "hold": {
+              "start": "w_seq[10]",
+              "end": "store.bank[0].scale_ram",
+              "slack_ns": -0.46027,
+              "buffer_steps": 3
+            }
+          },
+          "source": {
+            "setup": {
+              "start": "source[996]",
+              "end": "_07834_",
+              "slack_ns": 8.77026,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "source[943]",
+              "end": "_07781_",
+              "slack_ns": -0.78476,
+              "buffer_steps": 0
+            }
+          }
+        },
+        "slow": {
+          "control": {
+            "setup": {
+              "start": "_08744_",
+              "end": "_08751_",
+              "slack_ns": -3.56256,
+              "buffer_steps": 8
+            },
+            "hold": {
+              "start": "_08186_",
+              "end": "_08257_",
+              "slack_ns": 0.27172,
+              "buffer_steps": 1
+            }
+          },
+          "response": {
+            "setup": {
+              "start": "store.bank[1].page[0].narrow",
+              "end": "_08582_",
+              "slack_ns": -0.66824,
+              "buffer_steps": 5
+            },
+            "hold": {
+              "start": "store.bank[1].scale_ram",
+              "end": "_08486_",
+              "slack_ns": 7.0704,
+              "buffer_steps": 0
+            }
+          },
+          "to_pe": {
+            "setup": {
+              "start": "_08327_",
+              "end": "lo",
+              "slack_ns": -2.48469,
+              "buffer_steps": 1
+            },
+            "hold": {
+              "start": "_07966_",
+              "end": "lo",
+              "slack_ns": 0.97399,
+              "buffer_steps": 0
+            }
+          },
+          "gate": {
+            "setup": {
+              "start": "rst_n",
+              "end": "gp.icg",
+              "slack_ns": 1.90752,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "publish",
+              "end": "gp.icg",
+              "slack_ns": 1.24248,
+              "buffer_steps": 0
+            }
+          },
+          "weight_addr": {
+            "setup": {
+              "start": "_08744_",
+              "end": "store.bank[0].page[0].narrow",
+              "slack_ns": -5.02821,
+              "buffer_steps": 9
+            },
+            "hold": {
+              "start": "_08183_",
+              "end": "store.bank[0].scale_ram",
+              "slack_ns": -1.39245,
+              "buffer_steps": 3
+            }
+          },
+          "interlock": {
+            "setup": {
+              "start": "lo",
+              "end": "_08118_",
+              "slack_ns": 4.22296,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "lo",
+              "end": "_08189_",
+              "slack_ns": 1.18013,
+              "buffer_steps": 0
+            }
+          },
+          "write": {
+            "setup": {
+              "start": "w_tile[13]",
+              "end": "store.bank[0].page[0].narrow",
+              "slack_ns": -4.27091,
+              "buffer_steps": 3
+            },
+            "hold": {
+              "start": "w_scale[3]",
+              "end": "store.bank[0].scale_ram",
+              "slack_ns": -0.43422,
+              "buffer_steps": 3
+            }
+          },
+          "source": {
+            "setup": {
+              "start": "source[996]",
+              "end": "_07834_",
+              "slack_ns": 9.31989,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "source[943]",
+              "end": "_07781_",
+              "slack_ns": -1.42728,
+              "buffer_steps": 0
+            }
+          }
+        },
+        "fast": {
+          "control": {
+            "setup": {
+              "start": "_08744_",
+              "end": "_08751_",
+              "slack_ns": 4.34524,
+              "buffer_steps": 8
+            },
+            "hold": {
+              "start": "_08186_",
+              "end": "_08257_",
+              "slack_ns": 0.11553,
+              "buffer_steps": 1
+            }
+          },
+          "response": {
+            "setup": {
+              "start": "store.bank[1].page[0].narrow",
+              "end": "_08582_",
+              "slack_ns": 5.74881,
+              "buffer_steps": 5
+            },
+            "hold": {
+              "start": "store.bank[1].scale_ram",
+              "end": "_08481_",
+              "slack_ns": 2.55216,
+              "buffer_steps": 0
+            }
+          },
+          "to_pe": {
+            "setup": {
+              "start": "_08605_",
+              "end": "hi",
+              "slack_ns": 4.39633,
+              "buffer_steps": 2
+            },
+            "hold": {
+              "start": "_07966_",
+              "end": "lo",
+              "slack_ns": 0.38177,
+              "buffer_steps": 0
+            }
+          },
+          "gate": {
+            "setup": {
+              "start": "rst_n",
+              "end": "gp.icg",
+              "slack_ns": 5.34632,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "publish",
+              "end": "gp.icg",
+              "slack_ns": 0.72623,
+              "buffer_steps": 0
+            }
+          },
+          "weight_addr": {
+            "setup": {
+              "start": "_08744_",
+              "end": "store.bank[1].page[0].wide",
+              "slack_ns": 3.60641,
+              "buffer_steps": 12
+            },
+            "hold": {
+              "start": "_08183_",
+              "end": "store.bank[0].scale_ram",
+              "slack_ns": -1.25393,
+              "buffer_steps": 3
+            }
+          },
+          "interlock": {
+            "setup": {
+              "start": "lo",
+              "end": "_08118_",
+              "slack_ns": 7.56151,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "lo",
+              "end": "_08189_",
+              "slack_ns": 0.3992,
+              "buffer_steps": 0
+            }
+          },
+          "write": {
+            "setup": {
+              "start": "w_tile[13]",
+              "end": "store.bank[1].page[0].wide",
+              "slack_ns": 2.81399,
+              "buffer_steps": 6
+            },
+            "hold": {
+              "start": "w_seq[10]",
+              "end": "store.bank[0].scale_ram",
+              "slack_ns": -0.57459,
+              "buffer_steps": 3
+            }
+          },
+          "source": {
+            "setup": {
+              "start": "source[993]",
+              "end": "_07831_",
+              "slack_ns": 8.44989,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "source[663]",
+              "end": "_07501_",
+              "slack_ns": -0.42128,
+              "buffer_steps": 0
+            }
+          }
+        }
+      },
+      "initial_routing": {
+        "macros": 12,
+        "wire_um": 2321524,
+        "via_count": 73992,
+        "routed_nets": 12154,
+        "layers": {
+          "Metal1": {
+            "resources": 0,
+            "usage": 0,
+            "utilization_pct": 0.0,
+            "max_h": 0,
+            "max_v": 0,
+            "overflow": 0
+          },
+          "Metal2": {
+            "resources": 728203,
+            "usage": 131072,
+            "utilization_pct": 18.0,
+            "max_h": 1,
+            "max_v": 6,
+            "overflow": 103
+          },
+          "Metal3": {
+            "resources": 849406,
+            "usage": 136622,
+            "utilization_pct": 16.08,
+            "max_h": 5,
+            "max_v": 1,
+            "overflow": 155
+          },
+          "Metal4": {
+            "resources": 703106,
+            "usage": 21793,
+            "utilization_pct": 3.1,
+            "max_h": 1,
+            "max_v": 9,
+            "overflow": 438
+          },
+          "Metal5": {
+            "resources": 1190439,
+            "usage": 46312,
+            "utilization_pct": 3.89,
+            "max_h": 9,
+            "max_v": 1,
+            "overflow": 540
+          },
+          "Total": {
+            "resources": 3471154,
+            "usage": 335799,
+            "utilization_pct": 9.67,
+            "max_h": 16,
+            "max_v": 17,
+            "overflow": 1236
+          }
+        }
+      },
+      "hold_buffers": 1242
+    },
+    "fabric": {
+      "links": {
+        "original": 10002,
+        "placed": 40827,
+        "resized": 4639,
+        "added_buffers": 30736,
+        "dummy_loads": 89,
+        "net_sets": 16732,
+        "pins_checked": 49154,
+        "mismatches": 0
+      },
+      "die_mm2": 82.1270016,
+      "width_um": 11808.0,
+      "height_um": 6955.2,
+      "routing": {
+        "macros": 28,
+        "wire_um": 34887031,
+        "via_count": 356190,
+        "routed_nets": 47460,
+        "layers": {
+          "Metal1": {
+            "resources": 0,
+            "usage": 0,
+            "utilization_pct": 0.0,
+            "max_h": 0,
+            "max_v": 0,
+            "overflow": 0
+          },
+          "Metal2": {
+            "resources": 4862585,
+            "usage": 1375254,
+            "utilization_pct": 28.28,
+            "max_h": 0,
+            "max_v": 4,
+            "overflow": 2963
+          },
+          "Metal3": {
+            "resources": 5714494,
+            "usage": 2117826,
+            "utilization_pct": 37.06,
+            "max_h": 6,
+            "max_v": 0,
+            "overflow": 3817
+          },
+          "Metal4": {
+            "resources": 4724735,
+            "usage": 641980,
+            "utilization_pct": 13.59,
+            "max_h": 0,
+            "max_v": 6,
+            "overflow": 2076
+          },
+          "Metal5": {
+            "resources": 5394539,
+            "usage": 1229785,
+            "utilization_pct": 22.8,
+            "max_h": 8,
+            "max_v": 1,
+            "overflow": 1897
+          },
+          "Total": {
+            "resources": 20696353,
+            "usage": 5364845,
+            "utilization_pct": 25.92,
+            "max_h": 14,
+            "max_v": 11,
+            "overflow": 10753
+          }
+        }
+      },
+      "area_with_children_um2": 67930928,
+      "pvt": {
+        "typ": {
+          "period_ns": 10,
+          "paths": {
+            "setup": {
+              "start": "_12567_",
+              "end": "cluster[5].lane",
+              "slack_ns": -7.84865,
+              "buffer_steps": 27
+            },
+            "hold": {
+              "start": "cmd_tile[5]",
+              "end": "_12272_",
+              "slack_ns": -4.69822,
+              "buffer_steps": 0
+            }
+          },
+          "setup_tns_ns": -131.95749,
+          "setup_skew_ns": 2.97228,
+          "hold_skew_ns": -3.21589,
+          "violations": {
+            "max_slew": 27,
+            "max_capacitance": 129,
+            "min_delay": 3858,
+            "max_delay": 79,
+            "min_pulse_width": 0,
+            "min_period": 0,
+            "clock_gating_setup": 0,
+            "clock_gating_hold": 0
+          },
+          "unconstrained": {
+            "checked": 4084,
+            "by_driver": {
+              "sg13g2_tielo": 2795,
+              "sg13g2_tiehi": 1281,
+              "child_tielo": 8
+            },
+            "dynamic": 0,
+            "pins_sha256": "d8341f66929f81fbb6932e85f438c8772683b9d60d7c3022c48f4374f2b57259"
+          }
+        },
+        "slow": {
+          "period_ns": 10,
+          "paths": {
+            "setup": {
+              "start": "_12567_",
+              "end": "cluster[5].lane",
+              "slack_ns": -18.00047,
+              "buffer_steps": 27
+            },
+            "hold": {
+              "start": "cmd_tile[5]",
+              "end": "_12272_",
+              "slack_ns": -6.98158,
+              "buffer_steps": 0
+            }
+          },
+          "setup_tns_ns": -7921.15088,
+          "setup_skew_ns": 4.45068,
+          "hold_skew_ns": -4.77626,
+          "violations": {
+            "max_slew": 137,
+            "max_capacitance": 125,
+            "min_delay": 3854,
+            "max_delay": 4091,
+            "min_pulse_width": 0,
+            "min_period": 0,
+            "clock_gating_setup": 0,
+            "clock_gating_hold": 0
+          },
+          "unconstrained": {
+            "checked": 4084,
+            "by_driver": {
+              "sg13g2_tielo": 2795,
+              "sg13g2_tiehi": 1281,
+              "child_tielo": 8
+            },
+            "dynamic": 0,
+            "pins_sha256": "d8341f66929f81fbb6932e85f438c8772683b9d60d7c3022c48f4374f2b57259"
+          }
+        },
+        "fast": {
+          "period_ns": 10,
+          "paths": {
+            "setup": {
+              "start": "_12568_",
+              "end": "cluster[5].lane",
+              "slack_ns": -2.3033,
+              "buffer_steps": 27
+            },
+            "hold": {
+              "start": "cmd_tile[5]",
+              "end": "_12272_",
+              "slack_ns": -3.41089,
+              "buffer_steps": 0
+            }
+          },
+          "setup_tns_ns": -19.74202,
+          "setup_skew_ns": 2.16282,
+          "hold_skew_ns": -2.35227,
+          "violations": {
+            "max_slew": 7,
+            "max_capacitance": 133,
+            "min_delay": 3861,
+            "max_delay": 16,
+            "min_pulse_width": 0,
+            "min_period": 0,
+            "clock_gating_setup": 0,
+            "clock_gating_hold": 0
+          },
+          "unconstrained": {
+            "checked": 4084,
+            "by_driver": {
+              "sg13g2_tielo": 2795,
+              "sg13g2_tiehi": 1281,
+              "child_tielo": 8
+            },
+            "dynamic": 0,
+            "pins_sha256": "d8341f66929f81fbb6932e85f438c8772683b9d60d7c3022c48f4374f2b57259"
+          }
+        }
+      },
+      "grid_connected": true,
+      "ports": 5744,
+      "pdn_missing_via_warnings": 86,
+      "path_groups": {
+        "typ": {
+          "control": {
+            "setup": {
+              "start": "_12567_",
+              "end": "_12556_",
+              "slack_ns": -0.20632,
+              "buffer_steps": 28
+            },
+            "hold": {
+              "start": "_12544_",
+              "end": "_12545_",
+              "slack_ns": 0.29057,
+              "buffer_steps": 0
+            }
+          },
+          "activation": {
+            "setup": {
+              "start": "activations.code[0].u",
+              "end": "cluster[7].lane",
+              "slack_ns": 1.44017,
+              "buffer_steps": 42
+            },
+            "hold": {
+              "start": "activations.code[0].u",
+              "end": "cluster[0].lane",
+              "slack_ns": 3.53269,
+              "buffer_steps": 1
+            }
+          },
+          "act_addr": {
+            "setup": {
+              "start": "_12567_",
+              "end": "activations.code[0].u",
+              "slack_ns": -0.90308,
+              "buffer_steps": 33
+            },
+            "hold": {
+              "start": "_12537_",
+              "end": "activations.code[7].u",
+              "slack_ns": 0.15905,
+              "buffer_steps": 2
+            }
+          },
+          "admission": {
+            "setup": {
+              "start": "cmd_valid",
+              "end": "cluster[5].lane",
+              "slack_ns": -1.41894,
+              "buffer_steps": 24
+            },
+            "hold": {
+              "start": "cmd_slot[0]",
+              "end": "cluster[0].lane",
+              "slack_ns": -2.41291,
+              "buffer_steps": 0
+            }
+          },
+          "broadcast": {
+            "setup": {
+              "start": "_12567_",
+              "end": "cluster[5].lane",
+              "slack_ns": -7.84865,
+              "buffer_steps": 27
+            },
+            "hold": {
+              "start": "_12580_",
+              "end": "cluster[0].lane",
+              "slack_ns": 1.34437,
+              "buffer_steps": 1
+            }
+          },
+          "barrier": {
+            "setup": {
+              "start": "cluster[4].lane",
+              "end": "_12199_",
+              "slack_ns": -0.10223,
+              "buffer_steps": 9
+            },
+            "hold": {
+              "start": "cluster[6].lane",
+              "end": "_12534_",
+              "slack_ns": 0.17272,
+              "buffer_steps": 0
+            }
+          },
+          "dma": {
+            "setup": {
+              "start": "w_tile[173]",
+              "end": "cluster[5].lane",
+              "slack_ns": 2.1363,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "w_seq[10]",
+              "end": "cluster[0].lane",
+              "slack_ns": -2.97008,
+              "buffer_steps": 0
+            }
+          }
+        },
+        "slow": {
+          "control": {
+            "setup": {
+              "start": "_12529_",
+              "end": "_12199_",
+              "slack_ns": -5.62543,
+              "buffer_steps": 8
+            },
+            "hold": {
+              "start": "_12546_",
+              "end": "_12546_",
+              "slack_ns": 0.52697,
+              "buffer_steps": 0
+            }
+          },
+          "activation": {
+            "setup": {
+              "start": "activations.code[0].u",
+              "end": "cluster[7].lane",
+              "slack_ns": -3.58803,
+              "buffer_steps": 42
+            },
+            "hold": {
+              "start": "activations.code[0].u",
+              "end": "cluster[0].lane",
+              "slack_ns": 6.02026,
+              "buffer_steps": 1
+            }
+          },
+          "act_addr": {
+            "setup": {
+              "start": "_12567_",
+              "end": "activations.code[0].u",
+              "slack_ns": -6.73458,
+              "buffer_steps": 33
+            },
+            "hold": {
+              "start": "_12537_",
+              "end": "activations.code[7].u",
+              "slack_ns": 0.34371,
+              "buffer_steps": 2
+            }
+          },
+          "admission": {
+            "setup": {
+              "start": "cmd_valid",
+              "end": "cluster[5].lane",
+              "slack_ns": -6.84503,
+              "buffer_steps": 24
+            },
+            "hold": {
+              "start": "cmd_slot[0]",
+              "end": "cluster[0].lane",
+              "slack_ns": -2.82288,
+              "buffer_steps": 0
+            }
+          },
+          "broadcast": {
+            "setup": {
+              "start": "_12567_",
+              "end": "cluster[5].lane",
+              "slack_ns": -18.00047,
+              "buffer_steps": 27
+            },
+            "hold": {
+              "start": "_12580_",
+              "end": "cluster[0].lane",
+              "slack_ns": 2.32766,
+              "buffer_steps": 1
+            }
+          },
+          "barrier": {
+            "setup": {
+              "start": "cluster[4].lane",
+              "end": "_12199_",
+              "slack_ns": -5.90612,
+              "buffer_steps": 9
+            },
+            "hold": {
+              "start": "cluster[6].lane",
+              "end": "_12534_",
+              "slack_ns": 0.41189,
+              "buffer_steps": 0
+            }
+          },
+          "dma": {
+            "setup": {
+              "start": "w_tile[173]",
+              "end": "cluster[5].lane",
+              "slack_ns": -1.90517,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "w_scale[3]",
+              "end": "cluster[0].lane",
+              "slack_ns": -3.89203,
+              "buffer_steps": 0
+            }
+          }
+        },
+        "fast": {
+          "control": {
+            "setup": {
+              "start": "_12568_",
+              "end": "_12556_",
+              "slack_ns": 2.77139,
+              "buffer_steps": 28
+            },
+            "hold": {
+              "start": "_12544_",
+              "end": "_12545_",
+              "slack_ns": 0.14451,
+              "buffer_steps": 0
+            }
+          },
+          "activation": {
+            "setup": {
+              "start": "activations.code[0].u",
+              "end": "cluster[7].lane",
+              "slack_ns": 4.25372,
+              "buffer_steps": 42
+            },
+            "hold": {
+              "start": "activations.code[0].u",
+              "end": "cluster[0].lane",
+              "slack_ns": 2.14862,
+              "buffer_steps": 1
+            }
+          },
+          "act_addr": {
+            "setup": {
+              "start": "_12568_",
+              "end": "activations.code[0].u",
+              "slack_ns": 2.43897,
+              "buffer_steps": 33
+            },
+            "hold": {
+              "start": "_12537_",
+              "end": "activations.code[7].u",
+              "slack_ns": 0.05856,
+              "buffer_steps": 2
+            }
+          },
+          "admission": {
+            "setup": {
+              "start": "cmd_valid",
+              "end": "cluster[5].lane",
+              "slack_ns": 1.49702,
+              "buffer_steps": 24
+            },
+            "hold": {
+              "start": "cmd_slot[0]",
+              "end": "cluster[0].lane",
+              "slack_ns": -2.13149,
+              "buffer_steps": 0
+            }
+          },
+          "broadcast": {
+            "setup": {
+              "start": "_12568_",
+              "end": "cluster[5].lane",
+              "slack_ns": -2.3033,
+              "buffer_steps": 27
+            },
+            "hold": {
+              "start": "_12580_",
+              "end": "cluster[0].lane",
+              "slack_ns": 0.84802,
+              "buffer_steps": 1
+            }
+          },
+          "barrier": {
+            "setup": {
+              "start": "cluster[4].lane",
+              "end": "_12199_",
+              "slack_ns": 3.21468,
+              "buffer_steps": 9
+            },
+            "hold": {
+              "start": "cluster[6].lane",
+              "end": "_12534_",
+              "slack_ns": 0.03334,
+              "buffer_steps": 0
+            }
+          },
+          "dma": {
+            "setup": {
+              "start": "w_tile[173]",
+              "end": "cluster[5].lane",
+              "slack_ns": 4.13123,
+              "buffer_steps": 0
+            },
+            "hold": {
+              "start": "w_seq[10]",
+              "end": "cluster[0].lane",
+              "slack_ns": -2.51208,
+              "buffer_steps": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "corner_V_logicC_sramC": {
+    "typ": [
+      1.2,
+      25,
+      25
+    ],
+    "slow": [
+      1.08,
+      125,
+      125
+    ],
+    "fast": [
+      1.32,
+      -40,
+      -55
+    ]
+  },
+  "period_ns": 10,
+  "top_detailed": false,
+  "signoff": false
+}

@@ -1,0 +1,694 @@
+{
+  "source_sha256": {
+    "tools/silicon_capacity.py": "e6de7936fd852a1fb4b0045c5c6bf9ac7da4fa480cbc207abce0ea5ddd08eaba"
+  },
+  "catalog_sha256": "feace3926287eebd6f918ab9cbc0dd218d2bc1a40a9b53bfedd9e1b2cccaaba4",
+  "catalog": {
+    "256x16": {
+      "top": "RM_IHPSG13_1P_256x16_c2_bm_bist",
+      "dbu_nm": 1,
+      "structures": 135,
+      "sref": 1527,
+      "aref": 91,
+      "empty_structures": [
+        "RM_IHPSG13_1P_BITKIT_16x2_CORNER",
+        "RM_IHPSG13_1P_BITKIT_16x2_EDGE_TB",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_corner",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_edge_lr"
+      ],
+      "outline_nm": [
+        0,
+        0,
+        236800,
+        118780
+      ],
+      "other_shapes_nm": [
+        0,
+        -225,
+        236800,
+        118780
+      ],
+      "below_zero_nm": {
+        "31/0": [
+          0,
+          -225,
+          236800,
+          118780
+        ]
+      },
+      "lef_nm": [
+        0,
+        0,
+        236800,
+        118780
+      ],
+      "envelope_nm": [
+        0,
+        -225,
+        236800,
+        118780
+      ],
+      "outline_matches_lef": true,
+      "other_shapes_inside_lef": false,
+      "lef_sha256": "bea0d602296a03ea2020420501767ff321f53186d7444ea0faefa4d49dac047b",
+      "gds_sha256": "763ddd53d812e0400c2cb89af192a0000d7b3f27e049de93aef41a2be9b547c6"
+    },
+    "256x64": {
+      "top": "RM_IHPSG13_1P_256x64_c2_bm_bist",
+      "dbu_nm": 1,
+      "structures": 133,
+      "sref": 1550,
+      "aref": 89,
+      "empty_structures": [
+        "RM_IHPSG13_1P_BITKIT_16x2_CORNER",
+        "RM_IHPSG13_1P_BITKIT_16x2_EDGE_TB",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_corner",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_edge_lr"
+      ],
+      "outline_nm": [
+        0,
+        0,
+        784480,
+        118780
+      ],
+      "other_shapes_nm": [
+        0,
+        -225,
+        784480,
+        118780
+      ],
+      "below_zero_nm": {
+        "31/0": [
+          0,
+          -225,
+          784480,
+          118780
+        ]
+      },
+      "lef_nm": [
+        0,
+        0,
+        784480,
+        118780
+      ],
+      "envelope_nm": [
+        0,
+        -225,
+        784480,
+        118780
+      ],
+      "outline_matches_lef": true,
+      "other_shapes_inside_lef": false,
+      "lef_sha256": "246405148ef9df63af32d955f20491c4d087678d03cbfec3eb3ad6653fc8d4c3",
+      "gds_sha256": "3e069a7f0011eef53f69f8f2015497b123837e4be7d3102a2f9412920e5989d4"
+    },
+    "1024x16": {
+      "top": "RM_IHPSG13_1P_1024x16_c2_bm_bist",
+      "dbu_nm": 1,
+      "structures": 144,
+      "sref": 1675,
+      "aref": 121,
+      "empty_structures": [
+        "RM_IHPSG13_1P_BITKIT_16x2_CORNER",
+        "RM_IHPSG13_1P_BITKIT_16x2_EDGE_TB",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_corner",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_edge_lr",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_tap_lr",
+        "RM_IHPSG13_1P_BITKIT_16x2_POWER_ramtap",
+        "RM_IHPSG13_1P_BITKIT_16x2_TAP",
+        "RM_IHPSG13_1P_BITKIT_16x2_TAP_LR"
+      ],
+      "outline_nm": [
+        0,
+        0,
+        236800,
+        336460
+      ],
+      "other_shapes_nm": [
+        0,
+        -225,
+        236800,
+        336460
+      ],
+      "below_zero_nm": {
+        "31/0": [
+          0,
+          -225,
+          236800,
+          336460
+        ]
+      },
+      "lef_nm": [
+        0,
+        0,
+        236800,
+        336460
+      ],
+      "envelope_nm": [
+        0,
+        -225,
+        236800,
+        336460
+      ],
+      "outline_matches_lef": true,
+      "other_shapes_inside_lef": false,
+      "lef_sha256": "a3eb8384eb52222fddc36d042a2fef81deb6f048fd7b825ad91e3cae00179d0a",
+      "gds_sha256": "1ed0af3f9cc3a3455f4c0beb08394502a875dda3c54bc03123357e397b26e929"
+    },
+    "1024x32": {
+      "top": "RM_IHPSG13_1P_1024x32_c2_bm_bist",
+      "dbu_nm": 1,
+      "structures": 141,
+      "sref": 1675,
+      "aref": 121,
+      "empty_structures": [
+        "RM_IHPSG13_1P_BITKIT_16x2_CORNER",
+        "RM_IHPSG13_1P_BITKIT_16x2_EDGE_TB",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_corner",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_edge_lr",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_tap_lr",
+        "RM_IHPSG13_1P_BITKIT_16x2_POWER_ramtap",
+        "RM_IHPSG13_1P_BITKIT_16x2_TAP",
+        "RM_IHPSG13_1P_BITKIT_16x2_TAP_LR"
+      ],
+      "outline_nm": [
+        0,
+        0,
+        416640,
+        336460
+      ],
+      "other_shapes_nm": [
+        0,
+        -225,
+        416640,
+        336460
+      ],
+      "below_zero_nm": {
+        "31/0": [
+          0,
+          -225,
+          416640,
+          336460
+        ]
+      },
+      "lef_nm": [
+        0,
+        0,
+        416640,
+        336460
+      ],
+      "envelope_nm": [
+        0,
+        -225,
+        416640,
+        336460
+      ],
+      "outline_matches_lef": true,
+      "other_shapes_inside_lef": false,
+      "lef_sha256": "b345b6c44defa630a7266fb1ee878b153e4b22b88461aa8216d3883592c18db2",
+      "gds_sha256": "4d1178811e3b83a8f6fc85f017fdd8d9b43629f785929ad60dbbaa2a763b96b1"
+    },
+    "1024x64": {
+      "top": "RM_IHPSG13_1P_1024x64_c2_bm_bist",
+      "dbu_nm": 1,
+      "structures": 139,
+      "sref": 1698,
+      "aref": 119,
+      "empty_structures": [
+        "RM_IHPSG13_1P_BITKIT_16x2_CORNER",
+        "RM_IHPSG13_1P_BITKIT_16x2_EDGE_TB",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_corner",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_edge_lr",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_tap_lr",
+        "RM_IHPSG13_1P_BITKIT_16x2_POWER_ramtap",
+        "RM_IHPSG13_1P_BITKIT_16x2_TAP",
+        "RM_IHPSG13_1P_BITKIT_16x2_TAP_LR"
+      ],
+      "outline_nm": [
+        0,
+        0,
+        784480,
+        336460
+      ],
+      "other_shapes_nm": [
+        0,
+        -225,
+        784480,
+        336460
+      ],
+      "below_zero_nm": {
+        "31/0": [
+          0,
+          -225,
+          784480,
+          336460
+        ]
+      },
+      "lef_nm": [
+        0,
+        0,
+        784480,
+        336460
+      ],
+      "envelope_nm": [
+        0,
+        -225,
+        784480,
+        336460
+      ],
+      "outline_matches_lef": true,
+      "other_shapes_inside_lef": false,
+      "lef_sha256": "1582515b5226d196d17d706f0df8b2390fa0d0451416b7a4a5ce3ba47bff862f",
+      "gds_sha256": "78b7d1ae1455a42a8d4ed45b07d4eddb2fab6102237079d1db1b1505af447eaa"
+    },
+    "2048x32": {
+      "top": "RM_IHPSG13_1P_2048x32_c2_bm_bist",
+      "dbu_nm": 1,
+      "structures": 141,
+      "sref": 1837,
+      "aref": 160,
+      "empty_structures": [
+        "RM_IHPSG13_1P_BITKIT_16x2_CORNER",
+        "RM_IHPSG13_1P_BITKIT_16x2_EDGE_TB",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_corner",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_edge_lr",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_tap_lr",
+        "RM_IHPSG13_1P_BITKIT_16x2_POWER_ramtap",
+        "RM_IHPSG13_1P_BITKIT_16x2_TAP",
+        "RM_IHPSG13_1P_BITKIT_16x2_TAP_LR"
+      ],
+      "outline_nm": [
+        0,
+        -225,
+        416640,
+        626700
+      ],
+      "other_shapes_nm": [
+        0,
+        -225,
+        416640,
+        626700
+      ],
+      "below_zero_nm": {
+        "31/0": [
+          0,
+          -225,
+          416640,
+          626700
+        ]
+      },
+      "lef_nm": [
+        0,
+        0,
+        416640,
+        626700
+      ],
+      "envelope_nm": [
+        0,
+        -225,
+        416640,
+        626700
+      ],
+      "outline_matches_lef": false,
+      "other_shapes_inside_lef": false,
+      "lef_sha256": "1d433772d835806f84533a295c8eb36c5d28859c342350bd9e35fb2dc0dedfd0",
+      "gds_sha256": "3d086eb614abd48dd02b92fdeb13882a3eb0adab56c22f2dff0bc73c1ee84579"
+    },
+    "2048x64": {
+      "top": "RM_IHPSG13_1P_2048x64_c2_bm_bist",
+      "dbu_nm": 1,
+      "structures": 142,
+      "sref": 1860,
+      "aref": 158,
+      "empty_structures": [
+        "RM_IHPSG13_1P_BITKIT_16x2_CORNER",
+        "RM_IHPSG13_1P_BITKIT_16x2_EDGE_TB",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_corner",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_edge_lr",
+        "RM_IHPSG13_1P_BITKIT_16x2_LE_con_tap_lr",
+        "RM_IHPSG13_1P_BITKIT_16x2_POWER_ramtap",
+        "RM_IHPSG13_1P_BITKIT_16x2_TAP",
+        "RM_IHPSG13_1P_BITKIT_16x2_TAP_LR"
+      ],
+      "outline_nm": [
+        0,
+        0,
+        784480,
+        626700
+      ],
+      "other_shapes_nm": [
+        0,
+        -225,
+        784480,
+        626700
+      ],
+      "below_zero_nm": {
+        "31/0": [
+          0,
+          -225,
+          784480,
+          626700
+        ]
+      },
+      "lef_nm": [
+        0,
+        0,
+        784480,
+        626700
+      ],
+      "envelope_nm": [
+        0,
+        -225,
+        784480,
+        626700
+      ],
+      "outline_matches_lef": true,
+      "other_shapes_inside_lef": false,
+      "lef_sha256": "630e1f2efcf0c4c512fa53760bb7451f4fcf7155e6265d887c936dcf65be4bea",
+      "gds_sha256": "507b6668e0eb3533f788bcd6973f80a23b3300105781a6e3e750984c68f65528"
+    }
+  },
+  "top_rectangle_layer": [
+    189,
+    4
+  ],
+  "top_outline_mismatches": [
+    "2048x32"
+  ],
+  "outside_lef": [
+    "256x16",
+    "256x64",
+    "1024x16",
+    "1024x32",
+    "1024x64",
+    "2048x32",
+    "2048x64"
+  ],
+  "clusters": 8,
+  "slots": 16,
+  "combinations": 7650,
+  "alternatives_per_memory": {
+    "w_code": 45,
+    "w_scale": 2,
+    "a_code": 17,
+    "a_scale": 5
+  },
+  "cases": {
+    "current": {
+      "w_columns": {
+        "2048x32": 1,
+        "2048x64": 1
+      },
+      "scale_columns": {
+        "1024x16": 1
+      },
+      "a_columns": {
+        "256x64": 16
+      },
+      "a_scale_columns": {
+        "256x64": 4
+      },
+      "instances": {
+        "1024x16": 16,
+        "2048x32": 32,
+        "2048x64": 32,
+        "256x64": 20
+      },
+      "macros": 100,
+      "logical_B": 836608,
+      "physical_B": 860160,
+      "spare_B": 23552,
+      "lef_um2": 27226131.264,
+      "envelope_um2": 27239161.968,
+      "output_page_mux_equiv_bits": 1536,
+      "read_nonhead": 32,
+      "read_head": 44,
+      "peak_head_with_spare_write": 68
+    },
+    "split_scale": {
+      "w_columns": {
+        "2048x32": 1,
+        "2048x64": 1
+      },
+      "scale_columns": {
+        "256x16": 1
+      },
+      "a_columns": {
+        "256x64": 16
+      },
+      "a_scale_columns": {
+        "256x64": 4
+      },
+      "instances": {
+        "2048x32": 32,
+        "2048x64": 32,
+        "256x16": 32,
+        "256x64": 20
+      },
+      "macros": 116,
+      "logical_B": 836608,
+      "physical_B": 843776,
+      "spare_B": 7168,
+      "lef_um2": 26851418.944,
+      "envelope_um2": 26865302.128,
+      "output_page_mux_equiv_bits": 1792,
+      "read_nonhead": 32,
+      "read_head": 44,
+      "peak_head_with_spare_write": 68
+    },
+    "legacy_pages": {
+      "w_columns": {
+        "1024x32": 3
+      },
+      "scale_columns": {
+        "1024x16": 1
+      },
+      "a_columns": {
+        "256x64": 16
+      },
+      "a_scale_columns": {
+        "256x64": 4
+      },
+      "instances": {
+        "1024x16": 16,
+        "1024x32": 192,
+        "256x64": 20
+      },
+      "macros": 228,
+      "logical_B": 836608,
+      "physical_B": 860160,
+      "spare_B": 23552,
+      "lef_um2": 30053467.6608,
+      "envelope_um2": 30075849.1488,
+      "output_page_mux_equiv_bits": 4608,
+      "read_nonhead": 40,
+      "read_head": 52,
+      "peak_head_with_spare_write": 84
+    },
+    "four_pages_mixed": {
+      "w_columns": {
+        "1024x32": 1,
+        "1024x64": 1
+      },
+      "scale_columns": {
+        "1024x16": 1
+      },
+      "a_columns": {
+        "256x64": 16
+      },
+      "a_scale_columns": {
+        "256x64": 4
+      },
+      "instances": {
+        "1024x16": 16,
+        "1024x32": 64,
+        "1024x64": 64,
+        "256x64": 20
+      },
+      "macros": 164,
+      "logical_B": 836608,
+      "physical_B": 860160,
+      "spare_B": 23552,
+      "lef_um2": 29002635.7888,
+      "envelope_um2": 29024314.5568,
+      "output_page_mux_equiv_bits": 4608,
+      "read_nonhead": 32,
+      "read_head": 44,
+      "peak_head_with_spare_write": 68
+    },
+    "three_columns": {
+      "w_columns": {
+        "2048x32": 3
+      },
+      "scale_columns": {
+        "1024x16": 1
+      },
+      "a_columns": {
+        "256x64": 16
+      },
+      "a_scale_columns": {
+        "256x64": 4
+      },
+      "instances": {
+        "1024x16": 16,
+        "2048x32": 96,
+        "256x64": 20
+      },
+      "macros": 132,
+      "logical_B": 836608,
+      "physical_B": 860160,
+      "spare_B": 23552,
+      "lef_um2": 28204785.984,
+      "envelope_um2": 28218168.048,
+      "output_page_mux_equiv_bits": 1536,
+      "read_nonhead": 40,
+      "read_head": 52,
+      "peak_head_with_spare_write": 84
+    },
+    "narrow_a_scales": {
+      "w_columns": {
+        "2048x32": 1,
+        "2048x64": 1
+      },
+      "scale_columns": {
+        "1024x16": 1
+      },
+      "a_columns": {
+        "256x64": 16
+      },
+      "a_scale_columns": {
+        "256x16": 16
+      },
+      "instances": {
+        "1024x16": 16,
+        "2048x32": 32,
+        "2048x64": 32,
+        "256x16": 16,
+        "256x64": 16
+      },
+      "macros": 112,
+      "logical_B": 836608,
+      "physical_B": 860160,
+      "spare_B": 23552,
+      "lef_um2": 27303442.7904,
+      "envelope_um2": 27316619.9424,
+      "output_page_mux_equiv_bits": 1536,
+      "read_nonhead": 32,
+      "read_head": 56,
+      "peak_head_with_spare_write": 80
+    },
+    "narrow_a_codes": {
+      "w_columns": {
+        "2048x32": 1,
+        "2048x64": 1
+      },
+      "scale_columns": {
+        "1024x16": 1
+      },
+      "a_columns": {
+        "256x16": 64
+      },
+      "a_scale_columns": {
+        "256x64": 4
+      },
+      "instances": {
+        "1024x16": 16,
+        "2048x32": 32,
+        "2048x64": 32,
+        "256x16": 64,
+        "256x64": 4
+      },
+      "macros": 148,
+      "logical_B": 836608,
+      "physical_B": 860160,
+      "spare_B": 23552,
+      "lef_um2": 27535377.3696,
+      "envelope_um2": 27548993.8656,
+      "output_page_mux_equiv_bits": 1536,
+      "read_nonhead": 80,
+      "read_head": 92,
+      "peak_head_with_spare_write": 116
+    }
+  },
+  "area_macro_frontier": [
+    {
+      "w_columns": {
+        "2048x32": 1,
+        "2048x64": 1
+      },
+      "scale_columns": {
+        "1024x16": 1
+      },
+      "a_columns": {
+        "256x64": 16
+      },
+      "a_scale_columns": {
+        "256x64": 4
+      },
+      "instances": {
+        "1024x16": 16,
+        "2048x32": 32,
+        "2048x64": 32,
+        "256x64": 20
+      },
+      "macros": 100,
+      "logical_B": 836608,
+      "physical_B": 860160,
+      "spare_B": 23552,
+      "lef_um2": 27226131.264,
+      "envelope_um2": 27239161.968,
+      "output_page_mux_equiv_bits": 1536,
+      "read_nonhead": 32,
+      "read_head": 44,
+      "peak_head_with_spare_write": 68
+    },
+    {
+      "w_columns": {
+        "2048x32": 1,
+        "2048x64": 1
+      },
+      "scale_columns": {
+        "256x16": 1
+      },
+      "a_columns": {
+        "256x64": 16
+      },
+      "a_scale_columns": {
+        "256x64": 4
+      },
+      "instances": {
+        "2048x32": 32,
+        "2048x64": 32,
+        "256x16": 32,
+        "256x64": 20
+      },
+      "macros": 116,
+      "logical_B": 836608,
+      "physical_B": 843776,
+      "spare_B": 7168,
+      "lef_um2": 26851418.944,
+      "envelope_um2": 26865302.128,
+      "output_page_mux_equiv_bits": 1792,
+      "read_nonhead": 32,
+      "read_head": 44,
+      "peak_head_with_spare_write": 68
+    }
+  ],
+  "split_saves_um2": 374712.32,
+  "split_extra_output_mux_bits": 256,
+  "invalid_shared_w_scale": {
+    "shape": "1024x16",
+    "macros_per_cluster": 1,
+    "same_cycle_read_address": 0,
+    "same_cycle_spare_write_address": 512,
+    "required_ports": 2,
+    "available_ports": 1
+  },
+  "invalid_serial_a_scale": {
+    "one_macro_width_bits": 64,
+    "first_read_bits": 256
+  },
+  "includes_select_logic": false,
+  "includes_placement": false,
+  "signoff": false
+}

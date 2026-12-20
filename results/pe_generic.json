@@ -1,0 +1,134 @@
+{
+  "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+  "excludes": [
+    "RAM macros",
+    "interconnect",
+    "clock tree",
+    "FP rescale and accumulation"
+  ],
+  "ratio_basis": "generic_logic_cells",
+  "designs": {
+    "pe01": {
+      "generic_logic_cells": 26474,
+      "generic_ff": 292,
+      "ram": [],
+      "ram_bits": 0,
+      "replicas_at_equal_clock": 1,
+      "equal_clock_normalized_logic": 1.0
+    },
+    "pe02": {
+      "generic_logic_cells": 6052,
+      "generic_ff": 971,
+      "ram": [],
+      "ram_bits": 0,
+      "replicas_at_equal_clock": 6,
+      "equal_clock_normalized_logic": 1.3716098813930648
+    },
+    "pe03": {
+      "generic_logic_cells": 7643,
+      "generic_ff": 1316,
+      "ram": [],
+      "ram_bits": 0,
+      "replicas_at_equal_clock": 8,
+      "equal_clock_normalized_logic": 2.309586764372592
+    },
+    "pe04": {
+      "generic_logic_cells": 33077,
+      "generic_ff": 292,
+      "ram": [],
+      "ram_bits": 0,
+      "replicas_at_equal_clock": 1,
+      "equal_clock_normalized_logic": 1.2494145199063231
+    },
+    "pe05": {
+      "generic_logic_cells": 27270,
+      "generic_ff": 931,
+      "ram": [
+        {
+          "width": 96,
+          "size": 4096,
+          "rd_ports": 1,
+          "wr_ports": 1
+        },
+        {
+          "width": 16,
+          "size": 512,
+          "rd_ports": 1,
+          "wr_ports": 1
+        }
+      ],
+      "ram_bits": 401408,
+      "replicas_at_equal_clock": 1,
+      "equal_clock_normalized_logic": 1.0300672357784997
+    },
+    "pe06": {
+      "generic_logic_cells": 31981,
+      "generic_ff": 1366,
+      "ram": [
+        {
+          "width": 24,
+          "size": 4096,
+          "rd_ports": 1,
+          "wr_ports": 1
+        },
+        {
+          "width": 24,
+          "size": 4096,
+          "rd_ports": 1,
+          "wr_ports": 1
+        },
+        {
+          "width": 24,
+          "size": 4096,
+          "rd_ports": 1,
+          "wr_ports": 1
+        },
+        {
+          "width": 24,
+          "size": 4096,
+          "rd_ports": 1,
+          "wr_ports": 1
+        },
+        {
+          "width": 16,
+          "size": 512,
+          "rd_ports": 1,
+          "wr_ports": 1
+        }
+      ],
+      "ram_bits": 401408,
+      "replicas_at_equal_clock": 1,
+      "equal_clock_normalized_logic": 1.2080154113469819
+    },
+    "pe01a": {
+      "generic_logic_cells": 27518,
+      "generic_ff": 925,
+      "ram": [
+        {
+          "width": 512,
+          "size": 8,
+          "rd_ports": 1,
+          "wr_ports": 1
+        }
+      ],
+      "ram_bits": 4096,
+      "replicas_at_equal_clock": 1,
+      "equal_clock_normalized_logic": 1.0394349172773287
+    },
+    "pe04a": {
+      "generic_logic_cells": 34249,
+      "generic_ff": 925,
+      "ram": [
+        {
+          "width": 512,
+          "size": 8,
+          "rd_ports": 1,
+          "wr_ports": 1
+        }
+      ],
+      "ram_bits": 4096,
+      "replicas_at_equal_clock": 1,
+      "equal_clock_normalized_logic": 1.2936843695701443
+    }
+  }
+}

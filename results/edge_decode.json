@@ -1,0 +1,65 @@
+{
+  "rtl_sha256": "7303b7132a2418e8b1169f94ebcd7753cb8924846026b3015fea1a9e0a409a48",
+  "source_sha256": {
+    "rtl/ick_edge_decode.sv": "93529552c702a1a6dfb0c6a5802900458e33f99f7d5ad5a7115d34b5623bbfa4",
+    "tests/edge_tb.sv": "5b7cae31153b5decc75bcc26945f2c4cb5bffba681890d5d3b0418090b71bacd",
+    "tests/edge_decode_probe.svh": "ed591d2822bcdf9e2bb13aa80741faf98b45ffeec77ffc885ca76e2744bebc5a",
+    "tools/edge_decode.py": "b49e348fa2c0a245f6a752a426ece8973bb4b708ed008736102844af2eb7395e",
+    "results/edge_wide.json": "34c2f642ee99863cc7de8b5377c043b957220f3eaf8513ff80cbd5d69e18ecb7"
+  },
+  "scan_edges": 32984,
+  "main_sha256": "c0386bd9c436be6fec39023090c06bcd6e3fab12cc6f5bf944ae549e2e313e2c",
+  "matched": 11360,
+  "unchanged_trace_sha256": "3980a9dda593fd650a16a61b6610cd0dc0adf17008a41cf5ffa17c39ba89518d",
+  "clock_edges": [
+    {
+      "tokens": 1,
+      "lower": 32968,
+      "upper": 0,
+      "cycles": 4123
+    },
+    {
+      "tokens": 2,
+      "lower": 32968,
+      "upper": 0,
+      "cycles": 4123
+    },
+    {
+      "tokens": 3,
+      "lower": 32968,
+      "upper": 0,
+      "cycles": 4123
+    },
+    {
+      "tokens": 4,
+      "lower": 32968,
+      "upper": 0,
+      "cycles": 4123
+    },
+    {
+      "tokens": 5,
+      "lower": 32968,
+      "upper": 32968,
+      "cycles": 4123
+    },
+    {
+      "tokens": 6,
+      "lower": 32968,
+      "upper": 32968,
+      "cycles": 4123
+    },
+    {
+      "tokens": 7,
+      "lower": 32968,
+      "upper": 32968,
+      "cycles": 4123
+    },
+    {
+      "tokens": 8,
+      "lower": 32968,
+      "upper": 32968,
+      "cycles": 4123
+    }
+  ],
+  "timing_verified": false
+}

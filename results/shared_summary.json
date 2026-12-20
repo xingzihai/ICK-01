@@ -1,0 +1,195 @@
+{
+  "version": "0.6",
+  "rtl_sha256": "74eab960afce214b2421e5e5a0091f1a6e9982291f9f76117fbb711ff95bcf1c",
+  "inputs": {
+    "shared_fixtures.json": "d48c3c96b8d286b2083d5dc0259a4c573b82788c401c4026baa360e6a3ea9429",
+    "shared_admission.json": "04bad8eaeb6d562f9837d48a08061d35fc34118a8f49263f14a3c0f7b5d73d51",
+    "shared_formal.json": "c5421a7b6faf953b9b12dc6b185d2a1975e66cbd9424479682ec4271ef0ae731",
+    "shared_power.json": "f2b4220e2088d2cc9c417db64b1838ea23c2230f65dcb1c3d7f561cff75d663b",
+    "shared_relay.json": "e630eab8f4327eafaf3f6ca5993985150aa73ba32bdc9676d180ce738bf35125",
+    "shared_private.json": "99f893250fd5d48f1395dd7dbd5e4d7c7787b71d178b0c4b8bbf2e69ed4a88f3",
+    "shared_n2_r1.json": "1ebfb7939614de488ad7ea84a5501ff3bdec67e0b000d64e7e778f2a65c09659",
+    "shared_n4_r1.json": "ca74472a04ce1cd798e51267bc93d5b2edd5e9a674de1afc7b21453d3d6046ed",
+    "shared_n8_r0.json": "adae2df05b6a1d203f6996301cb90760a795714bd38780c38f52e8590d1b6ab2",
+    "shared_n8_r1.json": "d447b591acabaa2ce581726809df415d3f57d328333aa42e9b8ffb3a0bee6e81",
+    "shared_n2_r1_short_inferred.json": "5a35ab6cfe02c33b5b6267ac7caabeedb5b4459ba4b7887abaab29bf5890b5c3",
+    "shared_n8_r1_short_inferred.json": "a8ce3a4ed3d6f789c8447d3fa38be79117183b192b78524916aff756dda80ff0",
+    "shared_map.json": "cef0bece25197b292366d1482d0a46c9daa63cebacf3c792c5d07be254ddc036",
+    "shared_direct_timing.json": "9aef6744d166c9c72a3b93ecdab5772b9841acb81be86b651de9fb020f2a837c",
+    "shared_control.json": "0acdba1d4643c5fc774878e0ad0046c88530b6b9bda9590e71128564e73de8c8",
+    "shared_fabric.json": "6c25d3feefb379ebb270e35a440612ea3185d7f0cf3cf77c411a917f56d33479",
+    "shared_route.json": "81099d3f5f8c88e71189ee158bf527c9d404bc28ed5b9cdb89afeaae362d228a",
+    "shared_corridor.json": "caa7d1b9f33055300e314747ffadf6c21edf5935fd04b60c1bd5c441ddc7877b",
+    "shared_route_timing.json": "6d88521ddb8ae99e005d5f10cb7156a14309b34e542c5be8f1f87fc5d5fabd59",
+    "shared_schedule.json": "4abf262abb853367e06efd768b61d5354e8c7f87831f2be9f29a78c9d3db3afb",
+    "shared_energy.json": "7c98be337e56e5468d922546f21d85ba21270ddbb873283ab4bd5d6ab2c0b18f"
+  },
+  "analysis_sha256": {
+    "tools/shared_budget.py": "fa843bbd796bbac0007fd8ada0019ce63adaf357cc5876b3c5459a3d7f67a34f",
+    "tools/shared_report.py": "ae76987d0703f717b5371907576d1665df9fd8a291a76eb94f700a5b213742bd"
+  },
+  "preferred_direct": {
+    "buffer": "BUF_X4",
+    "spacing_limit_um": 528,
+    "area_sum_um2": 4864708.528999999,
+    "area_saved_fraction": 0.44633059177722434,
+    "extra_nJ": 2039.0500801450823,
+    "read_threshold_pJ": 17.779105749032876,
+    "double_rc_threshold_pJ": 29.451060629250513,
+    "cycles": 16489,
+    "blocked_cycles": 17513,
+    "local_repair_included_um2": 4869048.584999999,
+    "area_saved_after_local_repair": 0.4458366348992636,
+    "cone_setup_ns_nominal_and_2x": {
+      "code": [
+        1.0614023,
+        0.9020205
+      ],
+      "scale": [
+        2.7458806,
+        2.6034622
+      ]
+    },
+    "full_group_screen": {
+      "wire_C_only": true,
+      "drivers": 10240,
+      "buffers": 8960,
+      "setup_ns": 0.4989125,
+      "hold_ns": 0.0260295
+    },
+    "modeled_decode_ms": 37.86364,
+    "sparse": [
+      {
+        "active_clusters": 1,
+        "extra_nJ": 3084.144489011353,
+        "avoided_code_reads": 0,
+        "read_threshold_pJ": null
+      },
+      {
+        "active_clusters": 2,
+        "extra_nJ": 2934.8452877447426,
+        "avoided_code_reads": 16384,
+        "read_threshold_pJ": 179.12874070707656
+      },
+      {
+        "active_clusters": 3,
+        "extra_nJ": 2785.5460864781326,
+        "avoided_code_reads": 32768,
+        "read_threshold_pJ": 85.00812031488442
+      },
+      {
+        "active_clusters": 4,
+        "extra_nJ": 2636.2468852115226,
+        "avoided_code_reads": 49152,
+        "read_threshold_pJ": 53.6345801841537
+      },
+      {
+        "active_clusters": 5,
+        "extra_nJ": 2486.9476839449126,
+        "avoided_code_reads": 65536,
+        "read_threshold_pJ": 37.94781011878834
+      },
+      {
+        "active_clusters": 6,
+        "extra_nJ": 2337.6484826783026,
+        "avoided_code_reads": 81920,
+        "read_threshold_pJ": 28.535748079569125
+      },
+      {
+        "active_clusters": 7,
+        "extra_nJ": 2188.3492814116926,
+        "avoided_code_reads": 98304,
+        "read_threshold_pJ": 22.261040053422978
+      },
+      {
+        "active_clusters": 8,
+        "extra_nJ": 2039.0500801450823,
+        "avoided_code_reads": 114688,
+        "read_threshold_pJ": 17.779105749032876
+      }
+    ],
+    "static_stall_1024_pJ": 17.806664726632874
+  },
+  "local_wire_load_control": [
+    {
+      "relay": 0,
+      "added_um2": 4340.056,
+      "setup_ns": 0.4989125,
+      "hold_ns": 0.0260295,
+      "buffers": 4079,
+      "step_setup_ns": 2.0230947
+    },
+    {
+      "relay": 1,
+      "added_um2": 4343.248,
+      "setup_ns": 0.4989125,
+      "hold_ns": 0.0251031,
+      "buffers": 4082,
+      "step_setup_ns": 1.9471703
+    }
+  ],
+  "verified": {
+    "fp32_main": 4096,
+    "full_registered": 11968,
+    "aborted_rows": 128,
+    "main_sha256": "c0386bd9c436be6fec39023090c06bcd6e3fab12cc6f5bf944ae549e2e313e2c",
+    "toggles": 8591393,
+    "clean_cycles": 16493,
+    "blocked_cycles": 17517
+  },
+  "group": {
+    "private_B": 1884160,
+    "shared_B": 937984,
+    "private_area_um2": 8786305.432,
+    "private_macros": 488,
+    "shared_macros": 257
+  },
+  "guarded": {
+    "height_um": 1484.0,
+    "available": 1349,
+    "bits": 1280,
+    "envelope_mm2": 7.051968
+  },
+  "registered": {
+    "buffer": "BUF_X2",
+    "spacing_limit_um": 320,
+    "area_sum_um2": 4933605.987,
+    "area_saved_fraction": 0.438489132299948,
+    "extra_nJ": 4571.973638297206,
+    "read_threshold_pJ": 39.86444648347871,
+    "double_rc_threshold_pJ": 51.58777033686284
+  },
+  "direct_candidates": [
+    {
+      "buffer": "BUF_X2",
+      "spacing_limit_um": 320,
+      "area_sum_um2": 4865729.969,
+      "area_saved_fraction": 0.44621433813592926,
+      "extra_nJ": 2016.857352087078,
+      "read_threshold_pJ": 17.585600516942296,
+      "double_rc_threshold_pJ": 29.31033700456241
+    },
+    {
+      "buffer": "BUF_X4",
+      "spacing_limit_um": 528,
+      "area_sum_um2": 4864708.528999999,
+      "area_saved_fraction": 0.44633059177722434,
+      "extra_nJ": 2039.0500801450823,
+      "read_threshold_pJ": 17.779105749032876,
+      "double_rc_threshold_pJ": 29.451060629250513
+    },
+    {
+      "buffer": "BUF_X8",
+      "spacing_limit_um": 528,
+      "area_sum_um2": 4879008.688999999,
+      "area_saved_fraction": 0.4447030407990944,
+      "extra_nJ": 2729.657950978416,
+      "read_threshold_pJ": 23.800728506717494,
+      "double_rc_threshold_pJ": 35.63331874992925
+    }
+  ],
+  "registered_modeled_decode_ms": 37.864368,
+  "measured_on_silicon": false,
+  "whole_chip_routed": false,
+  "production_qualified": false
+}

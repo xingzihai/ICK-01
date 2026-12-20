@@ -1,0 +1,197 @@
+{
+  "sources": {
+    "tools/pipe_relay.py": "dcd0d4a6d4ac6b0d5aea696f37609ca717b5869b4cd769449c0942adde5044a8",
+    "constraints/pipe_relay.tcl": "b9fd686dc884958ac6654169a80179045bc9b744ba9803807d5f83e39788cd29",
+    "results/pipe_flow.json": "cfa7e310d3a50bffd45aed83581292f03cf8f486de2772203c8fb10acc3341e4"
+  },
+  "outputs": {
+    "moves.txt": "121d2bf6f32fc62dfa6694dbc778d69ed9362e7d01ed55e85f9d5ee2e6b89d25",
+    "move.log": "771d89471d404b4f4fc6feff0ae8705d60b3280dcb4fbd930310bf213f10ce1b",
+    "placed.def": "842a0a0048918ebadd5f32b52e3d61a96182f0536d648583a75f144f009c2457",
+    "route.log": "e091822030945a0f34716ee39e968a25395818486c48ac24d7a211fc03a1ba66",
+    "global.def": "51933d765bc166a2c096f974012fd726978677dd35e72d565b958c2f7146777a",
+    "fabric.guide": "ca4c7d9fb47690b4a465f1334c79af778d457c2c93a95a3acc2a0830f5b34175",
+    "overflow.rpt": "e20f831e623ca080f8954fe68d6515f0ff9edc1f61f54dcf3fb0847d7bd8ac61",
+    "global_typ.log": "43da3a099501b31eaba0d9ef6cd2d746b87f658512de3d75bb9531a4c8d38987",
+    "paths_typ.log": "104fc45b0882a97f008313d5e9c4b0b406690e0e63dd74e7960dc24da2650630",
+    "global_slow.log": "29dc0ef6eb2070088126518aee076500869dd20b46eb8ee628cffbccc0cd4f37",
+    "paths_slow.log": "0fc3a8ca920d124ba5b8c8d53cc7cc177db61856ebc255c4275474031da9674f",
+    "global_fast.log": "246c9f77b71f3bddf89ee165474c5cd9a17c559f8d6828b3bd072bfe304040e0",
+    "paths_fast.log": "0f33e8e99b2e7efbd8497b8f491a024fa0427c0ddd3da840501adc98ec28cd92"
+  },
+  "moved_buffers": 346,
+  "changed_after_legalization": 513,
+  "checked_pins": 110715,
+  "checked_cells": 40827,
+  "mismatches": 0,
+  "signoff": false,
+  "routing": {
+    "macros": 28,
+    "wire_um": 35316338,
+    "via_count": 358503,
+    "routed_nets": 47460,
+    "layers": {
+      "Metal1": {
+        "resources": 0,
+        "usage": 0,
+        "utilization_pct": 0.0,
+        "max_h": 0,
+        "max_v": 0,
+        "overflow": 0
+      },
+      "Metal2": {
+        "resources": 4862585,
+        "usage": 1418472,
+        "utilization_pct": 29.17,
+        "max_h": 1,
+        "max_v": 4,
+        "overflow": 29991
+      },
+      "Metal3": {
+        "resources": 5714494,
+        "usage": 2141735,
+        "utilization_pct": 37.48,
+        "max_h": 5,
+        "max_v": 0,
+        "overflow": 1280
+      },
+      "Metal4": {
+        "resources": 4724735,
+        "usage": 650386,
+        "utilization_pct": 13.77,
+        "max_h": 1,
+        "max_v": 6,
+        "overflow": 9752
+      },
+      "Metal5": {
+        "resources": 5394539,
+        "usage": 1219717,
+        "utilization_pct": 22.61,
+        "max_h": 8,
+        "max_v": 0,
+        "overflow": 2229
+      },
+      "Total": {
+        "resources": 20696353,
+        "usage": 5430310,
+        "utilization_pct": 26.24,
+        "max_h": 15,
+        "max_v": 10,
+        "overflow": 43252
+      }
+    }
+  },
+  "pvt": {
+    "typ": {
+      "setup": -7.87633,
+      "hold": -4.65343,
+      "groups": {
+        "control": {
+          "setup": -0.14516,
+          "hold": 0.30285
+        },
+        "activation": {
+          "setup": 1.31044,
+          "hold": 3.50684
+        },
+        "act_addr": {
+          "setup": -1.49986,
+          "hold": 0.12184
+        },
+        "admission": {
+          "setup": -1.28351,
+          "hold": -2.36776
+        },
+        "broadcast": {
+          "setup": -7.87633,
+          "hold": 1.34436
+        },
+        "barrier": {
+          "setup": 0.14552,
+          "hold": 0.6629
+        },
+        "dma": {
+          "setup": 2.09086,
+          "hold": -2.92494
+        }
+      },
+      "tns_ns": -158.72464,
+      "start": "_12567_",
+      "end": "cluster[5].lane"
+    },
+    "slow": {
+      "setup": -18.26669,
+      "hold": -6.92646,
+      "groups": {
+        "control": {
+          "setup": -5.85442,
+          "hold": 0.52697
+        },
+        "activation": {
+          "setup": -3.81059,
+          "hold": 5.99036
+        },
+        "act_addr": {
+          "setup": -7.54664,
+          "hold": 0.30204
+        },
+        "admission": {
+          "setup": -6.8142,
+          "hold": -2.76216
+        },
+        "broadcast": {
+          "setup": -18.26669,
+          "hold": 2.32929
+        },
+        "barrier": {
+          "setup": -5.51108,
+          "hold": 1.20541
+        },
+        "dma": {
+          "setup": -1.96598,
+          "hold": -3.83131
+        }
+      },
+      "tns_ns": -8348.30371,
+      "start": "_12567_",
+      "end": "cluster[5].lane"
+    },
+    "fast": {
+      "setup": -2.21325,
+      "hold": -3.37384,
+      "groups": {
+        "control": {
+          "setup": 3.06466,
+          "hold": 0.15512
+        },
+        "activation": {
+          "setup": 4.19538,
+          "hold": 2.12277
+        },
+        "act_addr": {
+          "setup": 1.94826,
+          "hold": 0.01124
+        },
+        "admission": {
+          "setup": 1.69682,
+          "hold": -2.09825
+        },
+        "broadcast": {
+          "setup": -2.21325,
+          "hold": 0.84618
+        },
+        "barrier": {
+          "setup": 3.36351,
+          "hold": 0.34378
+        },
+        "dma": {
+          "setup": 4.09794,
+          "hold": -2.47884
+        }
+      },
+      "tns_ns": -20.33005,
+      "start": "_12568_",
+      "end": "cluster[5].lane"
+    }
+  }
+}

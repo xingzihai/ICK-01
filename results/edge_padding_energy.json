@@ -1,0 +1,1140 @@
+{
+  "source_sha256": {
+    "constraints/edge_store.tcl": "50d25c71b3ddb87df609afd7edde15324ab9720f9cd537f4aae95d158c7eeb53",
+    "rtl/ick_compact_store.sv": "96c72e02361c249e377218050a9c45d1577e99bb9d317e2e375a6ed19d1647d5",
+    "tests/edge_tb.sv": "5b7cae31153b5decc75bcc26945f2c4cb5bffba681890d5d3b0418090b71bacd",
+    "tools/edge_padding_energy.py": "cad640a027db92dee54c02d99f75732521f301f5ebbfec5fdaf6f844d38b591d",
+    "tools/edge_boundary.py": "bcf0c08753802981d8ec9d90ff5fa40dcd71d25a1dac651112f8d5608ee456c5",
+    "tools/shared_power.py": "e97b6e15c20073902145dd3adf97df55d7d77df95b7561839b859b1fb4a32d2f",
+    "tools/shared_relay.py": "f0dd525ea9564e631299918bf3d23b2ba92d6ba534b81f6d34cc8b57628a57cf",
+    "tools/isolation_energy.py": "8dca086c15447ebbd4566e7f59afe3ee5ca1340bd33b8ddcb36d9bc38f265dc9",
+    "tools/shared_bench.py": "d7d71d407449ae847c1b12eca94a3d00ebef52b41583f1593cb7a7734eb068ef",
+    "tools/shared_map.py": "e0011056d441f4301a8c89c7b181ff034e33f288abac23b127f8264095c6fa3b",
+    "results/compact_store.json": "5adf8f4da277738fbfe93f2aedc03f47ccc0ae615e383cf39ee77737ad794834",
+    "results/shared_fixtures.json": "d48c3c96b8d286b2083d5dc0259a4c573b82788c401c4026baa360e6a3ea9429"
+  },
+  "lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "macro_sha256": "768fff11c01f97f6385b5512cd48bf6891765caa73f1c6bada12f3044b8284a0",
+  "fixture_sha256": "e9567d9fc3bd8b946a03695317b9b8da2060be874385952b88957b37fbfbb4f4",
+  "mapped_sha256": "f7955b984e00109e9e9f96da6a51526c464711a049aa695026b0679593871d32",
+  "transform": {
+    "identity": "CLKBUF_X1",
+    "depths": {
+      "a_data": 16,
+      "a_scale": 16,
+      "a_epoch": 15,
+      "a_window": 15,
+      "a_count": 15,
+      "a_last": 12,
+      "a_ok": 12,
+      "a_seq": 12,
+      "a_valid": 12,
+      "allow_fill": 12,
+      "rst_n": 10,
+      "rd_en": 12,
+      "rd_addr": 12
+    },
+    "count": 21840,
+    "area_um2": 17428.32,
+    "sha256": "9efde4bc86a10d3e390e04e95e903ea299d67d2ca3ccf3621a9bfb9986313e52",
+    "script_sha256": "bcf0c08753802981d8ec9d90ff5fa40dcd71d25a1dac651112f8d5608ee456c5"
+  },
+  "port_widths": {
+    "a_data": 1024,
+    "a_scale": 256,
+    "a_epoch": 32,
+    "a_window": 32,
+    "a_count": 6,
+    "a_last": 1,
+    "a_ok": 1,
+    "a_seq": 10,
+    "a_valid": 1,
+    "allow_fill": 1,
+    "rst_n": 1,
+    "rd_en": 1,
+    "rd_addr": 10
+  },
+  "modeled_count": 20480,
+  "modeled_area_um2": 16343.04,
+  "unit_area_um2": 0.798,
+  "cell_leak_nW": {
+    "low": 12.76341,
+    "high": 9.664776,
+    "average": 11.214093
+  },
+  "modeled_leak_uW": {
+    "low": 261.3946368,
+    "high": 197.93461248000003,
+    "average": 229.66462464
+  },
+  "input_pin_fF": 0.77983,
+  "terminal_min_fF": 0.918145,
+  "terminal_max_fF": 10.0,
+  "input_slew_ns": 0.05,
+  "period_ns": 4.0,
+  "voltage_V": 1.1,
+  "fill_cycles": 256,
+  "execute_cycles": 4123,
+  "layer": 0,
+  "tokens_per_wave": 8,
+  "scenarios": [
+    {
+      "extra_wire_fF_per_output": 0.0,
+      "min_delay_ns": 0.41041455675741567,
+      "max_delay_ns": 0.43637946962413604,
+      "random_idle_dynamic_per_cycle_nJ": 0.02368096914929297,
+      "alternate_idle_dynamic_per_cycle_nJ": 0.04736193829858594,
+      "profiles": {
+        "packet_zero": [
+          {
+            "wave": 0,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65814.0,
+                "fall": 65303.0,
+                "internal_nJ": 3.855262256374275,
+                "pin_nJ": 0.9897700306648035,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 4060.0,
+                "fall": 4060.0,
+                "internal_nJ": 0.23989532827442225,
+                "pin_nJ": 0.061295885727999974,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 5.146223501041501,
+            "ones_bit_cycles": 135160.0,
+            "final_ones": 511.0,
+            "fill_leak_nJ": 0.24086418031104,
+            "hold_leak_per_cycle_nJ": 0.0009442408208640001,
+            "total_with_quiet_execution_nJ": 9.280192585774813,
+            "first_w_wait_leak_nJ": 3.62588475211776
+          },
+          {
+            "wave": 1,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65496.0,
+                "fall": 65482.0,
+                "internal_nJ": 3.8546462939555974,
+                "pin_nJ": 0.9887207538032031,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 4044.0,
+                "fall": 4044.0,
+                "internal_nJ": 0.23894779606095862,
+                "pin_nJ": 0.06105432558719998,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 5.143369169406959,
+            "ones_bit_cycles": 134727.0,
+            "final_ones": 525.0,
+            "fill_leak_nJ": 0.24095004965644803,
+            "hold_leak_per_cycle_nJ": 0.0009414644448,
+            "total_with_quiet_execution_nJ": 9.265977124973807,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 2,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65540.0,
+                "fall": 65597.0,
+                "internal_nJ": 3.8598232321777073,
+                "pin_nJ": 0.9899210057528007,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 4036.0,
+                "fall": 4036.0,
+                "internal_nJ": 0.2384803617770236,
+                "pin_nJ": 0.06093354551680002,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 5.149158145224332,
+            "ones_bit_cycles": 134074.0,
+            "final_ones": 468.0,
+            "fill_leak_nJ": 0.24107954776857604,
+            "hold_leak_per_cycle_nJ": 0.000952768261632,
+            "total_with_quiet_execution_nJ": 9.318501235701644,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 3,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65685.0,
+                "fall": 65645.0,
+                "internal_nJ": 3.864856158755622,
+                "pin_nJ": 0.9913779153520041,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 4036.0,
+                "fall": 4036.0,
+                "internal_nJ": 0.23848040230873124,
+                "pin_nJ": 0.060933545516799956,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 5.155648021933158,
+            "ones_bit_cycles": 134080.0,
+            "final_ones": 508.0,
+            "fill_leak_nJ": 0.24107835789312002,
+            "hold_leak_per_cycle_nJ": 0.0009448357585920001,
+            "total_with_quiet_execution_nJ": 9.292284212501094,
+            "first_w_wait_leak_nJ": 0.0
+          }
+        ],
+        "hold_scale": [
+          {
+            "wave": 0,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65814.0,
+                "fall": 65303.0,
+                "internal_nJ": 3.855262256374275,
+                "pin_nJ": 0.9897700306648035,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 1600.0,
+                "fall": 1476.0,
+                "internal_nJ": 0.08997658813373252,
+                "pin_nJ": 0.023219968534399983,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 4.958228843707212,
+            "ones_bit_cycles": 163580.0,
+            "final_ones": 635.0,
+            "fill_leak_nJ": 0.23522813690112002,
+            "hold_leak_per_cycle_nJ": 0.0009196500614400002,
+            "total_with_quiet_execution_nJ": 8.985174183925452,
+            "first_w_wait_leak_nJ": 3.5314562359296007
+          },
+          {
+            "wave": 1,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65496.0,
+                "fall": 65482.0,
+                "internal_nJ": 3.8546462939555974,
+                "pin_nJ": 0.9887207538032031,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 1573.0,
+                "fall": 1578.0,
+                "internal_nJ": 0.09309993645921985,
+                "pin_nJ": 0.023786125114399943,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 4.96025310933242,
+            "ones_bit_cycles": 163035.0,
+            "final_ones": 644.0,
+            "fill_leak_nJ": 0.23533621725504,
+            "hold_leak_per_cycle_nJ": 0.0009178652482560001,
+            "total_with_quiet_execution_nJ": 8.979947745146948,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 2,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65540.0,
+                "fall": 65597.0,
+                "internal_nJ": 3.8598232321777073,
+                "pin_nJ": 0.9899210057528007,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 1602.0,
+                "fall": 1601.0,
+                "internal_nJ": 0.09459331665847957,
+                "pin_nJ": 0.024178660343199924,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 4.968516214932188,
+            "ones_bit_cycles": 162326.0,
+            "final_ones": 588.0,
+            "fill_leak_nJ": 0.23547682087142405,
+            "hold_leak_per_cycle_nJ": 0.0009289707525120001,
+            "total_with_quiet_execution_nJ": 9.034139448410588,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 3,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65685.0,
+                "fall": 65645.0,
+                "internal_nJ": 3.864856158755622,
+                "pin_nJ": 0.9913779153520041,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 1530.0,
+                "fall": 1532.0,
+                "internal_nJ": 0.09044964447639794,
+                "pin_nJ": 0.023114285972799964,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 4.969798004556824,
+            "ones_bit_cycles": 162332.0,
+            "final_ones": 626.0,
+            "fill_leak_nJ": 0.23547563099596802,
+            "hold_leak_per_cycle_nJ": 0.0009214348746240001,
+            "total_with_quiet_execution_nJ": 9.004349623627546,
+            "first_w_wait_leak_nJ": 0.0
+          }
+        ],
+        "random_unused_scale": [
+          {
+            "wave": 0,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65814.0,
+                "fall": 65303.0,
+                "internal_nJ": 3.855262256374275,
+                "pin_nJ": 0.9897700306648035,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 16450.5,
+                "fall": 16322.5,
+                "internal_nJ": 0.9672654272635686,
+                "pin_nJ": 0.2473953279511971,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 6.059693042253844,
+            "ones_bit_cycles": 163832.0,
+            "final_ones": 639.0,
+            "fill_leak_nJ": 0.23517816213196804,
+            "hold_leak_per_cycle_nJ": 0.0009188568111360001,
+            "total_with_quiet_execution_nJ": 10.08331783669954,
+            "first_w_wait_leak_nJ": 3.5284101547622404
+          },
+          {
+            "wave": 1,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65496.0,
+                "fall": 65482.0,
+                "internal_nJ": 3.8546462939555974,
+                "pin_nJ": 0.9887207538032031,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 16384.0,
+                "fall": 16384.0,
+                "internal_nJ": 0.9680179409661182,
+                "pin_nJ": 0.2473575841791967,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 6.058742572904115,
+            "ones_bit_cycles": 163399.0,
+            "final_ones": 653.0,
+            "fill_leak_nJ": 0.235264031477376,
+            "hold_leak_per_cycle_nJ": 0.0009160804350720001,
+            "total_with_quiet_execution_nJ": 10.071006238183347,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 2,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65540.0,
+                "fall": 65597.0,
+                "internal_nJ": 3.8598232321777073,
+                "pin_nJ": 0.9899210057528007,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 16384.0,
+                "fall": 16384.0,
+                "internal_nJ": 0.9680179409661182,
+                "pin_nJ": 0.2473575841791967,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 6.065119763075823,
+            "ones_bit_cycles": 162746.0,
+            "final_ones": 596.0,
+            "fill_leak_nJ": 0.23539352958950402,
+            "hold_leak_per_cycle_nJ": 0.0009273842519040001,
+            "total_with_quiet_execution_nJ": 10.124118563265519,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 3,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65685.0,
+                "fall": 65645.0,
+                "internal_nJ": 3.864856158755622,
+                "pin_nJ": 0.9913779153520041,
+                "wire_nJ": 0.0
+              },
+              {
+                "port": "a_scale",
+                "rise": 16384.0,
+                "fall": 16384.0,
+                "internal_nJ": 0.9680179409661182,
+                "pin_nJ": 0.2473575841791967,
+                "wire_nJ": 0.0
+              }
+            ],
+            "fill_dynamic_nJ": 6.071609599252941,
+            "ones_bit_cycles": 162752.0,
+            "final_ones": 636.0,
+            "fill_leak_nJ": 0.23539233971404805,
+            "hold_leak_per_cycle_nJ": 0.0009194517488640001,
+            "total_with_quiet_execution_nJ": 10.097901499533261,
+            "first_w_wait_leak_nJ": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "extra_wire_fF_per_output": 1.0,
+      "min_delay_ns": 0.47777425670359125,
+      "max_delay_ns": 0.5083100837134044,
+      "random_idle_dynamic_per_cycle_nJ": 0.030808529681045,
+      "alternate_idle_dynamic_per_cycle_nJ": 0.06161705936209,
+      "profiles": {
+        "packet_zero": [
+          {
+            "wave": 0,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65814.0,
+                "fall": 65303.0,
+                "internal_nJ": 4.04757459180727,
+                "pin_nJ": 0.9897700306648035,
+                "wire_nJ": 1.2692125600000017
+              },
+              {
+                "port": "a_scale",
+                "rise": 4060.0,
+                "fall": 4060.0,
+                "internal_nJ": 0.2513527038479752,
+                "pin_nJ": 0.061295885727999974,
+                "wire_nJ": 0.0786015999999998
+              }
+            ],
+            "fill_dynamic_nJ": 6.697807372048049,
+            "ones_bit_cycles": 135160.0,
+            "final_ones": 511.0,
+            "fill_leak_nJ": 0.24086418031104,
+            "hold_leak_per_cycle_nJ": 0.0009442408208640001,
+            "total_with_quiet_execution_nJ": 10.831776456781363,
+            "first_w_wait_leak_nJ": 3.62588475211776
+          },
+          {
+            "wave": 1,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65496.0,
+                "fall": 65482.0,
+                "internal_nJ": 4.04692680380851,
+                "pin_nJ": 0.9887207538032031,
+                "wire_nJ": 1.2678670399999985
+              },
+              {
+                "port": "a_scale",
+                "rise": 4044.0,
+                "fall": 4044.0,
+                "internal_nJ": 0.2503606360322028,
+                "pin_nJ": 0.06105432558719998,
+                "wire_nJ": 0.07829183999999986
+              }
+            ],
+            "fill_dynamic_nJ": 6.693221399231114,
+            "ones_bit_cycles": 134727.0,
+            "final_ones": 525.0,
+            "fill_leak_nJ": 0.24095004965644803,
+            "hold_leak_per_cycle_nJ": 0.0009414644448,
+            "total_with_quiet_execution_nJ": 10.815829354797962,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 2,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65540.0,
+                "fall": 65597.0,
+                "internal_nJ": 4.052361503167373,
+                "pin_nJ": 0.9899210057528007,
+                "wire_nJ": 1.26940616
+              },
+              {
+                "port": "a_scale",
+                "rise": 4036.0,
+                "fall": 4036.0,
+                "internal_nJ": 0.2498691729006161,
+                "pin_nJ": 0.06093354551680002,
+                "wire_nJ": 0.07813695999999982
+              }
+            ],
+            "fill_dynamic_nJ": 6.70062834733759,
+            "ones_bit_cycles": 134074.0,
+            "final_ones": 468.0,
+            "fill_leak_nJ": 0.24107954776857604,
+            "hold_leak_per_cycle_nJ": 0.000952768261632,
+            "total_with_quiet_execution_nJ": 10.869971437814902,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 3,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65685.0,
+                "fall": 65645.0,
+                "internal_nJ": 4.0576285235350555,
+                "pin_nJ": 0.9913779153520041,
+                "wire_nJ": 1.271274400000001
+              },
+              {
+                "port": "a_scale",
+                "rise": 4036.0,
+                "fall": 4036.0,
+                "internal_nJ": 0.24986901444102916,
+                "pin_nJ": 0.060933545516799956,
+                "wire_nJ": 0.07813695999999987
+              }
+            ],
+            "fill_dynamic_nJ": 6.70922035884489,
+            "ones_bit_cycles": 134080.0,
+            "final_ones": 508.0,
+            "fill_leak_nJ": 0.24107835789312002,
+            "hold_leak_per_cycle_nJ": 0.0009448357585920001,
+            "total_with_quiet_execution_nJ": 10.845856549412826,
+            "first_w_wait_leak_nJ": 0.0
+          }
+        ],
+        "hold_scale": [
+          {
+            "wave": 0,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65814.0,
+                "fall": 65303.0,
+                "internal_nJ": 4.04757459180727,
+                "pin_nJ": 0.9897700306648035,
+                "wire_nJ": 1.2692125600000017
+              },
+              {
+                "port": "a_scale",
+                "rise": 1600.0,
+                "fall": 1476.0,
+                "internal_nJ": 0.09429198634609413,
+                "pin_nJ": 0.023219968534399983,
+                "wire_nJ": 0.029775679999999943
+              }
+            ],
+            "fill_dynamic_nJ": 6.453844817352569,
+            "ones_bit_cycles": 163580.0,
+            "final_ones": 635.0,
+            "fill_leak_nJ": 0.23522813690112002,
+            "hold_leak_per_cycle_nJ": 0.0009196500614400002,
+            "total_with_quiet_execution_nJ": 10.480790157570809,
+            "first_w_wait_leak_nJ": 3.5314562359296007
+          },
+          {
+            "wave": 1,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65496.0,
+                "fall": 65482.0,
+                "internal_nJ": 4.04692680380851,
+                "pin_nJ": 0.9887207538032031,
+                "wire_nJ": 1.2678670399999985
+              },
+              {
+                "port": "a_scale",
+                "rise": 1573.0,
+                "fall": 1578.0,
+                "internal_nJ": 0.0975630523340226,
+                "pin_nJ": 0.023786125114399943,
+                "wire_nJ": 0.030501679999999913
+              }
+            ],
+            "fill_dynamic_nJ": 6.455365455060134,
+            "ones_bit_cycles": 163035.0,
+            "final_ones": 644.0,
+            "fill_leak_nJ": 0.23533621725504,
+            "hold_leak_per_cycle_nJ": 0.0009178652482560001,
+            "total_with_quiet_execution_nJ": 10.475060090874663,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 2,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65540.0,
+                "fall": 65597.0,
+                "internal_nJ": 4.052361503167373,
+                "pin_nJ": 0.9899210057528007,
+                "wire_nJ": 1.26940616
+              },
+              {
+                "port": "a_scale",
+                "rise": 1602.0,
+                "fall": 1601.0,
+                "internal_nJ": 0.09912786821355378,
+                "pin_nJ": 0.024178660343199924,
+                "wire_nJ": 0.03100503999999987
+              }
+            ],
+            "fill_dynamic_nJ": 6.466000237476927,
+            "ones_bit_cycles": 162326.0,
+            "final_ones": 588.0,
+            "fill_leak_nJ": 0.23547682087142405,
+            "hold_leak_per_cycle_nJ": 0.0009289707525120001,
+            "total_with_quiet_execution_nJ": 10.531623470955328,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 3,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65685.0,
+                "fall": 65645.0,
+                "internal_nJ": 4.0576285235350555,
+                "pin_nJ": 0.9913779153520041,
+                "wire_nJ": 1.271274400000001
+              },
+              {
+                "port": "a_scale",
+                "rise": 1530.0,
+                "fall": 1532.0,
+                "internal_nJ": 0.0947860181611649,
+                "pin_nJ": 0.023114285972799964,
+                "wire_nJ": 0.029640159999999922
+              }
+            ],
+            "fill_dynamic_nJ": 6.467821303021025,
+            "ones_bit_cycles": 162332.0,
+            "final_ones": 626.0,
+            "fill_leak_nJ": 0.23547563099596802,
+            "hold_leak_per_cycle_nJ": 0.0009214348746240001,
+            "total_with_quiet_execution_nJ": 10.502372922091746,
+            "first_w_wait_leak_nJ": 0.0
+          }
+        ],
+        "random_unused_scale": [
+          {
+            "wave": 0,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65814.0,
+                "fall": 65303.0,
+                "internal_nJ": 4.04757459180727,
+                "pin_nJ": 0.9897700306648035,
+                "wire_nJ": 1.2692125600000017
+              },
+              {
+                "port": "a_scale",
+                "rise": 16450.5,
+                "fall": 16322.5,
+                "internal_nJ": 1.0134976183928124,
+                "pin_nJ": 0.2473953279511971,
+                "wire_nJ": 0.31724263999999874
+              }
+            ],
+            "fill_dynamic_nJ": 7.884692768816083,
+            "ones_bit_cycles": 163832.0,
+            "final_ones": 639.0,
+            "fill_leak_nJ": 0.23517816213196804,
+            "hold_leak_per_cycle_nJ": 0.0009188568111360001,
+            "total_with_quiet_execution_nJ": 11.90831756326178,
+            "first_w_wait_leak_nJ": 3.5284101547622404
+          },
+          {
+            "wave": 1,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65496.0,
+                "fall": 65482.0,
+                "internal_nJ": 4.04692680380851,
+                "pin_nJ": 0.9887207538032031,
+                "wire_nJ": 1.2678670399999985
+              },
+              {
+                "port": "a_scale",
+                "rise": 16384.0,
+                "fall": 16384.0,
+                "internal_nJ": 1.014284508891762,
+                "pin_nJ": 0.2473575841791967,
+                "wire_nJ": 0.3171942399999997
+              }
+            ],
+            "fill_dynamic_nJ": 7.88235093068267,
+            "ones_bit_cycles": 163399.0,
+            "final_ones": 653.0,
+            "fill_leak_nJ": 0.235264031477376,
+            "hold_leak_per_cycle_nJ": 0.0009160804350720001,
+            "total_with_quiet_execution_nJ": 11.894614595961901,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 2,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65540.0,
+                "fall": 65597.0,
+                "internal_nJ": 4.052361503167373,
+                "pin_nJ": 0.9899210057528007,
+                "wire_nJ": 1.26940616
+              },
+              {
+                "port": "a_scale",
+                "rise": 16384.0,
+                "fall": 16384.0,
+                "internal_nJ": 1.014284508891762,
+                "pin_nJ": 0.2473575841791967,
+                "wire_nJ": 0.3171942399999997
+              }
+            ],
+            "fill_dynamic_nJ": 7.890525001991132,
+            "ones_bit_cycles": 162746.0,
+            "final_ones": 596.0,
+            "fill_leak_nJ": 0.23539352958950402,
+            "hold_leak_per_cycle_nJ": 0.0009273842519040001,
+            "total_with_quiet_execution_nJ": 11.949523802180828,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 3,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65685.0,
+                "fall": 65645.0,
+                "internal_nJ": 4.0576285235350555,
+                "pin_nJ": 0.9913779153520041,
+                "wire_nJ": 1.271274400000001
+              },
+              {
+                "port": "a_scale",
+                "rise": 16384.0,
+                "fall": 16384.0,
+                "internal_nJ": 1.014284508891762,
+                "pin_nJ": 0.2473575841791967,
+                "wire_nJ": 0.3171942399999997
+              }
+            ],
+            "fill_dynamic_nJ": 7.899117171958019,
+            "ones_bit_cycles": 162752.0,
+            "final_ones": 636.0,
+            "fill_leak_nJ": 0.23539233971404805,
+            "hold_leak_per_cycle_nJ": 0.0009194517488640001,
+            "total_with_quiet_execution_nJ": 11.92540907223834,
+            "first_w_wait_leak_nJ": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "extra_wire_fF_per_output": 5.0,
+      "min_delay_ns": 0.7000111292885107,
+      "max_delay_ns": 0.7561742471851767,
+      "random_idle_dynamic_per_cycle_nJ": 0.05643036154619507,
+      "alternate_idle_dynamic_per_cycle_nJ": 0.11286072309239013,
+      "profiles": {
+        "packet_zero": [
+          {
+            "wave": 0,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65814.0,
+                "fall": 65303.0,
+                "internal_nJ": 4.22064160647757,
+                "pin_nJ": 0.9897700306648035,
+                "wire_nJ": 6.346062800000016
+              },
+              {
+                "port": "a_scale",
+                "rise": 4060.0,
+                "fall": 4060.0,
+                "internal_nJ": 0.26177030659311196,
+                "pin_nJ": 0.061295885727999974,
+                "wire_nJ": 0.39300799999999986
+              }
+            ],
+            "fill_dynamic_nJ": 12.272548629463502,
+            "ones_bit_cycles": 135160.0,
+            "final_ones": 511.0,
+            "fill_leak_nJ": 0.24086418031104,
+            "hold_leak_per_cycle_nJ": 0.0009442408208640001,
+            "total_with_quiet_execution_nJ": 16.406517714196813,
+            "first_w_wait_leak_nJ": 3.62588475211776
+          },
+          {
+            "wave": 1,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65496.0,
+                "fall": 65482.0,
+                "internal_nJ": 4.220031164088012,
+                "pin_nJ": 0.9887207538032031,
+                "wire_nJ": 6.339335199999996
+              },
+              {
+                "port": "a_scale",
+                "rise": 4044.0,
+                "fall": 4044.0,
+                "internal_nJ": 0.26073873055865177,
+                "pin_nJ": 0.06105432558719998,
+                "wire_nJ": 0.3914591999999996
+              }
+            ],
+            "fill_dynamic_nJ": 12.261339374037062,
+            "ones_bit_cycles": 134727.0,
+            "final_ones": 525.0,
+            "fill_leak_nJ": 0.24095004965644803,
+            "hold_leak_per_cycle_nJ": 0.0009414644448,
+            "total_with_quiet_execution_nJ": 16.38394732960391,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 2,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65540.0,
+                "fall": 65597.0,
+                "internal_nJ": 4.225707501518089,
+                "pin_nJ": 0.9899210057528007,
+                "wire_nJ": 6.347030800000009
+              },
+              {
+                "port": "a_scale",
+                "rise": 4036.0,
+                "fall": 4036.0,
+                "internal_nJ": 0.2602228972198362,
+                "pin_nJ": 0.06093354551680002,
+                "wire_nJ": 0.3906847999999993
+              }
+            ],
+            "fill_dynamic_nJ": 12.274500550007534,
+            "ones_bit_cycles": 134074.0,
+            "final_ones": 468.0,
+            "fill_leak_nJ": 0.24107954776857604,
+            "hold_leak_per_cycle_nJ": 0.000952768261632,
+            "total_with_quiet_execution_nJ": 16.443843640484847,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 3,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65685.0,
+                "fall": 65645.0,
+                "internal_nJ": 4.231173305675673,
+                "pin_nJ": 0.9913779153520041,
+                "wire_nJ": 6.356371999999997
+              },
+              {
+                "port": "a_scale",
+                "rise": 4036.0,
+                "fall": 4036.0,
+                "internal_nJ": 0.2602229487946072,
+                "pin_nJ": 0.060933545516799956,
+                "wire_nJ": 0.39068479999999955
+              }
+            ],
+            "fill_dynamic_nJ": 12.290764515339081,
+            "ones_bit_cycles": 134080.0,
+            "final_ones": 508.0,
+            "fill_leak_nJ": 0.24107835789312002,
+            "hold_leak_per_cycle_nJ": 0.0009448357585920001,
+            "total_with_quiet_execution_nJ": 16.42740070590702,
+            "first_w_wait_leak_nJ": 0.0
+          }
+        ],
+        "hold_scale": [
+          {
+            "wave": 0,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65814.0,
+                "fall": 65303.0,
+                "internal_nJ": 4.22064160647757,
+                "pin_nJ": 0.9897700306648035,
+                "wire_nJ": 6.346062800000016
+              },
+              {
+                "port": "a_scale",
+                "rise": 1600.0,
+                "fall": 1476.0,
+                "internal_nJ": 0.09819771632351915,
+                "pin_nJ": 0.023219968534399983,
+                "wire_nJ": 0.1488783999999999
+              }
+            ],
+            "fill_dynamic_nJ": 11.826770522000308,
+            "ones_bit_cycles": 163580.0,
+            "final_ones": 635.0,
+            "fill_leak_nJ": 0.23522813690112002,
+            "hold_leak_per_cycle_nJ": 0.0009196500614400002,
+            "total_with_quiet_execution_nJ": 15.85371586221855,
+            "first_w_wait_leak_nJ": 3.5314562359296007
+          },
+          {
+            "wave": 1,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65496.0,
+                "fall": 65482.0,
+                "internal_nJ": 4.220031164088012,
+                "pin_nJ": 0.9887207538032031,
+                "wire_nJ": 6.339335199999996
+              },
+              {
+                "port": "a_scale",
+                "rise": 1573.0,
+                "fall": 1578.0,
+                "internal_nJ": 0.10162048984590843,
+                "pin_nJ": 0.023786125114399943,
+                "wire_nJ": 0.15250840000000002
+              }
+            ],
+            "fill_dynamic_nJ": 11.826002132851519,
+            "ones_bit_cycles": 163035.0,
+            "final_ones": 644.0,
+            "fill_leak_nJ": 0.23533621725504,
+            "hold_leak_per_cycle_nJ": 0.0009178652482560001,
+            "total_with_quiet_execution_nJ": 15.845696768666048,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 2,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65540.0,
+                "fall": 65597.0,
+                "internal_nJ": 4.225707501518089,
+                "pin_nJ": 0.9899210057528007,
+                "wire_nJ": 6.347030800000009
+              },
+              {
+                "port": "a_scale",
+                "rise": 1602.0,
+                "fall": 1601.0,
+                "internal_nJ": 0.10325004079315726,
+                "pin_nJ": 0.024178660343199924,
+                "wire_nJ": 0.15502520000000006
+              }
+            ],
+            "fill_dynamic_nJ": 11.845113208407255,
+            "ones_bit_cycles": 162326.0,
+            "final_ones": 588.0,
+            "fill_leak_nJ": 0.23547682087142405,
+            "hold_leak_per_cycle_nJ": 0.0009289707525120001,
+            "total_with_quiet_execution_nJ": 15.910736441885657,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 3,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65685.0,
+                "fall": 65645.0,
+                "internal_nJ": 4.231173305675673,
+                "pin_nJ": 0.9913779153520041,
+                "wire_nJ": 6.356371999999997
+              },
+              {
+                "port": "a_scale",
+                "rise": 1530.0,
+                "fall": 1532.0,
+                "internal_nJ": 0.0987280804327588,
+                "pin_nJ": 0.023114285972799964,
+                "wire_nJ": 0.14820080000000005
+              }
+            ],
+            "fill_dynamic_nJ": 11.848966387433233,
+            "ones_bit_cycles": 162332.0,
+            "final_ones": 626.0,
+            "fill_leak_nJ": 0.23547563099596802,
+            "hold_leak_per_cycle_nJ": 0.0009214348746240001,
+            "total_with_quiet_execution_nJ": 15.883518006503953,
+            "first_w_wait_leak_nJ": 0.0
+          }
+        ],
+        "random_unused_scale": [
+          {
+            "wave": 0,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65814.0,
+                "fall": 65303.0,
+                "internal_nJ": 4.22064160647757,
+                "pin_nJ": 0.9897700306648035,
+                "wire_nJ": 6.346062800000016
+              },
+              {
+                "port": "a_scale",
+                "rise": 16450.5,
+                "fall": 16322.5,
+                "internal_nJ": 1.0555225692092938,
+                "pin_nJ": 0.2473953279511971,
+                "wire_nJ": 1.5862132
+              }
+            ],
+            "fill_dynamic_nJ": 14.44560553430288,
+            "ones_bit_cycles": 163832.0,
+            "final_ones": 639.0,
+            "fill_leak_nJ": 0.23517816213196804,
+            "hold_leak_per_cycle_nJ": 0.0009188568111360001,
+            "total_with_quiet_execution_nJ": 18.469230328748576,
+            "first_w_wait_leak_nJ": 3.5284101547622404
+          },
+          {
+            "wave": 1,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65496.0,
+                "fall": 65482.0,
+                "internal_nJ": 4.220031164088012,
+                "pin_nJ": 0.9887207538032031,
+                "wire_nJ": 6.339335199999996
+              },
+              {
+                "port": "a_scale",
+                "rise": 16384.0,
+                "fall": 16384.0,
+                "internal_nJ": 1.0563584799473165,
+                "pin_nJ": 0.2473575841791967,
+                "wire_nJ": 1.5859712000000106
+              }
+            ],
+            "fill_dynamic_nJ": 14.437774382017734,
+            "ones_bit_cycles": 163399.0,
+            "final_ones": 653.0,
+            "fill_leak_nJ": 0.235264031477376,
+            "hold_leak_per_cycle_nJ": 0.0009160804350720001,
+            "total_with_quiet_execution_nJ": 18.450038047296967,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 2,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65540.0,
+                "fall": 65597.0,
+                "internal_nJ": 4.225707501518089,
+                "pin_nJ": 0.9899210057528007,
+                "wire_nJ": 6.347030800000009
+              },
+              {
+                "port": "a_scale",
+                "rise": 16384.0,
+                "fall": 16384.0,
+                "internal_nJ": 1.0563584799473165,
+                "pin_nJ": 0.2473575841791967,
+                "wire_nJ": 1.5859712000000106
+              }
+            ],
+            "fill_dynamic_nJ": 14.452346571397422,
+            "ones_bit_cycles": 162746.0,
+            "final_ones": 596.0,
+            "fill_leak_nJ": 0.23539352958950402,
+            "hold_leak_per_cycle_nJ": 0.0009273842519040001,
+            "total_with_quiet_execution_nJ": 18.51134537158712,
+            "first_w_wait_leak_nJ": 0.0
+          },
+          {
+            "wave": 3,
+            "ports": [
+              {
+                "port": "a_data",
+                "rise": 65685.0,
+                "fall": 65645.0,
+                "internal_nJ": 4.231173305675673,
+                "pin_nJ": 0.9913779153520041,
+                "wire_nJ": 6.356371999999997
+              },
+              {
+                "port": "a_scale",
+                "rise": 16384.0,
+                "fall": 16384.0,
+                "internal_nJ": 1.0563584799473165,
+                "pin_nJ": 0.2473575841791967,
+                "wire_nJ": 1.5859712000000106
+              }
+            ],
+            "fill_dynamic_nJ": 14.468610485154198,
+            "ones_bit_cycles": 162752.0,
+            "final_ones": 636.0,
+            "fill_leak_nJ": 0.23539233971404805,
+            "hold_leak_per_cycle_nJ": 0.0009194517488640001,
+            "total_with_quiet_execution_nJ": 18.494902385434518,
+            "first_w_wait_leak_nJ": 0.0
+          }
+        ]
+      }
+    }
+  ],
+  "stage": "insertion",
+  "initial_w_wait_cycles": 3840,
+  "postroute": false,
+  "includes_control": false,
+  "signoff": false
+}

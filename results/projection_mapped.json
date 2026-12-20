@@ -1,0 +1,16 @@
+{
+  "generic_logic_cells": 46478,
+  "generic_ff": 3049,
+  "ram": [],
+  "ram_bits": 0,
+  "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+  "rtl_sha256": "900e37b552ec3e6e1905e46ce41711ec90fdb55f7915caed7852f3c8d4925c7d",
+  "buffer_implementation": "registers",
+  "top": "ick_projection",
+  "logic_area_um2": 56107.646,
+  "abc_delay_ps": 2745.14,
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "abc_script": "strash; dc2; strash; &get -n; &nf; &put; buffer; upsize; dnsize; stime -p",
+  "abc_constraints": "set_driving_cell BUF_X1\nset_load 3.898\n",
+  "netlist_sha256": "682c1586b9b058c5b75a09fcbf0e6b8e123d3b6a860ed3d45542e9ea865751cd"
+}

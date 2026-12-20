@@ -1,0 +1,366 @@
+{
+  "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+  "sha256": {
+    "rtl/ick_shared_flow.sv": "a5f743b23bfb8afa7c597565b5a1e1ccb2edba42768afc143cbddb7f61d1b8c5",
+    "formal/shared_properties.sv": "c451c4440b2a9621a312d6fec87f00664f01c936f2b8706fd3f074dcf980efd5",
+    "tests/shared_formal_tb.sv": "be73568e5ba42096ef32fc9775b6aea1f9fc3493f43c9e261eeee5b8a39debd8",
+    "tools/shared_formal.py": "bd1d35f93dcd4c1861c362d25b67b68f9e45a757ab767d25a1854419888527f5"
+  },
+  "clusters": 8,
+  "runs": [
+    {
+      "relay": 0,
+      "safety": {
+        "method": "Yosys SAT temporal induction",
+        "induction_length": 1,
+        "base_case": "pass",
+        "induction_step": "pass",
+        "unbounded_safety": true,
+        "enabled": "after synchronous active-low reset",
+        "invariants": [
+          "reset_ok",
+          "counts_ok",
+          "issue_ok",
+          "order_ok",
+          "aligned_ok",
+          "hold_ok",
+          "delivery_ok",
+          "barrier_ok",
+          "progress_ok"
+        ],
+        "input_assumptions": [
+          "run implies rst_n and a nonempty membership mask",
+          "mask stable on successive run cycles, including wave boundaries"
+        ]
+      },
+      "sat_witness": {
+        "method": "Independent SAT existence query",
+        "steps": 16,
+        "reachable": true,
+        "overrides": {
+          "1": {
+            "run": 0,
+            "rst_n": 0
+          },
+          "2": {
+            "started": 1,
+            "a_read": 1,
+            "w_read": 1,
+            "step": 0
+          },
+          "3": {
+            "a_read": 1,
+            "w_read": 1,
+            "step": 1
+          },
+          "4": {
+            "can_take": 127,
+            "pending": 0,
+            "loaded": 1,
+            "seq_out": 1,
+            "advance": 0,
+            "step": 0,
+            "w_read": 0,
+            "a_read": 0
+          },
+          "5": {
+            "can_take": 127,
+            "pending": 0,
+            "loaded": 1,
+            "seq_out": 1,
+            "advance": 0,
+            "step": 0,
+            "w_read": 0,
+            "a_read": 0
+          },
+          "6": {
+            "allow_read": 0,
+            "step": 1,
+            "seq_out": 1,
+            "a_read": 0,
+            "w_read": 0
+          },
+          "7": {
+            "a_read": 1,
+            "w_read": 1,
+            "step": 0
+          },
+          "8": {
+            "run": 0,
+            "step": 0,
+            "a_read": 0,
+            "w_read": 0
+          },
+          "9": {
+            "members": 129,
+            "allow_read": 0,
+            "produced": 255,
+            "last_row": 255,
+            "sink_ready": 127,
+            "valid": 129,
+            "take": 1,
+            "wave_done": 0
+          },
+          "10": {
+            "members": 129,
+            "allow_read": 0,
+            "produced": 255,
+            "last_row": 255,
+            "sink_ready": 127,
+            "valid": 128,
+            "take": 0,
+            "wave_done": 0
+          },
+          "11": {
+            "members": 129,
+            "allow_read": 0,
+            "produced": 255,
+            "last_row": 255,
+            "sink_ready": 0,
+            "valid": 128,
+            "take": 0,
+            "wave_done": 0
+          },
+          "12": {
+            "members": 129,
+            "allow_read": 0,
+            "produced": 255,
+            "last_row": 255,
+            "sink_ready": 255,
+            "valid": 128,
+            "take": 128,
+            "wave_done": 1
+          },
+          "13": {
+            "members": 129,
+            "allow_read": 0,
+            "produced": 255,
+            "last_row": 255,
+            "sink_ready": 1,
+            "valid": 129,
+            "take": 1,
+            "wave_done": 0
+          },
+          "14": {
+            "run": 0,
+            "wave_done": 0,
+            "valid": 0
+          },
+          "15": {
+            "a_read": 1,
+            "a_addr": 0
+          },
+          "16": {
+            "run": 0,
+            "rst_n": 0,
+            "valid": 0,
+            "a_read": 0,
+            "w_read": 0,
+            "step": 0
+          }
+        },
+        "artificial_last_row_cycles": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "simulation": {
+        "tool": "Icarus Verilog version 12.0 (stable) ()",
+        "completed_waves": 3,
+        "mask_per_wave": [
+          255,
+          255,
+          129
+        ],
+        "accepted_rows": 288,
+        "checked_steps_in_completed_waves": 12288,
+        "input_stall_cycles": 12255,
+        "output_blocked_cycles": 112,
+        "interrupted_waves": 2
+      }
+    },
+    {
+      "relay": 1,
+      "safety": {
+        "method": "Yosys SAT temporal induction",
+        "induction_length": 1,
+        "base_case": "pass",
+        "induction_step": "pass",
+        "unbounded_safety": true,
+        "enabled": "after synchronous active-low reset",
+        "invariants": [
+          "reset_ok",
+          "counts_ok",
+          "issue_ok",
+          "order_ok",
+          "aligned_ok",
+          "hold_ok",
+          "delivery_ok",
+          "barrier_ok",
+          "progress_ok"
+        ],
+        "input_assumptions": [
+          "run implies rst_n and a nonempty membership mask",
+          "mask stable on successive run cycles, including wave boundaries"
+        ]
+      },
+      "sat_witness": {
+        "method": "Independent SAT existence query",
+        "steps": 16,
+        "reachable": true,
+        "overrides": {
+          "1": {
+            "run": 0,
+            "rst_n": 0
+          },
+          "2": {
+            "started": 1,
+            "a_read": 1,
+            "w_read": 0,
+            "step": 0
+          },
+          "3": {
+            "a_read": 1,
+            "w_read": 1,
+            "step": 0
+          },
+          "4": {
+            "can_take": 127,
+            "pending": 1,
+            "loaded": 1,
+            "seq_out": 0,
+            "advance": 0,
+            "step": 0,
+            "w_read": 0,
+            "a_read": 0
+          },
+          "5": {
+            "can_take": 127,
+            "pending": 1,
+            "loaded": 1,
+            "seq_out": 0,
+            "advance": 0,
+            "step": 0,
+            "w_read": 0,
+            "a_read": 0
+          },
+          "6": {
+            "allow_read": 0,
+            "step": 1,
+            "seq_out": 0,
+            "a_read": 0,
+            "w_read": 1
+          },
+          "7": {
+            "a_read": 1,
+            "w_read": 0,
+            "step": 1
+          },
+          "8": {
+            "run": 0,
+            "step": 0,
+            "a_read": 0,
+            "w_read": 0
+          },
+          "9": {
+            "members": 129,
+            "allow_read": 0,
+            "produced": 255,
+            "last_row": 255,
+            "sink_ready": 127,
+            "valid": 129,
+            "take": 1,
+            "wave_done": 0
+          },
+          "10": {
+            "members": 129,
+            "allow_read": 0,
+            "produced": 255,
+            "last_row": 255,
+            "sink_ready": 127,
+            "valid": 128,
+            "take": 0,
+            "wave_done": 0
+          },
+          "11": {
+            "members": 129,
+            "allow_read": 0,
+            "produced": 255,
+            "last_row": 255,
+            "sink_ready": 0,
+            "valid": 128,
+            "take": 0,
+            "wave_done": 0
+          },
+          "12": {
+            "members": 129,
+            "allow_read": 0,
+            "produced": 255,
+            "last_row": 255,
+            "sink_ready": 255,
+            "valid": 128,
+            "take": 128,
+            "wave_done": 1
+          },
+          "13": {
+            "members": 129,
+            "allow_read": 0,
+            "produced": 255,
+            "last_row": 255,
+            "sink_ready": 1,
+            "valid": 129,
+            "take": 1,
+            "wave_done": 0
+          },
+          "14": {
+            "run": 0,
+            "wave_done": 0,
+            "valid": 0
+          },
+          "15": {
+            "a_read": 1,
+            "a_addr": 0
+          },
+          "16": {
+            "run": 0,
+            "rst_n": 0,
+            "valid": 0,
+            "a_read": 0,
+            "w_read": 0,
+            "step": 0
+          }
+        },
+        "artificial_last_row_cycles": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "simulation": {
+        "tool": "Icarus Verilog version 12.0 (stable) ()",
+        "completed_waves": 3,
+        "mask_per_wave": [
+          255,
+          255,
+          129
+        ],
+        "accepted_rows": 288,
+        "checked_steps_in_completed_waves": 12288,
+        "input_stall_cycles": 12005,
+        "output_blocked_cycles": 112,
+        "interrupted_waves": 2
+      }
+    }
+  ],
+  "boundary": "ick_shared_flow, one-cycle held-response address tags",
+  "excludes": [
+    "memory contents, projection math and physical timing",
+    "producer stability and last-row legality",
+    "unconditional liveness, group-commit wrapper and CDC"
+  ]
+}

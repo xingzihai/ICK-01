@@ -1,0 +1,165 @@
+{
+  "stage": "global",
+  "openroad": "v2.0-17598-ga008522d8",
+  "script_sha256": "1029c429e09818c063ec70f6e24b54be293cfcb0d757578bf5142c27d2db6912",
+  "tcl_sha256": "50d25c71b3ddb87df609afd7edde15324ab9720f9cd537f4aae95d158c7eeb53",
+  "check_sha256": "2c6cd66f28e143f434740108d4064d012c63b3c7eec45d580177e88533ad1de8",
+  "source_sha256": "f7955b984e00109e9e9f96da6a51526c464711a049aa695026b0679593871d32",
+  "macros": 9,
+  "macro_files": {
+    "fakeram45_128x256.lef": "1a62c3fc1ed7cb3e468478bb35e9bc3b72d3d518d6fb007c8c1efe21aa3fb042",
+    "make_tracks.tcl": "8f8fbff8d8e0dfd232307058f6766973742e36f8f27bd1c717ea001e142cba99",
+    "setRC.tcl": "521df813bf4da9d7400df33e3f680c9a328cc720830dbfca1188083741503fa5"
+  },
+  "tech": {
+    "NangateOpenCellLibrary.tech.lef": "834a79295054cd4209178d1bade67c353863c47bb4b3c22ee38b862b7cec37f2",
+    "NangateOpenCellLibrary.macro.mod.lef": "a43aea339f12a57a63497783e508ba16f3da2dc056d3247dec7d99707c2dedef"
+  },
+  "lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "rcx_sha256": "2f65fafbe2c704b378563c53a680b93cef080c2799997019d43df7d1e5a563e9",
+  "placement": [
+    [
+      "scale_ram",
+      "186.20",
+      "999.635"
+    ],
+    [
+      "wide.slice\\[0\\].code_hi",
+      "320.34",
+      "14.035"
+    ],
+    [
+      "wide.slice\\[0\\].code_lo",
+      "67.26",
+      "14.035"
+    ],
+    [
+      "wide.slice\\[1\\].code_hi",
+      "320.34",
+      "260.435"
+    ],
+    [
+      "wide.slice\\[1\\].code_lo",
+      "67.26",
+      "260.435"
+    ],
+    [
+      "wide.slice\\[2\\].code_hi",
+      "320.34",
+      "506.83500000000004"
+    ],
+    [
+      "wide.slice\\[2\\].code_lo",
+      "67.26",
+      "506.83500000000004"
+    ],
+    [
+      "wide.slice\\[3\\].code_hi",
+      "320.34",
+      "753.235"
+    ],
+    [
+      "wide.slice\\[3\\].code_lo",
+      "67.26",
+      "753.235"
+    ]
+  ],
+  "period_ns": 4,
+  "die_um2": 665280,
+  "padding": null,
+  "boundary_cells": {},
+  "automatic_hold_buffer_limit_hit": true,
+  "prior_hold_ns": -0.33321,
+  "hold_buffers": 4649,
+  "pdn_missing_via_warnings": 29,
+  "pg_connected_openroad": true,
+  "power_grid": {
+    "signoff": false,
+    "method": "M1/M4/M7 rails, stack centers, macro M4 pins and metal polarity",
+    "dbu_per_um": 2000,
+    "macro_name": "fakeram45_128x256",
+    "macro_count": 9,
+    "rails": {
+      "VDD": {
+        "segments": 1577,
+        "segments_by_layer": {
+          "metal1": 1176,
+          "metal4": 369,
+          "metal7": 32
+        },
+        "components": 1,
+        "via_stacks": 5790,
+        "m1_m4_stacks": 4200,
+        "m4_m7_stacks": 1590,
+        "unmatched_via_centers": 0,
+        "macro_stripes": 297,
+        "macro_min_stacks": 4,
+        "macro_stack_histogram": {
+          "4": 165,
+          "5": 132
+        },
+        "connected": true
+      },
+      "VSS": {
+        "segments": 1580,
+        "segments_by_layer": {
+          "metal1": 1186,
+          "metal4": 361,
+          "metal7": 33
+        },
+        "components": 1,
+        "via_stacks": 6649,
+        "m1_m4_stacks": 4822,
+        "m4_m7_stacks": 1827,
+        "unmatched_via_centers": 0,
+        "macro_stripes": 297,
+        "macro_min_stacks": 5,
+        "macro_stack_histogram": {
+          "5": 297
+        },
+        "connected": true
+      }
+    },
+    "supply_shorts": 0,
+    "connected": true,
+    "def_sha256": "7808f500d35e32ecf18a91d528083d3c4d9bf24a7548b45f011e9548fe736588",
+    "lef_sha256": "1a62c3fc1ed7cb3e468478bb35e9bc3b72d3d518d6fb007c8c1efe21aa3fb042",
+    "script_sha256": "4cfe2cb04960ee0aba04446e1abd5fe01f8b35ef0ef4392d0628e94422fc4f32",
+    "verifier_sha256": "669a8e130807f575e8fd603a8d4d64ea0284b2fbb641ac45d38d8e6775acdd20"
+  },
+  "area_um2": 318196,
+  "setup_ns": 2.6008,
+  "hold_ns": -0.24825,
+  "violations": {
+    "max_slew": 0,
+    "max_capacitance": 0,
+    "min_delay": 1457,
+    "max_delay": 0
+  },
+  "simulator": "Verilator",
+  "warnings": {},
+  "zero_delay_replay": {
+    "cycles": 22886,
+    "reads": 16384,
+    "writes": 1024,
+    "checked_outputs": 22626,
+    "fault_injections": 16,
+    "code_macro_reads": 65536,
+    "code_macro_writes": 4096,
+    "scale_macro_reads": 2048,
+    "scale_macro_writes": 128,
+    "bank0_reads": 32768,
+    "bank1_reads": 32768
+  },
+  "outputs": {
+    "store.v": "502231ee61a2cd0f86b39f3bcf45d820befb4430fb25924e547f3b136e4d4847",
+    "boundary.sdc": "cad5f565c92910a93117b39ab20687900f753a8ae2032f4ab6c71d757f6ae155",
+    "placed.def": "7808f500d35e32ecf18a91d528083d3c4d9bf24a7548b45f011e9548fe736588",
+    "global.v": "74cc3f6d974627cb22cfba36796703fe1caaf5fda1fb601e2e50c8711fb582d6",
+    "global.log": "e53cbb0af88828c4d3df0f5ad9db6f6ec7d6a65d3907dd9972ccaa93c8fbf37f",
+    "global.sim.log": "4781315ce901a9b45802b36087ca57b5ae621cabd41d5ca75fa995da2e227183",
+    "store.guide": "495672134031632bbca8b965c98811ba100ac91dae5c42bdfe8ae2ed17bfb8fd",
+    "global.odb": "caf8db1e14cf263d684201734ca1622a8cd47cb94cba1d5cd34d12b28e084f4b"
+  },
+  "signoff": false
+}

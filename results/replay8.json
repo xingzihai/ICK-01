@@ -1,0 +1,9 @@
+{
+  "model": "qwen3-8b",
+  "format": "w6a8g128kv8",
+  "packages_read": 38,
+  "predictions": 263,
+  "probe_sha256": "2518ef5db2078a39104d3ee5b5106815034936597308e38d7a796aedae24e6e4",
+  "ppl": 14.081695532847025,
+  "relative_difference_to_fake_quant": 0.0
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "key": "model.layers.0.self_attn.q_proj.weight",
+    "first_row": 0,
+    "group_major": "layer0_q_proj_row0.bin",
+    "bytes": 50176,
+    "sha256": "650112586bb005fa01fc36599f0f699082e6295e5354dccfd3a923512e02b99d"
+  },
+  {
+    "key": "model.layers.17.self_attn.k_proj.weight",
+    "first_row": 720,
+    "group_major": "layer17_k_proj_row720.bin",
+    "bytes": 50176,
+    "sha256": "b362fd3a8a9a922a140bbab8ac0df3941d9e01bf0d94959fe39be004c4d6296f"
+  }
+]

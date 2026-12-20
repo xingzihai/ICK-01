@@ -1,0 +1,206 @@
+{
+  "version": "0.8",
+  "report_sha256": "ff50a82bdde009c1d7598bcce94900b1addf4a82c062654c2a998ceae5b6f924",
+  "inputs": {
+    "edge_summary.json": "f8e84afa10a127b36be77116b1d315b5ce7242b5421ce9a586a0ef825bda6254",
+    "silicon_rtl.json": "d87d2128b049a5ff72c2d001a36c9cc8962f5cc9f5f72848bc28a132f13e7a41",
+    "edge_wide.json": "34c2f642ee99863cc7de8b5377c043b957220f3eaf8513ff80cbd5d69e18ecb7",
+    "edge_cross.json": "86c2a64d60f9f37bbc149ea16a9baa223570f6339b3940cb4891fb428cc14b7e",
+    "silicon_capacity.json": "9a764e78f52dee5ebb3d94a0e71f41ef2f48daae0886d660c104f24ca30e2013",
+    "silicon_map.json": "596c74ce8e95c62276e41e8c8fd141215e8d2ef1dbd5ff8b87797fd2a1a3cf5b",
+    "silicon_selective.json": "18d2ea2c0bc2a536b42820d9b99b72a993039ba8a2a590c801f718dc65e7eea2",
+    "silicon_energy.json": "dbd7a9137f8aa6bab7710064e4a0af71d38130f38d933491b8e8845a11644d79",
+    "silicon_delta.json": "67346f47b1b7ad011ef3449dcd481325920f7a9e5cf4a976814e343ff4235a1e",
+    "silicon_bank.json": "0bf180a6cad142cfc738735a902c0192ca890327768caa332bd4650830899776",
+    "silicon_wbank.json": "c4562f563108e4cad5890dd3084b57dcea851f30e460c86e85144d931f825930",
+    "silicon_power.json": "b30929881ff7a119b6a7ae5d2f9ed01b4d4c2fbfa1cb02e582addbc8b405774c",
+    "silicon_flow.json": "49398e72323dbfa377d01f6bfd431dfcb14d814a4f70884e27833dbce45deae3",
+    "silicon_grid.json": "7ca1ac2735bbefbe45e5df1b8de835da1956b51d0d489839470229f1d95c3f23",
+    "silicon_grid_ir.json": "71321081209ce815f572b8fb6bf16993e5c0211331e573ad26ef75af106e4ecf",
+    "silicon_layout.html": "146385f1e8d9532a3a8ffca9fade22b622eaa03bd85d2f76507f5818df2c2bb0",
+    "silicon_local_grid.json": "3608aecbffa235e52c362214f38fc0f15191bc7f307a0ebb5a357ee924b74a0b",
+    "silicon_local_grid_ir.json": "f0fda9d60a00155a47f808f78c8afefd05541943b38ab55c099fe9b25acccc8a",
+    "silicon_local_layout.html": "4b62ef846b78628e689a3554d9cfb316230948c61bd47d76cc2fb9f865227d88"
+  },
+  "pdk": "e73adb4045731ddec21634146d536380057f6a26",
+  "matched": 6752,
+  "reference_main": "c0386bd9c436be6fec39023090c06bcd6e3fab12cc6f5bf944ae549e2e313e2c",
+  "silicon_sram": 100,
+  "group_KiB": 840,
+  "sram_mm2": 27.226131264,
+  "mapped_mm2": 36.2690793558,
+  "activation_bank_6ns_screen": true,
+  "weight_bank_10ns_screen": true,
+  "weight_bank_slow_6ns_setup_ns": -3.35894,
+  "selective_area": {
+    "standard_cells": 1326,
+    "dffs": 14,
+    "logic_um2": 12310.704,
+    "sram_um2": 0.0,
+    "combined_um2": 12310.704,
+    "store_area_increase_pct": 0.642469
+  },
+  "conditional_sram_only": [
+    {
+      "tokens": 1,
+      "reads": 8704,
+      "saved_nJ": 2922.44992,
+      "percent_of_group_reads": 30.4193,
+      "break_even_added_pJ_per_read_beat": 713.48875
+    },
+    {
+      "tokens": 2,
+      "reads": 16896,
+      "saved_nJ": 2515.848192,
+      "percent_of_group_reads": 26.187,
+      "break_even_added_pJ_per_read_beat": 614.22075
+    },
+    {
+      "tokens": 3,
+      "reads": 25600,
+      "saved_nJ": 2083.833856,
+      "percent_of_group_reads": 21.6903,
+      "break_even_added_pJ_per_read_beat": 508.7485
+    },
+    {
+      "tokens": 4,
+      "reads": 33792,
+      "saved_nJ": 1677.232128,
+      "percent_of_group_reads": 17.458,
+      "break_even_added_pJ_per_read_beat": 409.4805
+    },
+    {
+      "tokens": 5,
+      "reads": 42496,
+      "saved_nJ": 1245.217792,
+      "percent_of_group_reads": 12.9613,
+      "break_even_added_pJ_per_read_beat": 304.00825
+    },
+    {
+      "tokens": 6,
+      "reads": 50688,
+      "saved_nJ": 838.616064,
+      "percent_of_group_reads": 8.729,
+      "break_even_added_pJ_per_read_beat": 204.74025
+    },
+    {
+      "tokens": 7,
+      "reads": 59392,
+      "saved_nJ": 406.601728,
+      "percent_of_group_reads": 4.2322,
+      "break_even_added_pJ_per_read_beat": 99.268
+    },
+    {
+      "tokens": 8,
+      "reads": 67584,
+      "saved_nJ": 0.0,
+      "percent_of_group_reads": 0.0,
+      "break_even_added_pJ_per_read_beat": 0.0
+    }
+  ],
+  "initial_routes": {
+    "fabric": {
+      "area_with_partitions_um2": 47809012,
+      "io": 5744,
+      "width_um": 11136.0,
+      "height_um": 6804.0,
+      "die_mm2": 75.769344,
+      "pdn_warnings": 20,
+      "grid_connected": true,
+      "design_buffers": 51286,
+      "cts_roots": 18,
+      "added_buffers": 52344,
+      "wire_um": 69651848,
+      "vias": 786799,
+      "overflow": 1944590,
+      "slack_setup_hold_ns": {
+        "typ": [
+          -11.12376,
+          -5.24079
+        ],
+        "slow": [
+          -21.13644,
+          -7.99837
+        ],
+        "fast": [
+          -5.29445,
+          -3.66543
+        ]
+      },
+      "static_upper_mV_1A": {
+        "4x4": 78.75435644410169,
+        "8x6": 30.279911171156346,
+        "12x8": 18.581939696177898
+      },
+      "static_upper_mV_sram_only": {
+        "4x4": 17.67474778272658,
+        "8x6": 7.034822702579762,
+        "12x8": 4.486470497908723
+      }
+    },
+    "local": {
+      "area_with_partitions_um2": 47477556,
+      "io": 5744,
+      "width_um": 11136.0,
+      "height_um": 6804.0,
+      "die_mm2": 75.769344,
+      "pdn_warnings": 0,
+      "grid_connected": true,
+      "design_buffers": 44224,
+      "cts_roots": 18,
+      "added_buffers": 45152,
+      "wire_um": 59533639,
+      "vias": 709931,
+      "overflow": 1390293,
+      "slack_setup_hold_ns": {
+        "typ": [
+          -12.22101,
+          -3.578
+        ],
+        "slow": [
+          -22.99964,
+          -5.68047
+        ],
+        "fast": [
+          -5.9647,
+          -2.41661
+        ]
+      },
+      "static_upper_mV_1A": {
+        "4x4": 79.23062939700529,
+        "8x6": 30.78425125502456,
+        "12x8": 19.09021260502381
+      },
+      "static_upper_mV_sram_only": {
+        "4x4": 17.66777281404486,
+        "8x6": 7.116770027741227,
+        "12x8": 4.627175751739968
+      }
+    }
+  },
+  "local_after_one_iteration": {
+    "wire_um": 62733793,
+    "vias": 770914,
+    "overflow": 975319,
+    "slack_setup_hold_ns": {
+      "typ": [
+        -12.40168,
+        -3.55155
+      ],
+      "slow": [
+        -23.21375,
+        -5.62487
+      ],
+      "fast": [
+        -6.12243,
+        -2.42135
+      ]
+    }
+  },
+  "refined_iterations": 1,
+  "top_detailed": false,
+  "production_qualified": false,
+  "mixed_temperature_fast": true,
+  "measured_on_silicon": false,
+  "gpu_advantage_verified": false
+}

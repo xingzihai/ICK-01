@@ -1,0 +1,90 @@
+{
+  "model": "Qwen3-8B",
+  "blocks": [
+    0,
+    2
+  ],
+  "rtl_sha256": "900e37b552ec3e6e1905e46ce41711ec90fdb55f7915caed7852f3c8d4925c7d",
+  "netlist_sha256": "682c1586b9b058c5b75a09fcbf0e6b8e123d3b6a860ed3d45542e9ea865751cd",
+  "stimulus_sha256": "0fd20e1a197c10ad0d42707bfbeb6259f91ef5b94382a9713b78e285631fa793",
+  "cells_sha256": "85d3c08e60edcc38c868f8b5e88c36c49ecbf70f8888999c7eec17e4ecbe6fc8",
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "matched_fp32": 128,
+  "output_fp32_sha256": "4d4f3b428f6742e89f309b9e206351c469d302b86f24fcea6c9a8172ed2b57e7",
+  "clock_pins": 3049,
+  "clock_pin_load_fF": 2895.491997,
+  "data_pins": 88666,
+  "data_nets": 39741,
+  "dffs": 3049,
+  "combinational_cells": 35849,
+  "nominal_voltage_V": 1.1,
+  "method": "settled before and after edge, Liberty input pin C * V^2 per rise",
+  "excludes": [
+    "initialization and X intervals",
+    "glitches",
+    "wire capacitance",
+    "clock tree",
+    "cell internal power",
+    "leakage",
+    "output load",
+    "external memory and I/O"
+  ],
+  "phases": {
+    "tile_0": {
+      "data_net_rises": 19656278,
+      "data_net_falls": 19656593,
+      "data_pin_rises": 45707661,
+      "data_pin_falls": 45706214,
+      "excluded_unknown_pin_intervals": 0,
+      "cycles": 4121,
+      "clock_pin_rises": 12564929,
+      "data_pin_pJ": 93680.755346,
+      "of_which_primary_input_pin_pJ": 1109.001904,
+      "clock_pin_pJ": 14438.110249,
+      "total_pin_pJ_per_cycle": 26.236075,
+      "mac": 262144,
+      "total_pin_fJ_per_mac": 412.440741
+    },
+    "tile_2": {
+      "data_net_rises": 18464816,
+      "data_net_falls": 18465017,
+      "data_pin_rises": 43268329,
+      "data_pin_falls": 43266628,
+      "excluded_unknown_pin_intervals": 0,
+      "cycles": 4121,
+      "clock_pin_rises": 12564929,
+      "data_pin_pJ": 88620.252826,
+      "of_which_primary_input_pin_pJ": 1079.422243,
+      "clock_pin_pJ": 14438.110249,
+      "total_pin_pJ_per_cycle": 25.008096,
+      "mac": 262144,
+      "total_pin_fJ_per_mac": 393.136456
+    },
+    "idle_held": {
+      "data_net_rises": 0,
+      "data_net_falls": 0,
+      "data_pin_rises": 0,
+      "data_pin_falls": 0,
+      "excluded_unknown_pin_intervals": 0,
+      "cycles": 256,
+      "clock_pin_rises": 780544,
+      "data_pin_pJ": 0.0,
+      "of_which_primary_input_pin_pJ": 0.0,
+      "clock_pin_pJ": 896.907601,
+      "total_pin_pJ_per_cycle": 3.503545
+    },
+    "idle_changing": {
+      "data_net_rises": 964309,
+      "data_net_falls": 964570,
+      "data_pin_rises": 2260068,
+      "data_pin_falls": 2258599,
+      "excluded_unknown_pin_intervals": 0,
+      "cycles": 256,
+      "clock_pin_rises": 780544,
+      "data_pin_pJ": 4670.988749,
+      "of_which_primary_input_pin_pJ": 68.418669,
+      "clock_pin_pJ": 896.907601,
+      "total_pin_pJ_per_cycle": 21.749595
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "signoff": false,
+  "rtl_sha256": "74eab960afce214b2421e5e5a0091f1a6e9982291f9f76117fbb711ff95bcf1c",
+  "lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "script_sha256": "ab45663c5469c37828be9273fb3628c9b21d1aee32ed8bc92b8bc2a88b63c6f4",
+  "macro_sha256": {
+    "fakeram45_1024x32": "713385b60a8e3b0268525b6f5b8ebfcf546f7ff4da2270c13c8b26feb9eb3418",
+    "fakeram45_256x16": "1226b624618d90376b0af26ed788adcfe8e8a57e78e2c10b3583f656f7a039e0",
+    "fakeram45_128x256": "768fff11c01f97f6385b5512cd48bf6891765caa73f1c6bada12f3044b8284a0"
+  },
+  "opensta": "2.0.17",
+  "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+  "method": "Full hierarchy, activation trunk wire C only, ideal clocks, TT",
+  "period_ns": 4.0,
+  "drive": "BUF_X4",
+  "spacing_um": 528,
+  "implementation": {
+    "control_fixed_sha256": "77cbbe40fadd79a0a7bb6a915779ec6a9cb0ecb1679226c444a03725b73b6706",
+    "contracted_graph_sha256": "df5aa55a4a162c37933ad66f0ba956be65665b9137dfb77fcc487e962b5aca3a",
+    "buffers": 8960,
+    "buffer_area_um2": 16683.52,
+    "fixed_sha256": "be5f8d1c455673db8381862e271698df77a511c1be015d5c557c6b87fbfe9e9d",
+    "netlist_sha256": "53e5fa9e1371864fe0749744554f5dee9be1191ba04e9679312c4853c0eea029"
+  },
+  "screens": [
+    {
+      "wire_cap_factor": 1,
+      "paths": {
+        "max": {
+          "slack_ns": 0.4989125,
+          "start": "cluster[0].lane/hi/reduce/_2668_",
+          "end": "cluster[0].lane/hi/reduce/_2754_"
+        },
+        "min": {
+          "slack_ns": 0.0260295,
+          "start": "_3643_",
+          "end": "failed[0]"
+        }
+      },
+      "unconstrained_constants": 7946,
+      "unconstrained_dynamic": 0,
+      "ram_pins": 18889,
+      "ram_slew_max_ns": 0.1939752,
+      "ram_slew_over_227ps": 0,
+      "transition_violations": 0,
+      "verified_drivers": 10240,
+      "max_cap_error_fF": 4.6e-06,
+      "trunk_cap_violations": 0,
+      "loads": {
+        "fakeram45_1024x32": {
+          "count": 1024,
+          "max_fF": 52.86026,
+          "limit_fF": 500.0
+        },
+        "BUF_X4": {
+          "count": 8960,
+          "max_fF": 78.84613,
+          "limit_fF": 242.31
+        },
+        "fakeram45_128x256": {
+          "count": 256,
+          "max_fF": 52.86026,
+          "limit_fF": 500.0
+        }
+      },
+      "passes_screen": true
+    },
+    {
+      "wire_cap_factor": 2,
+      "paths": {
+        "max": {
+          "slack_ns": 0.4989125,
+          "start": "cluster[0].lane/hi/reduce/_2668_",
+          "end": "cluster[0].lane/hi/reduce/_2754_"
+        },
+        "min": {
+          "slack_ns": 0.0260295,
+          "start": "_3643_",
+          "end": "failed[0]"
+        }
+      },
+      "unconstrained_constants": 7946,
+      "unconstrained_dynamic": 0,
+      "ram_pins": 18889,
+      "ram_slew_max_ns": 0.1939752,
+      "ram_slew_over_227ps": 0,
+      "transition_violations": 0,
+      "verified_drivers": 10240,
+      "max_cap_error_fF": 8.5e-06,
+      "trunk_cap_violations": 0,
+      "loads": {
+        "fakeram45_1024x32": {
+          "count": 1024,
+          "max_fF": 98.91672,
+          "limit_fF": 500.0
+        },
+        "BUF_X4": {
+          "count": 8960,
+          "max_fF": 142.19681,
+          "limit_fF": 242.31
+        },
+        "fakeram45_128x256": {
+          "count": 256,
+          "max_fF": 98.91672,
+          "limit_fF": 500.0
+        }
+      },
+      "passes_screen": true
+    }
+  ]
+}

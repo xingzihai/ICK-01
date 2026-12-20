@@ -1,0 +1,325 @@
+{
+  "period_ns": 4.0,
+  "tile_ns": 16484.0,
+  "tiles": 115480,
+  "matrix_read_ms": 30.314749794913865,
+  "kv_transfer_ms": 6.420103463862986,
+  "other_assumption_ms": 1.0,
+  "inherited_bandwidth_GBs": 191.1392,
+  "minimum_in_scenario": [
+    {
+      "metric": "optimistic_decode_ms",
+      "limit_ms": 40.0,
+      "utilization": 1.0,
+      "first_passing": {
+        "engines": 62,
+        "utilization": 1.0,
+        "body_waves": 1800,
+        "head_waves": 154,
+        "replicated_logic_mm2": 3.478674052,
+        "projection_compute_ms": 32.209736,
+        "optimistic_decode_ms": 39.629839463862986,
+        "prompt_serial_compute_ms": 7598.365736,
+        "prompt_joint_compute_ms": 7217.980952
+      },
+      "preceding": {
+        "engines": 61,
+        "utilization": 1.0,
+        "body_waves": 1836,
+        "head_waves": 156,
+        "replicated_logic_mm2": 3.4225664059999996,
+        "projection_compute_ms": 32.836128,
+        "optimistic_decode_ms": 40.25623146386299,
+        "prompt_serial_compute_ms": 7750.315248,
+        "prompt_joint_compute_ms": 7336.105296
+      }
+    },
+    {
+      "metric": "prompt_serial_compute_ms",
+      "limit_ms": 1500,
+      "utilization": 1.0,
+      "first_passing": {
+        "engines": 384,
+        "utilization": 1.0,
+        "body_waves": 288,
+        "head_waves": 25,
+        "replicated_logic_mm2": 21.545336063999997,
+        "projection_compute_ms": 5.159492,
+        "optimistic_decode_ms": 37.73485325877685,
+        "prompt_serial_compute_ms": 1215.744452,
+        "prompt_joint_compute_ms": 1165.303412
+      },
+      "preceding": {
+        "engines": 383,
+        "utilization": 1.0,
+        "body_waves": 396,
+        "head_waves": 25,
+        "replicated_logic_mm2": 21.489228418,
+        "projection_compute_ms": 6.939764,
+        "optimistic_decode_ms": 37.73485325877685,
+        "prompt_serial_compute_ms": 1671.494084,
+        "prompt_joint_compute_ms": 1169.45738
+      }
+    },
+    {
+      "metric": "prompt_joint_compute_ms",
+      "limit_ms": 1500,
+      "utilization": 1.0,
+      "first_passing": {
+        "engines": 299,
+        "utilization": 1.0,
+        "body_waves": 432,
+        "head_waves": 32,
+        "replicated_logic_mm2": 16.776186154,
+        "projection_compute_ms": 7.648576,
+        "optimistic_decode_ms": 37.73485325877685,
+        "prompt_serial_compute_ms": 1823.526016,
+        "prompt_joint_compute_ms": 1497.73624
+      },
+      "preceding": {
+        "engines": 298,
+        "utilization": 1.0,
+        "body_waves": 432,
+        "head_waves": 32,
+        "replicated_logic_mm2": 16.720078508,
+        "projection_compute_ms": 7.648576,
+        "optimistic_decode_ms": 37.73485325877685,
+        "prompt_serial_compute_ms": 1823.526016,
+        "prompt_joint_compute_ms": 1501.890208
+      }
+    },
+    {
+      "metric": "optimistic_decode_ms",
+      "limit_ms": 40.0,
+      "utilization": 0.6,
+      "first_passing": {
+        "engines": 103,
+        "utilization": 0.6,
+        "body_waves": 1080,
+        "head_waves": 93,
+        "replicated_logic_mm2": 5.779087538,
+        "projection_compute_ms": 32.22622,
+        "optimistic_decode_ms": 39.646323463862984,
+        "prompt_serial_compute_ms": 7598.38222,
+        "prompt_joint_compute_ms": 7241.33878
+      },
+      "preceding": {
+        "engines": 102,
+        "utilization": 0.6,
+        "body_waves": 1116,
+        "head_waves": 94,
+        "replicated_logic_mm2": 5.722979892,
+        "projection_compute_ms": 33.242733333333334,
+        "optimistic_decode_ms": 40.66283679719632,
+        "prompt_serial_compute_ms": 7851.603933333334,
+        "prompt_joint_compute_ms": 7312.577133333334
+      }
+    },
+    {
+      "metric": "prompt_serial_compute_ms",
+      "limit_ms": 1500,
+      "utilization": 0.6,
+      "first_passing": {
+        "engines": 768,
+        "utilization": 0.6,
+        "body_waves": 180,
+        "head_waves": 13,
+        "replicated_logic_mm2": 43.090672127999994,
+        "projection_compute_ms": 5.302353333333334,
+        "optimistic_decode_ms": 37.73485325877685,
+        "prompt_serial_compute_ms": 1266.3283533333336,
+        "prompt_joint_compute_ms": 971.5944333333334
+      },
+      "preceding": {
+        "engines": 767,
+        "utilization": 0.6,
+        "body_waves": 252,
+        "head_waves": 13,
+        "replicated_logic_mm2": 43.034564482,
+        "projection_compute_ms": 7.280433333333334,
+        "optimistic_decode_ms": 37.73485325877685,
+        "prompt_serial_compute_ms": 1772.7168333333334,
+        "prompt_joint_compute_ms": 974.5615533333333
+      }
+    },
+    {
+      "metric": "prompt_joint_compute_ms",
+      "limit_ms": 1500,
+      "utilization": 0.6,
+      "first_passing": {
+        "engines": 498,
+        "utilization": 0.6,
+        "body_waves": 288,
+        "head_waves": 20,
+        "replicated_logic_mm2": 27.941607708,
+        "projection_compute_ms": 8.461786666666669,
+        "optimistic_decode_ms": 37.73485325877685,
+        "prompt_serial_compute_ms": 2026.1033866666667,
+        "prompt_joint_compute_ms": 1498.9450666666667
+      },
+      "preceding": {
+        "engines": 497,
+        "utilization": 0.6,
+        "body_waves": 288,
+        "head_waves": 20,
+        "replicated_logic_mm2": 27.885500062,
+        "projection_compute_ms": 8.461786666666669,
+        "optimistic_decode_ms": 37.73485325877685,
+        "prompt_serial_compute_ms": 2026.1033866666667,
+        "prompt_joint_compute_ms": 1501.9121866666667
+      }
+    }
+  ],
+  "prompt_1k_weight_transfer_ms": {
+    "1": 7124.895816242823,
+    "2": 3563.69430680886,
+    "4": 1783.0935520918786,
+    "5": 1449.2309105824447,
+    "8": 892.793174733388,
+    "16": 447.6429860541428,
+    "256": 30.31468416735029
+  },
+  "examples": [
+    {
+      "engines": 1,
+      "utilization": 1.0,
+      "body_waves": 105984,
+      "head_waves": 9496,
+      "replicated_logic_mm2": 0.056107646,
+      "projection_compute_ms": 1903.57232,
+      "optimistic_decode_ms": 1910.992423463863,
+      "prompt_serial_compute_ms": 447398.8376,
+      "prompt_joint_compute_ms": 447398.8376
+    },
+    {
+      "engines": 1,
+      "utilization": 0.6,
+      "body_waves": 105984,
+      "head_waves": 9496,
+      "replicated_logic_mm2": 0.056107646,
+      "projection_compute_ms": 3172.6205333333337,
+      "optimistic_decode_ms": 3180.040636797197,
+      "prompt_serial_compute_ms": 745664.7293333333,
+      "prompt_joint_compute_ms": 745664.7293333333
+    },
+    {
+      "engines": 64,
+      "utilization": 1.0,
+      "body_waves": 1656,
+      "head_waves": 149,
+      "replicated_logic_mm2": 3.590889344,
+      "projection_compute_ms": 29.75362,
+      "optimistic_decode_ms": 37.73485325877685,
+      "prompt_serial_compute_ms": 6990.61714,
+      "prompt_joint_compute_ms": 6990.61714
+    },
+    {
+      "engines": 64,
+      "utilization": 0.6,
+      "body_waves": 1656,
+      "head_waves": 149,
+      "replicated_logic_mm2": 3.590889344,
+      "projection_compute_ms": 49.58936666666667,
+      "optimistic_decode_ms": 57.00947013052966,
+      "prompt_serial_compute_ms": 11651.028566666668,
+      "prompt_joint_compute_ms": 11651.028566666668
+    },
+    {
+      "engines": 96,
+      "utilization": 1.0,
+      "body_waves": 1116,
+      "head_waves": 99,
+      "replicated_logic_mm2": 5.386334015999999,
+      "projection_compute_ms": 20.02806,
+      "optimistic_decode_ms": 37.73485325877685,
+      "prompt_serial_compute_ms": 4711.04478,
+      "prompt_joint_compute_ms": 4660.60374
+    },
+    {
+      "engines": 96,
+      "utilization": 0.6,
+      "body_waves": 1116,
+      "head_waves": 99,
+      "replicated_logic_mm2": 5.386334015999999,
+      "projection_compute_ms": 33.3801,
+      "optimistic_decode_ms": 40.800203463862985,
+      "prompt_serial_compute_ms": 7851.7413,
+      "prompt_joint_compute_ms": 7767.6729
+    },
+    {
+      "engines": 128,
+      "utilization": 1.0,
+      "body_waves": 828,
+      "head_waves": 75,
+      "replicated_logic_mm2": 7.181778688,
+      "projection_compute_ms": 14.885052,
+      "optimistic_decode_ms": 37.73485325877685,
+      "prompt_serial_compute_ms": 3495.316812,
+      "prompt_joint_compute_ms": 3495.316812
+    },
+    {
+      "engines": 128,
+      "utilization": 0.6,
+      "body_waves": 828,
+      "head_waves": 75,
+      "replicated_logic_mm2": 7.181778688,
+      "projection_compute_ms": 24.80842,
+      "optimistic_decode_ms": 37.73485325877685,
+      "prompt_serial_compute_ms": 5825.52802,
+      "prompt_joint_compute_ms": 5825.52802
+    },
+    {
+      "engines": 192,
+      "utilization": 1.0,
+      "body_waves": 576,
+      "head_waves": 50,
+      "replicated_logic_mm2": 10.772668031999999,
+      "projection_compute_ms": 10.318984,
+      "optimistic_decode_ms": 37.73485325877685,
+      "prompt_serial_compute_ms": 2431.488904,
+      "prompt_joint_compute_ms": 2330.606824
+    },
+    {
+      "engines": 192,
+      "utilization": 0.6,
+      "body_waves": 576,
+      "head_waves": 50,
+      "replicated_logic_mm2": 10.772668031999999,
+      "projection_compute_ms": 17.198306666666667,
+      "optimistic_decode_ms": 37.73485325877685,
+      "prompt_serial_compute_ms": 4052.481506666667,
+      "prompt_joint_compute_ms": 3884.344706666667
+    },
+    {
+      "engines": 256,
+      "utilization": 1.0,
+      "body_waves": 432,
+      "head_waves": 38,
+      "replicated_logic_mm2": 14.363557376,
+      "projection_compute_ms": 7.74748,
+      "optimistic_decode_ms": 37.73485325877685,
+      "prompt_serial_compute_ms": 1823.62492,
+      "prompt_joint_compute_ms": 1747.666648
+    },
+    {
+      "engines": 256,
+      "utilization": 0.6,
+      "body_waves": 432,
+      "head_waves": 38,
+      "replicated_logic_mm2": 14.363557376,
+      "projection_compute_ms": 12.912466666666669,
+      "optimistic_decode_ms": 37.73485325877685,
+      "prompt_serial_compute_ms": 3039.374866666667,
+      "prompt_joint_compute_ms": 2912.777746666667
+    }
+  ],
+  "excludes": [
+    "routing and array interconnect",
+    "DMA and activation supply",
+    "attention compute",
+    "KV contention",
+    "down-projection cross-slice reduction",
+    "prompt memory and other operators",
+    "all board energy and prices"
+  ]
+}

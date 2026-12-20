@@ -1,0 +1,31 @@
+{
+  "script_sha256": "0481dc93f04577f368bde0928d66580b8e5fa05257276596f79cf9c8d0a37ae5",
+  "files": {
+    "routed.def": "6dbe3fb562430a297ca79d86926b45eea50d9dd076c8f9889cc218c8a9335271",
+    "store.spef": "b7bba9aa6e357587e94a033697a4dee966c912e5c77d814803ab7025d09b29d2",
+    "detailed.log": "e0e2d4de614fe71194a3487304f3649bd7f7c4285f104845a96de23a19d983a7",
+    "road.log": "cf5afb2f008134448e819149fc9151b266e0c8e877b8b1119ce5c01a913fff9b"
+  },
+  "drc_history": [
+    9882,
+    3776,
+    3199,
+    582,
+    94,
+    16,
+    5,
+    0
+  ],
+  "wire_um": 1391486,
+  "vias": 148678,
+  "signal_nets": 31130,
+  "loaded_nets": 31047,
+  "single_terminal_nets": 83,
+  "unused_outputs": {
+    "unused_complement": 82,
+    "unused_tie": 1,
+    "dummy_load_output": 6
+  },
+  "partially_missing": 0,
+  "loaded_missing": 0
+}

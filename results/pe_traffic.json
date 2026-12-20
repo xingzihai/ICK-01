@@ -1,0 +1,234 @@
+{
+  "layout": {
+    "model": "qwen3-8b",
+    "package_payload_B": 6271412224,
+    "norm_B": 616448,
+    "embedding_B": 476471296,
+    "lookup_per_request_B": 3136,
+    "decoder_layers": 36,
+    "tiles_by_projection_per_layer": {
+      "q": 256,
+      "k": 64,
+      "v": 64,
+      "o": 256,
+      "gate": 768,
+      "up": 768,
+      "down": 768
+    },
+    "head_tiles": 9496,
+    "tiles_per_scan": 115480,
+    "scan_B": 5794324480,
+    "static_pin_one_steady_fraction": 8.659508139937652e-06
+  },
+  "steps": 256,
+  "tile": {
+    "output_rows": 16,
+    "k": 4096,
+    "requests": 4,
+    "payload_B": 50176,
+    "codes_B": 49152,
+    "weight_scales_B": 1024,
+    "distinct_A8_B": 16384,
+    "distinct_A8_scales_fp32_B": 512,
+    "partials_int32_B": 8192,
+    "activation_broadcast": [
+      {
+        "parallel_rows": 1,
+        "source_A8_B": 262144,
+        "all_row_sinks_A8_B": 262144
+      },
+      {
+        "parallel_rows": 2,
+        "source_A8_B": 131072,
+        "all_row_sinks_A8_B": 262144
+      },
+      {
+        "parallel_rows": 4,
+        "source_A8_B": 65536,
+        "all_row_sinks_A8_B": 262144
+      },
+      {
+        "parallel_rows": 8,
+        "source_A8_B": 32768,
+        "all_row_sinks_A8_B": 262144
+      },
+      {
+        "parallel_rows": 16,
+        "source_A8_B": 16384,
+        "all_row_sinks_A8_B": 262144
+      }
+    ]
+  },
+  "single_tile_repeated": [
+    {
+      "policy": "tile_first",
+      "issues": 1,
+      "hits": 0,
+      "hit_fraction": 0.0,
+      "backing_matrix_read_B": 50176,
+      "local_fill_write_B": 50176,
+      "local_replay_read_B": 0
+    },
+    {
+      "policy": "tile_first",
+      "issues": 4,
+      "hits": 3,
+      "hit_fraction": 0.75,
+      "backing_matrix_read_B": 50176,
+      "local_fill_write_B": 50176,
+      "local_replay_read_B": 150528
+    },
+    {
+      "policy": "tile_first",
+      "issues": 16,
+      "hits": 15,
+      "hit_fraction": 0.9375,
+      "backing_matrix_read_B": 50176,
+      "local_fill_write_B": 50176,
+      "local_replay_read_B": 752640
+    }
+  ],
+  "scans": [
+    {
+      "requests": 4,
+      "microbatches_per_step": 1,
+      "lookup_B_per_step": 12544,
+      "policies": [
+        {
+          "policy": "stream",
+          "issues": 29562880,
+          "hits": 0,
+          "hit_fraction": 0.0,
+          "backing_matrix_read_B": 1483347066880,
+          "local_fill_write_B": 0,
+          "local_replay_read_B": 0,
+          "backing_matrix_plus_lookup_B_per_step": 5794337024.0
+        },
+        {
+          "policy": "scan_replace",
+          "issues": 29562880,
+          "hits": 0,
+          "hit_fraction": 0.0,
+          "backing_matrix_read_B": 1483347066880,
+          "local_fill_write_B": 1483347066880,
+          "local_replay_read_B": 0,
+          "backing_matrix_plus_lookup_B_per_step": 5794337024.0
+        },
+        {
+          "policy": "pin_one_bypass_rest",
+          "issues": 29562880,
+          "hits": 255,
+          "hit_fraction": 8.62568193626602e-06,
+          "backing_matrix_read_B": 1483334272000,
+          "local_fill_write_B": 50176,
+          "local_replay_read_B": 12794880,
+          "backing_matrix_plus_lookup_B_per_step": 5794287044.0
+        },
+        {
+          "policy": "tile_first",
+          "issues": 29562880,
+          "hits": 0,
+          "hit_fraction": 0.0,
+          "backing_matrix_read_B": 1483347066880,
+          "local_fill_write_B": 1483347066880,
+          "local_replay_read_B": 0,
+          "backing_matrix_plus_lookup_B_per_step": 5794337024.0
+        }
+      ]
+    },
+    {
+      "requests": 16,
+      "microbatches_per_step": 4,
+      "lookup_B_per_step": 50176,
+      "policies": [
+        {
+          "policy": "stream",
+          "issues": 118251520,
+          "hits": 0,
+          "hit_fraction": 0.0,
+          "backing_matrix_read_B": 5933388267520,
+          "local_fill_write_B": 0,
+          "local_replay_read_B": 0,
+          "backing_matrix_plus_lookup_B_per_step": 23177348096.0
+        },
+        {
+          "policy": "scan_replace",
+          "issues": 118251520,
+          "hits": 0,
+          "hit_fraction": 0.0,
+          "backing_matrix_read_B": 5933388267520,
+          "local_fill_write_B": 5933388267520,
+          "local_replay_read_B": 0,
+          "backing_matrix_plus_lookup_B_per_step": 23177348096.0
+        },
+        {
+          "policy": "pin_one_bypass_rest",
+          "issues": 118251520,
+          "hits": 1023,
+          "hit_fraction": 8.651051589019744e-06,
+          "backing_matrix_read_B": 5933336937472,
+          "local_fill_write_B": 50176,
+          "local_replay_read_B": 51330048,
+          "backing_matrix_plus_lookup_B_per_step": 23177147588.0
+        },
+        {
+          "policy": "tile_first",
+          "issues": 118251520,
+          "hits": 88688640,
+          "hit_fraction": 0.75,
+          "backing_matrix_read_B": 1483347066880,
+          "local_fill_write_B": 1483347066880,
+          "local_replay_read_B": 4450041200640,
+          "backing_matrix_plus_lookup_B_per_step": 5794374656.0
+        }
+      ]
+    },
+    {
+      "requests": 64,
+      "microbatches_per_step": 16,
+      "lookup_B_per_step": 200704,
+      "policies": [
+        {
+          "policy": "stream",
+          "issues": 473006080,
+          "hits": 0,
+          "hit_fraction": 0.0,
+          "backing_matrix_read_B": 23733553070080,
+          "local_fill_write_B": 0,
+          "local_replay_read_B": 0,
+          "backing_matrix_plus_lookup_B_per_step": 92709392384.0
+        },
+        {
+          "policy": "scan_replace",
+          "issues": 473006080,
+          "hits": 0,
+          "hit_fraction": 0.0,
+          "backing_matrix_read_B": 23733553070080,
+          "local_fill_write_B": 23733553070080,
+          "local_replay_read_B": 0,
+          "backing_matrix_plus_lookup_B_per_step": 92709392384.0
+        },
+        {
+          "policy": "pin_one_bypass_rest",
+          "issues": 473006080,
+          "hits": 4095,
+          "hit_fraction": 8.657394002208174e-06,
+          "backing_matrix_read_B": 23733347599360,
+          "local_fill_write_B": 50176,
+          "local_replay_read_B": 205470720,
+          "backing_matrix_plus_lookup_B_per_step": 92708589764.0
+        },
+        {
+          "policy": "tile_first",
+          "issues": 473006080,
+          "hits": 443443200,
+          "hit_fraction": 0.9375,
+          "backing_matrix_read_B": 1483347066880,
+          "local_fill_write_B": 1483347066880,
+          "local_replay_read_B": 22250206003200,
+          "backing_matrix_plus_lookup_B_per_step": 5794525184.0
+        }
+      ]
+    }
+  ]
+}

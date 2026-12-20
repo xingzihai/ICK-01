@@ -1,0 +1,3450 @@
+{
+  "rtl_sha256": "7303b7132a2418e8b1169f94ebcd7753cb8924846026b3015fea1a9e0a409a48",
+  "stub_sha256": "1c66f096c388be27d1353cb5c06281b70c7ac0a6c6a308a7ce76e880c6186972",
+  "lib_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "macro_sha256": {
+    "fakeram45_1024x32": "713385b60a8e3b0268525b6f5b8ebfcf546f7ff4da2270c13c8b26feb9eb3418",
+    "fakeram45_256x16": "1226b624618d90376b0af26ed788adcfe8e8a57e78e2c10b3583f656f7a039e0",
+    "fakeram45_128x256": "768fff11c01f97f6385b5512cd48bf6891765caa73f1c6bada12f3044b8284a0"
+  },
+  "map_sha256": "f86a8600653c371651e2641b25267895beff842740784249e02fc1e5508eb6b1",
+  "script_sha256": "fa07620eb91c15a8a48627f65f0fe9541d33cc83c0ee4a76d1c2c04ed0b09cd1",
+  "tcl_sha256": "9c3974f0bceb0272f3097191a88a848dc046ff3487e27dd4923b2d93b4c952f1",
+  "dependencies_sha256": {
+    "edge_map.py": "7b13ae4e1acdf7ac718782dd8fcc1419d7f0d7c2272782f88572954d67fe6d33",
+    "edge_common.py": "410d3351f9a2eed4ce7c85390fb70a657cccc18195a7e6de7df275f590709e53",
+    "shared_control.py": "12e610754fe0133d7a49a71c520d23ff0c50420f42a7d7cd734796023851e93f",
+    "shared_route.py": "aeb71f3682b203d2da821296d0a7915172a4d2297254c00214c12f8b6107f111",
+    "shared_direct_sta.py": "1bc4c56fb7c6a59f89fa94dadb9c619f1322e490b2c699a8b65f1615994664f8",
+    "shared_map.py": "e0011056d441f4301a8c89c7b181ff034e33f288abac23b127f8264095c6fa3b"
+  },
+  "opensta": "2.0.17",
+  "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+  "period_ns": 4.0,
+  "corner": "Nangate45 TT 1.10 V 25 C and abstract FakeRAM",
+  "method": "Hierarchical pre-layout timing, explicit buffer trees, broadcast lumped wire C",
+  "scan_enable": 0,
+  "clock_gates": 16,
+  "placement": false,
+  "extracted_rc": false,
+  "signoff": false,
+  "cases": [
+    {
+      "narrow": false,
+      "raw_sha256": "efcb1144de9442fc9162825e331aa3f1e82317ee0c28efcf1bc8e92d06079dd7",
+      "fixed_sha256": "fec16275bf65eaa17ddd202e13a0b2937e30da4f0538edeb5c0cac182a451490",
+      "fixed_verilog_sha256": "c90344b12359bb5edf3ca6cc5086799fc39a8fe0da7bd433dd4ae56e22ab4966",
+      "contracted_graph_sha256": "0d0c12697811621dc039cede49e1ab4186feadd0fc286c8b287a29ca2904eb8b",
+      "before": {
+        "classes": {
+          "activation_trunk": {
+            "nets": 1280,
+            "sink_pins": 2560,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "bus[0]",
+              "driver": "MUX2_X1/Z",
+              "fanout": 2,
+              "pin_fF": 6.390708,
+              "with_wire_fF": 7.089558,
+              "max_cap_fF": 60.5011
+            }
+          },
+          "branch": {
+            "nets": 2560,
+            "sink_pins": 15872,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "low[4]",
+              "driver": "AND2_X4/ZN",
+              "fanout": 8,
+              "pin_fF": 30.990872,
+              "with_wire_fF": 35.013009,
+              "max_cap_fF": 241.699
+            }
+          },
+          "clock": {
+            "nets": 17,
+            "sink_pins": 52164,
+            "over_pin_only": 16,
+            "over_with_wire": 16,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "pe_clk[0]",
+              "driver": "CLKGATETST_X4/GCK",
+              "fanout": 6274,
+              "pin_fF": 5958.122922,
+              "with_wire_fF": 11518.199399,
+              "max_cap_fF": 242.92
+            }
+          },
+          "constant": {
+            "nets": 25,
+            "sink_pins": 42,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "a_fault[3]",
+              "driver": "constant/0",
+              "fanout": 2,
+              "pin_fF": 5.514298,
+              "with_wire_fF": 6.213148,
+              "max_cap_fF": null
+            }
+          },
+          "global_logic": {
+            "nets": 4043,
+            "sink_pins": 8594,
+            "over_pin_only": 32,
+            "over_with_wire": 53,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "out_epoch[14]",
+              "driver": "DFF_X1/Q",
+              "fanout": 66,
+              "pin_fF": 113.502668,
+              "with_wire_fF": 167.083145,
+              "max_cap_fF": 60.73
+            }
+          },
+          "isolation_enable": {
+            "nets": 2,
+            "sink_pins": 2562,
+            "over_pin_only": 2,
+            "over_with_wire": 2,
+            "worst_load": {
+              "module": "ick_edge_split",
+              "label": "pass[0]",
+              "driver": "DFF_X1/Q",
+              "fanout": 1281,
+              "pin_fF": 4527.6677,
+              "with_wire_fF": 5658.953177,
+              "max_cap_fF": 60.73
+            }
+          },
+          "local_logic": {
+            "nets": 680503,
+            "sink_pins": 1578229,
+            "over_pin_only": 16,
+            "over_with_wire": 1297,
+            "worst_load": {
+              "module": "ick_edge_lane",
+              "label": "weights[2]",
+              "driver": "INV_X1/ZN",
+              "fanout": 24,
+              "pin_fF": 57.01528,
+              "with_wire_fF": 73.341757,
+              "max_cap_fF": 60.73
+            }
+          },
+          "macro_address": {
+            "nets": 184,
+            "sink_pins": 2288,
+            "over_pin_only": 112,
+            "over_with_wire": 160,
+            "worst_load": {
+              "module": "ick_weight_store",
+              "label": "bank[0].addr[3]",
+              "driver": "MUX2_X1/Z",
+              "fanout": 14,
+              "pin_fF": 70.0,
+              "with_wire_fF": 77.456477,
+              "max_cap_fF": 60.5011
+            }
+          },
+          "macro_enable": {
+            "nets": 117,
+            "sink_pins": 620,
+            "over_pin_only": 64,
+            "over_with_wire": 64,
+            "worst_load": {
+              "module": "ick_weight_store",
+              "label": "bank[0].wr",
+              "driver": "BUF_X2/Z",
+              "fanout": 23,
+              "pin_fF": 87.006539,
+              "with_wire_fF": 102.446016,
+              "max_cap_fF": 121.155
+            }
+          },
+          "macro_write_data": {
+            "nets": 1120,
+            "sink_pins": 2016,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_compact_store",
+              "label": "padded[128]",
+              "driver": "AND2_X1/ZN",
+              "fanout": 2,
+              "pin_fF": 10.0,
+              "with_wire_fF": 10.69885,
+              "max_cap_fF": 60.5774
+            }
+          },
+          "primary_input": {
+            "nets": 3252,
+            "sink_pins": 11648,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "w_data[0]",
+              "driver": "input/w_data",
+              "fanout": 8,
+              "pin_fF": 40.0,
+              "with_wire_fF": 44.022137,
+              "max_cap_fF": null
+            }
+          },
+          "reset": {
+            "nets": 1,
+            "sink_pins": 79,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "rst_n",
+              "driver": "input/rst_n",
+              "fanout": 79,
+              "pin_fF": 128.333838,
+              "with_wire_fF": 193.445315,
+              "max_cap_fF": null
+            }
+          }
+        },
+        "over_pin_only": 242,
+        "over_with_wire": 1592,
+        "activation_trunk": {
+          "data": {
+            "fanout_histogram": {
+              "2": 1024
+            },
+            "min_pin_fF": 6.390708,
+            "mean_pin_fF": 6.390708,
+            "max_pin_fF": 6.390708
+          },
+          "scale": {
+            "fanout_histogram": {
+              "2": 256
+            },
+            "min_pin_fF": 6.390708,
+            "mean_pin_fF": 6.390708,
+            "max_pin_fF": 6.390708
+          }
+        },
+        "control": {
+          "rst_n": {
+            "module": "ick_edge_array",
+            "label": "rst_n",
+            "driver": "input/rst_n",
+            "fanout": 79,
+            "pin_fF": 128.333838,
+            "with_wire_fF": 193.445315,
+            "max_cap_fF": null
+          },
+          "out_epoch[0]": {
+            "module": "ick_shared_array",
+            "label": "out_epoch[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 50,
+            "pin_fF": 87.750956,
+            "with_wire_fF": 127.139433,
+            "max_cap_fF": 60.73
+          },
+          "wave_done": {
+            "module": "ick_shared_array",
+            "label": "wave_done",
+            "driver": "INV_X1/ZN",
+            "fanout": 2,
+            "pin_fF": 4.872659,
+            "with_wire_fF": 5.571509,
+            "max_cap_fF": 60.73
+          },
+          "run": {
+            "module": "ick_shared_array",
+            "label": "run",
+            "driver": "NOR3_X1/ZN",
+            "fanout": 4,
+            "pin_fF": 4.558383,
+            "with_wire_fF": 6.194029,
+            "max_cap_fF": 16.0217
+          },
+          "a_addr[0]": {
+            "module": "ick_shared_array",
+            "label": "a_addr[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 33,
+            "pin_fF": 40.75837,
+            "with_wire_fF": 65.067847,
+            "max_cap_fF": 60.73
+          },
+          "a_read": {
+            "module": "ick_shared_array",
+            "label": "a_read",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 10,
+            "pin_fF": 14.49789,
+            "with_wire_fF": 19.156077,
+            "max_cap_fF": 26.7029
+          },
+          "step": {
+            "module": "ick_shared_array",
+            "label": "step",
+            "driver": "NOR4_X4/ZN",
+            "fanout": 10,
+            "pin_fF": 12.443895,
+            "with_wire_fF": 17.102082,
+            "max_cap_fF": 41.5039
+          },
+          "clk": {
+            "module": "ick_shared_array",
+            "label": "clk",
+            "driver": "input/clk",
+            "fanout": 500,
+            "pin_fF": 747.108231,
+            "with_wire_fF": 1185.646708,
+            "max_cap_fF": null
+          },
+          "out_mask[1]": {
+            "module": "ick_shared_array",
+            "label": "out_mask[1]",
+            "driver": "OR3_X1/ZN",
+            "fanout": 41,
+            "pin_fF": 42.432016,
+            "with_wire_fF": 73.837493,
+            "max_cap_fF": 60.5774
+          },
+          "seq_out[0]": {
+            "module": "ick_shared_array",
+            "label": "seq_out[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 25,
+            "pin_fF": 54.844791,
+            "with_wire_fF": 72.058268,
+            "max_cap_fF": 60.73
+          }
+        },
+        "gated_clocks": {
+          "pe_clk[0]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[0]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[1]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[1]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[2]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[2]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[3]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[3]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[4]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[4]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[5]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[5]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[6]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[6]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[7]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[7]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          }
+        }
+      },
+      "after": {
+        "classes": {
+          "activation_trunk": {
+            "nets": 1280,
+            "sink_pins": 2560,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "bus[0]",
+              "driver": "MUX2_X2/Z",
+              "fanout": 2,
+              "pin_fF": 6.390708,
+              "with_wire_fF": 7.089558,
+              "max_cap_fF": 120.85
+            }
+          },
+          "branch": {
+            "nets": 8960,
+            "sink_pins": 22272,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "edge_trunk_4_b2_net",
+              "driver": "BUF_X4/Z",
+              "fanout": 4,
+              "pin_fF": 15.495436,
+              "with_wire_fF": 17.131082,
+              "max_cap_fF": 242.31
+            }
+          },
+          "clock": {
+            "nets": 2584,
+            "sink_pins": 54731,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "clk",
+              "driver": "input/clk",
+              "fanout": 47,
+              "pin_fF": 115.079078,
+              "with_wire_fF": 151.806555,
+              "max_cap_fF": null
+            }
+          },
+          "constant": {
+            "nets": 25,
+            "sink_pins": 42,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "a_fault[3]",
+              "driver": "constant/0",
+              "fanout": 2,
+              "pin_fF": 5.514298,
+              "with_wire_fF": 6.213148,
+              "max_cap_fF": null
+            }
+          },
+          "global_logic": {
+            "nets": 14239,
+            "sink_pins": 21167,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "6048",
+              "driver": "BUF_X16/Z",
+              "fanout": 10,
+              "pin_fF": 124.10827,
+              "with_wire_fF": 128.766457,
+              "max_cap_fF": 965.576
+            }
+          },
+          "isolation_enable": {
+            "nets": 174,
+            "sink_pins": 2734,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_split",
+              "label": "edge_en_left_0_leaf_net",
+              "driver": "BUF_X4/Z",
+              "fanout": 16,
+              "pin_fF": 56.584016,
+              "with_wire_fF": 65.814493,
+              "max_cap_fF": 242.31
+            }
+          },
+          "local_logic": {
+            "nets": 682280,
+            "sink_pins": 1580166,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_reduce",
+              "label": "811",
+              "driver": "BUF_X4/Z",
+              "fanout": 10,
+              "pin_fF": 34.01892,
+              "with_wire_fF": 38.677107,
+              "max_cap_fF": 242.31
+            }
+          },
+          "macro_address": {
+            "nets": 344,
+            "sink_pins": 2288,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_compact_store",
+              "label": "addr[6]",
+              "driver": "MUX2_X1/Z",
+              "fanout": 9,
+              "pin_fF": 45.0,
+              "with_wire_fF": 49.520897,
+              "max_cap_fF": 60.5011
+            }
+          },
+          "macro_enable": {
+            "nets": 117,
+            "sink_pins": 620,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_weight_store",
+              "label": "bank[0].wr",
+              "driver": "BUF_X2/Z",
+              "fanout": 23,
+              "pin_fF": 87.006539,
+              "with_wire_fF": 102.446016,
+              "max_cap_fF": 121.155
+            }
+          },
+          "macro_write_data": {
+            "nets": 2944,
+            "sink_pins": 8960,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_weight_store",
+              "label": "edge_fix_17202_net",
+              "driver": "BUF_X2/Z",
+              "fanout": 7,
+              "pin_fF": 35.0,
+              "with_wire_fF": 38.30239,
+              "max_cap_fF": 121.155
+            }
+          },
+          "primary_input": {
+            "nets": 3252,
+            "sink_pins": 4229,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "cmd_epoch[0]",
+              "driver": "input/cmd_epoch",
+              "fanout": 19,
+              "pin_fF": 30.473602,
+              "with_wire_fF": 42.365079,
+              "max_cap_fF": null
+            }
+          },
+          "reset": {
+            "nets": 1,
+            "sink_pins": 1,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "rst_n",
+              "driver": "input/rst_n",
+              "fanout": 1,
+              "pin_fF": 0.77983,
+              "with_wire_fF": 1.08957,
+              "max_cap_fF": null
+            }
+          }
+        },
+        "over_pin_only": 0,
+        "over_with_wire": 0,
+        "activation_trunk": {
+          "data": {
+            "fanout_histogram": {
+              "2": 1024
+            },
+            "min_pin_fF": 6.390708,
+            "mean_pin_fF": 6.390708,
+            "max_pin_fF": 6.390708
+          },
+          "scale": {
+            "fanout_histogram": {
+              "2": 256
+            },
+            "min_pin_fF": 6.390708,
+            "mean_pin_fF": 6.390708,
+            "max_pin_fF": 6.390708
+          }
+        },
+        "control": {
+          "wave_done": {
+            "module": "ick_shared_array",
+            "label": "wave_done",
+            "driver": "INV_X1/ZN",
+            "fanout": 2,
+            "pin_fF": 4.872659,
+            "with_wire_fF": 5.571509,
+            "max_cap_fF": 60.73
+          },
+          "run": {
+            "module": "ick_shared_array",
+            "label": "run",
+            "driver": "NOR3_X1/ZN",
+            "fanout": 4,
+            "pin_fF": 4.558383,
+            "with_wire_fF": 6.194029,
+            "max_cap_fF": 16.0217
+          },
+          "a_read": {
+            "module": "ick_shared_array",
+            "label": "a_read",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 10,
+            "pin_fF": 14.49789,
+            "with_wire_fF": 19.156077,
+            "max_cap_fF": 26.7029
+          },
+          "step": {
+            "module": "ick_shared_array",
+            "label": "step",
+            "driver": "NOR4_X4/ZN",
+            "fanout": 10,
+            "pin_fF": 12.443895,
+            "with_wire_fF": 17.102082,
+            "max_cap_fF": 41.5039
+          },
+          "clk": {
+            "module": "ick_edge_array",
+            "label": "clk",
+            "driver": "input/clk",
+            "fanout": 47,
+            "pin_fF": 115.079078,
+            "with_wire_fF": 151.806555,
+            "max_cap_fF": null
+          },
+          "a_addr[0]": {
+            "module": "ick_shared_array",
+            "label": "a_addr[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 9,
+            "pin_fF": 12.397914,
+            "with_wire_fF": 16.918811,
+            "max_cap_fF": 60.73
+          },
+          "seq_out[0]": {
+            "module": "ick_shared_array",
+            "label": "seq_out[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 3,
+            "pin_fF": 4.503193,
+            "with_wire_fF": 5.649658,
+            "max_cap_fF": 60.73
+          },
+          "rst_n": {
+            "module": "ick_edge_array",
+            "label": "rst_n",
+            "driver": "input/rst_n",
+            "fanout": 1,
+            "pin_fF": 0.77983,
+            "with_wire_fF": 1.08957,
+            "max_cap_fF": null
+          },
+          "out_epoch[0]": {
+            "module": "ick_shared_array",
+            "label": "out_epoch[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 6,
+            "pin_fF": 12.794045,
+            "with_wire_fF": 15.425916,
+            "max_cap_fF": 60.73
+          },
+          "out_mask[1]": {
+            "module": "ick_shared_array",
+            "label": "out_mask[1]",
+            "driver": "OR3_X1/ZN",
+            "fanout": 5,
+            "pin_fF": 11.014836,
+            "with_wire_fF": 13.128078,
+            "max_cap_fF": 60.5774
+          }
+        },
+        "gated_clocks": {
+          "pe_clk[0]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[0]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[1]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[1]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[2]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[2]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[3]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[3]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[4]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[4]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[5]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[5]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[6]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[6]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[7]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[7]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          }
+        }
+      },
+      "control_by_class": {
+        "local_logic": 1553,
+        "primary_data_hold": 1824,
+        "global_logic": 266,
+        "macro_enable": 64,
+        "macro_address": 320
+      },
+      "cell_delta": {
+        "BUF_X2": 4027,
+        "BUF_X4": 6570,
+        "BUF_X8": 2,
+        "CLKBUF_X1": 9930,
+        "CLKBUF_X3": 2567,
+        "MUX2_X1": -1024,
+        "MUX2_X2": 1024
+      },
+      "input_delay_cells": {
+        "w_data": 6,
+        "w_scale": 5,
+        "w_tile": 4,
+        "w_epoch": 4,
+        "w_valid": 3,
+        "w_slot": 2,
+        "w_last": 2,
+        "a_scale": 2,
+        "a_data": 2,
+        "rst_n": 2,
+        "out_ready": 2
+      },
+      "incremental_area_um2": 28408.002,
+      "cell_plus_macro_um2": 4618658.111,
+      "raw": {
+        "wire_cap_factor": 0,
+        "propagated_clock": false,
+        "setup_ns": -12.6514931,
+        "hold_ns": 3.76e-05,
+        "worst_paths": {
+          "max": {
+            "start": "isolate.branches/_14_",
+            "end": "cluster[0].lane/hi/core/core/_11390_",
+            "slack_ns": -12.6514931
+          },
+          "min": {
+            "start": "a_scale[0]",
+            "end": "activations/scale_ram",
+            "slack_ns": 3.76e-05
+          }
+        },
+        "clock_gating_setup_ns": 1.8292859,
+        "clock_gating_hold_ns": 0.0833818,
+        "clock_gating_paths": {
+          "cluster[0].gates.gp/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[0].gates.gp/icg",
+              "slack_ns": 2.184839
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[0].gates.gp/icg",
+              "slack_ns": 0.0833818
+            }
+          },
+          "cluster[0].gates.gw/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[0].gates.gw/icg",
+              "slack_ns": 1.8292859
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[0].gates.gw/icg",
+              "slack_ns": 0.083386
+            }
+          },
+          "cluster[1].gates.gp/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[1].gates.gp/icg",
+              "slack_ns": 2.14656
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[1].gates.gp/icg",
+              "slack_ns": 0.0833818
+            }
+          },
+          "cluster[1].gates.gw/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[1].gates.gw/icg",
+              "slack_ns": 1.8299627
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[1].gates.gw/icg",
+              "slack_ns": 0.083386
+            }
+          },
+          "cluster[2].gates.gp/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[2].gates.gp/icg",
+              "slack_ns": 2.14656
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[2].gates.gp/icg",
+              "slack_ns": 0.0833818
+            }
+          },
+          "cluster[2].gates.gw/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[2].gates.gw/icg",
+              "slack_ns": 1.8292859
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[2].gates.gw/icg",
+              "slack_ns": 0.083386
+            }
+          },
+          "cluster[3].gates.gp/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[3].gates.gp/icg",
+              "slack_ns": 2.14656
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[3].gates.gp/icg",
+              "slack_ns": 0.0833818
+            }
+          },
+          "cluster[3].gates.gw/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[3].gates.gw/icg",
+              "slack_ns": 1.8299627
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[3].gates.gw/icg",
+              "slack_ns": 0.083386
+            }
+          },
+          "cluster[4].gates.gp/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[4].gates.gp/icg",
+              "slack_ns": 2.184839
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[4].gates.gp/icg",
+              "slack_ns": 0.0833818
+            }
+          },
+          "cluster[4].gates.gw/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[4].gates.gw/icg",
+              "slack_ns": 1.8299627
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[4].gates.gw/icg",
+              "slack_ns": 0.083386
+            }
+          },
+          "cluster[5].gates.gp/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[5].gates.gp/icg",
+              "slack_ns": 2.14656
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[5].gates.gp/icg",
+              "slack_ns": 0.0833818
+            }
+          },
+          "cluster[5].gates.gw/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[5].gates.gw/icg",
+              "slack_ns": 1.8299627
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[5].gates.gw/icg",
+              "slack_ns": 0.083386
+            }
+          },
+          "cluster[6].gates.gp/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[6].gates.gp/icg",
+              "slack_ns": 2.14656
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[6].gates.gp/icg",
+              "slack_ns": 0.0833818
+            }
+          },
+          "cluster[6].gates.gw/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[6].gates.gw/icg",
+              "slack_ns": 1.8299627
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[6].gates.gw/icg",
+              "slack_ns": 0.083386
+            }
+          },
+          "cluster[7].gates.gp/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[7].gates.gp/icg",
+              "slack_ns": 2.1465404
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[7].gates.gp/icg",
+              "slack_ns": 0.0833818
+            }
+          },
+          "cluster[7].gates.gw/icg/E": {
+            "max": {
+              "start": "_2966_",
+              "end": "cluster[7].gates.gw/icg",
+              "slack_ns": 1.8299628
+            },
+            "min": {
+              "start": "rst_n",
+              "end": "cluster[7].gates.gw/icg",
+              "slack_ns": 0.083386
+            }
+          }
+        },
+        "negative_hold_endpoints_by_launch": {},
+        "tied_endpoints": 8974,
+        "static_scan_endpoints": 16,
+        "dynamic_unconstrained": 0,
+        "transition_violations": 74416,
+        "pulse_or_period_violations": 0,
+        "gating_violations": 0,
+        "ram_pins": 20623,
+        "ram_over_227ps": 2144,
+        "max_ram_slew_ns": 0.2699482,
+        "broadcast": {},
+        "passes_timing_screen": false
+      },
+      "before_input_delays": {
+        "fixed_sha256": "e68c7c99e4e49ef9e664df06f3fdcfe1f457400c2a8cf40bfec230a871d333c5",
+        "fixed_verilog_sha256": "5dab2271e7e1ef6aa4c1defe4cadac93f85c5925654dfb294ceab540e6fe6140",
+        "area_um2": 4610733.971,
+        "timing": {
+          "wire_cap_factor": 2,
+          "propagated_clock": true,
+          "setup_ns": 0.4987051,
+          "hold_ns": -0.1113846,
+          "worst_paths": {
+            "max": {
+              "start": "cluster[0].lane/hi/reduce/_2572_",
+              "end": "cluster[0].lane/hi/reduce/_2754_",
+              "slack_ns": 0.4987051
+            },
+            "min": {
+              "start": "w_data[0]",
+              "end": "cluster[0].lane/store/bank[1].page[3].slice[0].u",
+              "slack_ns": -0.1113846
+            }
+          },
+          "clock_gating_setup_ns": 1.828229,
+          "clock_gating_hold_ns": 0.104918,
+          "clock_gating_paths": {
+            "cluster[0].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gp/icg",
+                "slack_ns": 2.1838093
+              },
+              "min": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gp/icg",
+                "slack_ns": 0.114969
+              }
+            },
+            "cluster[0].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gw/icg",
+                "slack_ns": 1.8283284
+              },
+              "min": {
+                "start": "w_valid[0]",
+                "end": "cluster[0].gates.gw/icg",
+                "slack_ns": 0.1050329
+              }
+            },
+            "cluster[1].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gp/icg",
+                "slack_ns": 2.145503
+              },
+              "min": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gp/icg",
+                "slack_ns": 0.1231408
+              }
+            },
+            "cluster[1].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gw/icg",
+                "slack_ns": 1.8289057
+              },
+              "min": {
+                "start": "w_valid[1]",
+                "end": "cluster[1].gates.gw/icg",
+                "slack_ns": 0.1067527
+              }
+            },
+            "cluster[2].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gp/icg",
+                "slack_ns": 2.145503
+              },
+              "min": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gp/icg",
+                "slack_ns": 0.1231408
+              }
+            },
+            "cluster[2].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gw/icg",
+                "slack_ns": 1.828229
+              },
+              "min": {
+                "start": "w_valid[2]",
+                "end": "cluster[2].gates.gw/icg",
+                "slack_ns": 0.104918
+              }
+            },
+            "cluster[3].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gp/icg",
+                "slack_ns": 2.145503
+              },
+              "min": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gp/icg",
+                "slack_ns": 0.1231408
+              }
+            },
+            "cluster[3].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gw/icg",
+                "slack_ns": 1.8289057
+              },
+              "min": {
+                "start": "w_valid[3]",
+                "end": "cluster[3].gates.gw/icg",
+                "slack_ns": 0.1063098
+              }
+            },
+            "cluster[4].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gp/icg",
+                "slack_ns": 2.1837826
+              },
+              "min": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gp/icg",
+                "slack_ns": 0.1231408
+              }
+            },
+            "cluster[4].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gw/icg",
+                "slack_ns": 1.8289057
+              },
+              "min": {
+                "start": "w_valid[4]",
+                "end": "cluster[4].gates.gw/icg",
+                "slack_ns": 0.1063072
+              }
+            },
+            "cluster[5].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gp/icg",
+                "slack_ns": 2.145503
+              },
+              "min": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gp/icg",
+                "slack_ns": 0.1231408
+              }
+            },
+            "cluster[5].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gw/icg",
+                "slack_ns": 1.8289057
+              },
+              "min": {
+                "start": "w_valid[5]",
+                "end": "cluster[5].gates.gw/icg",
+                "slack_ns": 0.1063088
+              }
+            },
+            "cluster[6].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gp/icg",
+                "slack_ns": 2.145503
+              },
+              "min": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gp/icg",
+                "slack_ns": 0.1231408
+              }
+            },
+            "cluster[6].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gw/icg",
+                "slack_ns": 1.8289057
+              },
+              "min": {
+                "start": "w_valid[6]",
+                "end": "cluster[6].gates.gw/icg",
+                "slack_ns": 0.1063071
+              }
+            },
+            "cluster[7].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gp/icg",
+                "slack_ns": 2.1454835
+              },
+              "min": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gp/icg",
+                "slack_ns": 0.1231408
+              }
+            },
+            "cluster[7].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gw/icg",
+                "slack_ns": 1.8289059
+              },
+              "min": {
+                "start": "w_valid[7]",
+                "end": "cluster[7].gates.gw/icg",
+                "slack_ns": 0.1082844
+              }
+            }
+          },
+          "negative_hold_endpoints_by_launch": {
+            "w_data": 6144,
+            "w_scale": 512,
+            "w_tile": 512,
+            "w_epoch": 512,
+            "w_valid": 280,
+            "a_scale": 256,
+            "rst_n": 80,
+            "a_data": 2048,
+            "out_ready": 16
+          },
+          "tied_endpoints": 8974,
+          "static_scan_endpoints": 16,
+          "dynamic_unconstrained": 0,
+          "transition_violations": 0,
+          "pulse_or_period_violations": 0,
+          "gating_violations": 0,
+          "ram_pins": 20623,
+          "ram_over_227ps": 0,
+          "max_ram_slew_ns": 0.1798972,
+          "broadcast": {
+            "verified": 10412,
+            "max_error_fF": 8.5e-06,
+            "over_limit": 0,
+            "by_node": {
+              "b0/AND2_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 241.699,
+                "over": 0
+              },
+              "b1/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b2/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 142.196814,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b3/AND2_X4": {
+                "nets": 1280,
+                "max_fF": 54.158002,
+                "limit_fF": 241.699,
+                "over": 0
+              },
+              "b4/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b5/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b6/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 142.196814,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_leaf/BUF_X4": {
+                "nets": 160,
+                "max_fF": 60.554927,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_mid/BUF_X4": {
+                "nets": 10,
+                "max_fF": 117.96476,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_root/BUF_X8": {
+                "nets": 2,
+                "max_fF": 241.472423,
+                "limit_fF": 484.009,
+                "over": 0
+              },
+              "root/MUX2_X2": {
+                "nets": 1024,
+                "max_fF": 98.50365,
+                "limit_fF": 120.85,
+                "over": 0
+              },
+              "root/fakeram45_128x256": {
+                "nets": 256,
+                "max_fF": 98.50365,
+                "limit_fF": 500.0,
+                "over": 0
+              }
+            }
+          },
+          "passes_timing_screen": false
+        }
+      },
+      "screens": [
+        {
+          "wire_cap_factor": 2,
+          "propagated_clock": true,
+          "setup_ns": 0.4987051,
+          "hold_ns": 0.0059601,
+          "worst_paths": {
+            "max": {
+              "start": "cluster[0].lane/hi/reduce/_2572_",
+              "end": "cluster[0].lane/hi/reduce/_2754_",
+              "slack_ns": 0.4987051
+            },
+            "min": {
+              "start": "a_window[4]",
+              "end": "activations/_3936_",
+              "slack_ns": 0.0059601
+            }
+          },
+          "clock_gating_setup_ns": 1.7131554,
+          "clock_gating_hold_ns": 0.161351,
+          "clock_gating_paths": {
+            "cluster[0].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gp/icg",
+                "slack_ns": 2.068239
+              },
+              "min": {
+                "start": "_3297_",
+                "end": "cluster[0].gates.gp/icg",
+                "slack_ns": 0.1997955
+              }
+            },
+            "cluster[0].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gw/icg",
+                "slack_ns": 1.713246
+              },
+              "min": {
+                "start": "cmd_mask[0]",
+                "end": "cluster[0].gates.gw/icg",
+                "slack_ns": 0.1613616
+              }
+            },
+            "cluster[1].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gp/icg",
+                "slack_ns": 2.029942
+              },
+              "min": {
+                "start": "_3298_",
+                "end": "cluster[1].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[1].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gw/icg",
+                "slack_ns": 1.7146558
+              },
+              "min": {
+                "start": "cmd_mask[1]",
+                "end": "cluster[1].gates.gw/icg",
+                "slack_ns": 0.1780616
+              }
+            },
+            "cluster[2].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gp/icg",
+                "slack_ns": 2.029942
+              },
+              "min": {
+                "start": "_3299_",
+                "end": "cluster[2].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[2].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gw/icg",
+                "slack_ns": 1.7131554
+              },
+              "min": {
+                "start": "cmd_mask[2]",
+                "end": "cluster[2].gates.gw/icg",
+                "slack_ns": 0.161351
+              }
+            },
+            "cluster[3].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gp/icg",
+                "slack_ns": 2.029942
+              },
+              "min": {
+                "start": "_3300_",
+                "end": "cluster[3].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[3].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gw/icg",
+                "slack_ns": 1.7146558
+              },
+              "min": {
+                "start": "cmd_mask[3]",
+                "end": "cluster[3].gates.gw/icg",
+                "slack_ns": 0.1776187
+              }
+            },
+            "cluster[4].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gp/icg",
+                "slack_ns": 2.0682211
+              },
+              "min": {
+                "start": "_3301_",
+                "end": "cluster[4].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[4].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gw/icg",
+                "slack_ns": 1.7146558
+              },
+              "min": {
+                "start": "cmd_mask[4]",
+                "end": "cluster[4].gates.gw/icg",
+                "slack_ns": 0.1776161
+              }
+            },
+            "cluster[5].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gp/icg",
+                "slack_ns": 2.029942
+              },
+              "min": {
+                "start": "_3302_",
+                "end": "cluster[5].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[5].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gw/icg",
+                "slack_ns": 1.7146558
+              },
+              "min": {
+                "start": "cmd_mask[5]",
+                "end": "cluster[5].gates.gw/icg",
+                "slack_ns": 0.1776177
+              }
+            },
+            "cluster[6].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gp/icg",
+                "slack_ns": 2.029942
+              },
+              "min": {
+                "start": "_3303_",
+                "end": "cluster[6].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[6].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gw/icg",
+                "slack_ns": 1.7146558
+              },
+              "min": {
+                "start": "cmd_mask[6]",
+                "end": "cluster[6].gates.gw/icg",
+                "slack_ns": 0.1776161
+              }
+            },
+            "cluster[7].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gp/icg",
+                "slack_ns": 2.0299225
+              },
+              "min": {
+                "start": "_3304_",
+                "end": "cluster[7].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[7].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gw/icg",
+                "slack_ns": 1.714656
+              },
+              "min": {
+                "start": "cmd_mask[7]",
+                "end": "cluster[7].gates.gw/icg",
+                "slack_ns": 0.1788449
+              }
+            }
+          },
+          "negative_hold_endpoints_by_launch": {},
+          "tied_endpoints": 8974,
+          "static_scan_endpoints": 16,
+          "dynamic_unconstrained": 0,
+          "transition_violations": 0,
+          "pulse_or_period_violations": 0,
+          "gating_violations": 0,
+          "ram_pins": 20623,
+          "ram_over_227ps": 0,
+          "max_ram_slew_ns": 0.1798972,
+          "broadcast": {
+            "verified": 10412,
+            "max_error_fF": 8.5e-06,
+            "over_limit": 0,
+            "by_node": {
+              "b0/AND2_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 241.699,
+                "over": 0
+              },
+              "b1/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b2/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 142.196814,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b3/AND2_X4": {
+                "nets": 1280,
+                "max_fF": 54.158002,
+                "limit_fF": 241.699,
+                "over": 0
+              },
+              "b4/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b5/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b6/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 142.196814,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_leaf/BUF_X4": {
+                "nets": 160,
+                "max_fF": 60.554927,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_mid/BUF_X4": {
+                "nets": 10,
+                "max_fF": 117.96476,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_root/BUF_X8": {
+                "nets": 2,
+                "max_fF": 241.472423,
+                "limit_fF": 484.009,
+                "over": 0
+              },
+              "root/MUX2_X2": {
+                "nets": 1024,
+                "max_fF": 98.50365,
+                "limit_fF": 120.85,
+                "over": 0
+              },
+              "root/fakeram45_128x256": {
+                "nets": 256,
+                "max_fF": 98.50365,
+                "limit_fF": 500.0,
+                "over": 0
+              }
+            }
+          },
+          "passes_timing_screen": true
+        },
+        {
+          "wire_cap_factor": 1,
+          "propagated_clock": true,
+          "setup_ns": 0.4987051,
+          "hold_ns": 0.0059601,
+          "worst_paths": {
+            "max": {
+              "start": "cluster[0].lane/hi/reduce/_2572_",
+              "end": "cluster[0].lane/hi/reduce/_2754_",
+              "slack_ns": 0.4987051
+            },
+            "min": {
+              "start": "a_window[4]",
+              "end": "activations/_3936_",
+              "slack_ns": 0.0059601
+            }
+          },
+          "clock_gating_setup_ns": 1.7131554,
+          "clock_gating_hold_ns": 0.161351,
+          "clock_gating_paths": {
+            "cluster[0].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gp/icg",
+                "slack_ns": 2.068239
+              },
+              "min": {
+                "start": "_3297_",
+                "end": "cluster[0].gates.gp/icg",
+                "slack_ns": 0.1997955
+              }
+            },
+            "cluster[0].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gw/icg",
+                "slack_ns": 1.713246
+              },
+              "min": {
+                "start": "cmd_mask[0]",
+                "end": "cluster[0].gates.gw/icg",
+                "slack_ns": 0.1613616
+              }
+            },
+            "cluster[1].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gp/icg",
+                "slack_ns": 2.029942
+              },
+              "min": {
+                "start": "_3298_",
+                "end": "cluster[1].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[1].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gw/icg",
+                "slack_ns": 1.7146558
+              },
+              "min": {
+                "start": "cmd_mask[1]",
+                "end": "cluster[1].gates.gw/icg",
+                "slack_ns": 0.1780616
+              }
+            },
+            "cluster[2].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gp/icg",
+                "slack_ns": 2.029942
+              },
+              "min": {
+                "start": "_3299_",
+                "end": "cluster[2].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[2].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gw/icg",
+                "slack_ns": 1.7131554
+              },
+              "min": {
+                "start": "cmd_mask[2]",
+                "end": "cluster[2].gates.gw/icg",
+                "slack_ns": 0.161351
+              }
+            },
+            "cluster[3].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gp/icg",
+                "slack_ns": 2.029942
+              },
+              "min": {
+                "start": "_3300_",
+                "end": "cluster[3].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[3].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gw/icg",
+                "slack_ns": 1.7146558
+              },
+              "min": {
+                "start": "cmd_mask[3]",
+                "end": "cluster[3].gates.gw/icg",
+                "slack_ns": 0.1776187
+              }
+            },
+            "cluster[4].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gp/icg",
+                "slack_ns": 2.0682211
+              },
+              "min": {
+                "start": "_3301_",
+                "end": "cluster[4].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[4].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gw/icg",
+                "slack_ns": 1.7146558
+              },
+              "min": {
+                "start": "cmd_mask[4]",
+                "end": "cluster[4].gates.gw/icg",
+                "slack_ns": 0.1776161
+              }
+            },
+            "cluster[5].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gp/icg",
+                "slack_ns": 2.029942
+              },
+              "min": {
+                "start": "_3302_",
+                "end": "cluster[5].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[5].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gw/icg",
+                "slack_ns": 1.7146558
+              },
+              "min": {
+                "start": "cmd_mask[5]",
+                "end": "cluster[5].gates.gw/icg",
+                "slack_ns": 0.1776177
+              }
+            },
+            "cluster[6].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gp/icg",
+                "slack_ns": 2.029942
+              },
+              "min": {
+                "start": "_3303_",
+                "end": "cluster[6].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[6].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gw/icg",
+                "slack_ns": 1.7146558
+              },
+              "min": {
+                "start": "cmd_mask[6]",
+                "end": "cluster[6].gates.gw/icg",
+                "slack_ns": 0.1776161
+              }
+            },
+            "cluster[7].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gp/icg",
+                "slack_ns": 2.0299225
+              },
+              "min": {
+                "start": "_3304_",
+                "end": "cluster[7].gates.gp/icg",
+                "slack_ns": 0.1997998
+              }
+            },
+            "cluster[7].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gw/icg",
+                "slack_ns": 1.714656
+              },
+              "min": {
+                "start": "cmd_mask[7]",
+                "end": "cluster[7].gates.gw/icg",
+                "slack_ns": 0.1788449
+              }
+            }
+          },
+          "negative_hold_endpoints_by_launch": {},
+          "tied_endpoints": 8974,
+          "static_scan_endpoints": 16,
+          "dynamic_unconstrained": 0,
+          "transition_violations": 0,
+          "pulse_or_period_violations": 0,
+          "gating_violations": 0,
+          "ram_pins": 20623,
+          "ram_over_227ps": 0,
+          "max_ram_slew_ns": 0.1798972,
+          "broadcast": {
+            "verified": 10412,
+            "max_error_fF": 6.4e-06,
+            "over_limit": 0,
+            "by_node": {
+              "b0/AND2_X4": {
+                "nets": 1280,
+                "max_fF": 74.500301,
+                "limit_fF": 241.699,
+                "over": 0
+              },
+              "b1/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 74.500301,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b2/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 78.846129,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b3/AND2_X4": {
+                "nets": 1280,
+                "max_fF": 28.779947,
+                "limit_fF": 241.699,
+                "over": 0
+              },
+              "b4/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 74.500301,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b5/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 74.500301,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b6/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 78.846129,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_leaf/BUF_X4": {
+                "nets": 160,
+                "max_fF": 58.569475,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_mid/BUF_X4": {
+                "nets": 10,
+                "max_fF": 86.197515,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_root/BUF_X8": {
+                "nets": 2,
+                "max_fF": 129.240937,
+                "limit_fF": 484.009,
+                "over": 0
+              },
+              "root/MUX2_X2": {
+                "nets": 1024,
+                "max_fF": 52.447179,
+                "limit_fF": 120.85,
+                "over": 0
+              },
+              "root/fakeram45_128x256": {
+                "nets": 256,
+                "max_fF": 52.447179,
+                "limit_fF": 500.0,
+                "over": 0
+              }
+            }
+          },
+          "passes_timing_screen": true
+        },
+        {
+          "wire_cap_factor": 2,
+          "propagated_clock": false,
+          "setup_ns": 0.4989125,
+          "hold_ns": 0.0251031,
+          "worst_paths": {
+            "max": {
+              "start": "cluster[0].lane/hi/reduce/_2572_",
+              "end": "cluster[0].lane/hi/reduce/_2754_",
+              "slack_ns": 0.4989125
+            },
+            "min": {
+              "start": "_3038_",
+              "end": "out_tile[0]",
+              "slack_ns": 0.0251031
+            }
+          },
+          "clock_gating_setup_ns": 1.6922246,
+          "clock_gating_hold_ns": 0.1266555,
+          "clock_gating_paths": {
+            "cluster[0].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gp/icg",
+                "slack_ns": 2.0473077
+              },
+              "min": {
+                "start": "_3297_",
+                "end": "cluster[0].gates.gp/icg",
+                "slack_ns": 0.1266772
+              }
+            },
+            "cluster[0].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gw/icg",
+                "slack_ns": 1.6923134
+              },
+              "min": {
+                "start": "cmd_mask[0]",
+                "end": "cluster[0].gates.gw/icg",
+                "slack_ns": 0.1663875
+              }
+            },
+            "cluster[1].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gp/icg",
+                "slack_ns": 2.0090113
+              },
+              "min": {
+                "start": "_3298_",
+                "end": "cluster[1].gates.gp/icg",
+                "slack_ns": 0.1266555
+              }
+            },
+            "cluster[1].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gw/icg",
+                "slack_ns": 1.693725
+              },
+              "min": {
+                "start": "cmd_mask[1]",
+                "end": "cluster[1].gates.gw/icg",
+                "slack_ns": 0.1830666
+              }
+            },
+            "cluster[2].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gp/icg",
+                "slack_ns": 2.0090113
+              },
+              "min": {
+                "start": "_3299_",
+                "end": "cluster[2].gates.gp/icg",
+                "slack_ns": 0.1266555
+              }
+            },
+            "cluster[2].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gw/icg",
+                "slack_ns": 1.6922246
+              },
+              "min": {
+                "start": "cmd_mask[2]",
+                "end": "cluster[2].gates.gw/icg",
+                "slack_ns": 0.166356
+              }
+            },
+            "cluster[3].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gp/icg",
+                "slack_ns": 2.0090113
+              },
+              "min": {
+                "start": "_3300_",
+                "end": "cluster[3].gates.gp/icg",
+                "slack_ns": 0.1266555
+              }
+            },
+            "cluster[3].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gw/icg",
+                "slack_ns": 1.693725
+              },
+              "min": {
+                "start": "_2992_",
+                "end": "cluster[3].gates.gw/icg",
+                "slack_ns": 0.1735236
+              }
+            },
+            "cluster[4].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gp/icg",
+                "slack_ns": 2.0472903
+              },
+              "min": {
+                "start": "_3301_",
+                "end": "cluster[4].gates.gp/icg",
+                "slack_ns": 0.1266555
+              }
+            },
+            "cluster[4].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gw/icg",
+                "slack_ns": 1.693725
+              },
+              "min": {
+                "start": "_2993_",
+                "end": "cluster[4].gates.gw/icg",
+                "slack_ns": 0.1670462
+              }
+            },
+            "cluster[5].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gp/icg",
+                "slack_ns": 2.0090113
+              },
+              "min": {
+                "start": "_3302_",
+                "end": "cluster[5].gates.gp/icg",
+                "slack_ns": 0.1266555
+              }
+            },
+            "cluster[5].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gw/icg",
+                "slack_ns": 1.693725
+              },
+              "min": {
+                "start": "_2994_",
+                "end": "cluster[5].gates.gw/icg",
+                "slack_ns": 0.1712987
+              }
+            },
+            "cluster[6].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gp/icg",
+                "slack_ns": 2.0090113
+              },
+              "min": {
+                "start": "_3303_",
+                "end": "cluster[6].gates.gp/icg",
+                "slack_ns": 0.1266555
+              }
+            },
+            "cluster[6].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gw/icg",
+                "slack_ns": 1.693725
+              },
+              "min": {
+                "start": "_2995_",
+                "end": "cluster[6].gates.gw/icg",
+                "slack_ns": 0.1669925
+              }
+            },
+            "cluster[7].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gp/icg",
+                "slack_ns": 2.0089915
+              },
+              "min": {
+                "start": "_3304_",
+                "end": "cluster[7].gates.gp/icg",
+                "slack_ns": 0.1266555
+              }
+            },
+            "cluster[7].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gw/icg",
+                "slack_ns": 1.6937252
+              },
+              "min": {
+                "start": "_2996_",
+                "end": "cluster[7].gates.gw/icg",
+                "slack_ns": 0.157432
+              }
+            }
+          },
+          "negative_hold_endpoints_by_launch": {},
+          "tied_endpoints": 8974,
+          "static_scan_endpoints": 16,
+          "dynamic_unconstrained": 0,
+          "transition_violations": 0,
+          "pulse_or_period_violations": 0,
+          "gating_violations": 0,
+          "ram_pins": 20623,
+          "ram_over_227ps": 0,
+          "max_ram_slew_ns": 0.1798972,
+          "broadcast": {
+            "verified": 10412,
+            "max_error_fF": 8.5e-06,
+            "over_limit": 0,
+            "by_node": {
+              "b0/AND2_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 241.699,
+                "over": 0
+              },
+              "b1/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b2/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 142.196814,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b3/AND2_X4": {
+                "nets": 1280,
+                "max_fF": 54.158002,
+                "limit_fF": 241.699,
+                "over": 0
+              },
+              "b4/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b5/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b6/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 142.196814,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_leaf/BUF_X4": {
+                "nets": 160,
+                "max_fF": 60.554927,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_mid/BUF_X4": {
+                "nets": 10,
+                "max_fF": 117.96476,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_root/BUF_X8": {
+                "nets": 2,
+                "max_fF": 241.472423,
+                "limit_fF": 484.009,
+                "over": 0
+              },
+              "root/MUX2_X2": {
+                "nets": 1024,
+                "max_fF": 98.50365,
+                "limit_fF": 120.85,
+                "over": 0
+              },
+              "root/fakeram45_128x256": {
+                "nets": 256,
+                "max_fF": 98.50365,
+                "limit_fF": 500.0,
+                "over": 0
+              }
+            }
+          },
+          "passes_timing_screen": true
+        }
+      ],
+      "passes_screen": true
+    },
+    {
+      "narrow": true,
+      "raw_sha256": "45ccfe269455760ab51399718467d0875c42d2195d45fd92b54eca5698d00403",
+      "fixed_sha256": "aa49e9404164af985a54e4db94ca8bf209a916e583651a67353805df857a4602",
+      "fixed_verilog_sha256": "d126cd87ee1c79875e269c78ce14ebf90143c7b5f3a5c9196c7901471e59f56c",
+      "contracted_graph_sha256": "71d961506bbc0fc67f4ed1643161f690cd64fda21f05c22fb60a5e65945c4071",
+      "before": {
+        "classes": {
+          "activation_trunk": {
+            "nets": 1280,
+            "sink_pins": 2560,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "bus[0]",
+              "driver": "fakeram45_256x16/rd_out",
+              "fanout": 2,
+              "pin_fF": 6.390708,
+              "with_wire_fF": 7.089558,
+              "max_cap_fF": 500.0
+            }
+          },
+          "branch": {
+            "nets": 2560,
+            "sink_pins": 15872,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "low[4]",
+              "driver": "AND2_X4/ZN",
+              "fanout": 8,
+              "pin_fF": 30.990872,
+              "with_wire_fF": 35.013009,
+              "max_cap_fF": 241.699
+            }
+          },
+          "clock": {
+            "nets": 17,
+            "sink_pins": 52219,
+            "over_pin_only": 16,
+            "over_with_wire": 16,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "pe_clk[0]",
+              "driver": "CLKGATETST_X4/GCK",
+              "fanout": 6274,
+              "pin_fF": 5958.122922,
+              "with_wire_fF": 11518.199399,
+              "max_cap_fF": 242.92
+            }
+          },
+          "constant": {
+            "nets": 25,
+            "sink_pins": 42,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "a_fault[3]",
+              "driver": "constant/0",
+              "fanout": 2,
+              "pin_fF": 5.514298,
+              "with_wire_fF": 6.213148,
+              "max_cap_fF": null
+            }
+          },
+          "global_logic": {
+            "nets": 4043,
+            "sink_pins": 8594,
+            "over_pin_only": 32,
+            "over_with_wire": 53,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "out_epoch[14]",
+              "driver": "DFF_X1/Q",
+              "fanout": 66,
+              "pin_fF": 113.502668,
+              "with_wire_fF": 167.083145,
+              "max_cap_fF": 60.73
+            }
+          },
+          "isolation_enable": {
+            "nets": 2,
+            "sink_pins": 2562,
+            "over_pin_only": 2,
+            "over_with_wire": 2,
+            "worst_load": {
+              "module": "ick_edge_split",
+              "label": "pass[0]",
+              "driver": "DFF_X1/Q",
+              "fanout": 1281,
+              "pin_fF": 4527.6677,
+              "with_wire_fF": 5658.953177,
+              "max_cap_fF": 60.73
+            }
+          },
+          "local_logic": {
+            "nets": 678064,
+            "sink_pins": 1574555,
+            "over_pin_only": 16,
+            "over_with_wire": 1297,
+            "worst_load": {
+              "module": "ick_edge_lane",
+              "label": "weights[2]",
+              "driver": "INV_X1/ZN",
+              "fanout": 24,
+              "pin_fF": 55.704568,
+              "with_wire_fF": 72.031045,
+              "max_cap_fF": 60.73
+            }
+          },
+          "macro_address": {
+            "nets": 184,
+            "sink_pins": 2741,
+            "over_pin_only": 120,
+            "over_with_wire": 168,
+            "worst_load": {
+              "module": "ick_compact_store",
+              "label": "addr[3]",
+              "driver": "MUX2_X1/Z",
+              "fanout": 65,
+              "pin_fF": 325.0,
+              "with_wire_fF": 377.693477,
+              "max_cap_fF": 60.5011
+            }
+          },
+          "macro_enable": {
+            "nets": 116,
+            "sink_pins": 732,
+            "over_pin_only": 66,
+            "over_with_wire": 66,
+            "worst_load": {
+              "module": "ick_compact_store",
+              "label": "wr",
+              "driver": "BUF_X2/Z",
+              "fanout": 73,
+              "pin_fF": 336.943546,
+              "with_wire_fF": 396.733023,
+              "max_cap_fF": 121.155
+            }
+          },
+          "macro_write_data": {
+            "nets": 1120,
+            "sink_pins": 1120,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_compact_store",
+              "label": "positive[255]",
+              "driver": "NOR2_X1/ZN",
+              "fanout": 1,
+              "pin_fF": 5.0,
+              "with_wire_fF": 5.30974,
+              "max_cap_fF": 26.7029
+            }
+          },
+          "primary_input": {
+            "nets": 3252,
+            "sink_pins": 11520,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "w_data[0]",
+              "driver": "input/w_data",
+              "fanout": 8,
+              "pin_fF": 40.0,
+              "with_wire_fF": 44.022137,
+              "max_cap_fF": null
+            }
+          },
+          "reset": {
+            "nets": 1,
+            "sink_pins": 79,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "rst_n",
+              "driver": "input/rst_n",
+              "fanout": 79,
+              "pin_fF": 128.333838,
+              "with_wire_fF": 193.445315,
+              "max_cap_fF": null
+            }
+          }
+        },
+        "over_pin_only": 252,
+        "over_with_wire": 1602,
+        "activation_trunk": {
+          "data": {
+            "fanout_histogram": {
+              "2": 1024
+            },
+            "min_pin_fF": 6.390708,
+            "mean_pin_fF": 6.390708,
+            "max_pin_fF": 6.390708
+          },
+          "scale": {
+            "fanout_histogram": {
+              "2": 256
+            },
+            "min_pin_fF": 6.390708,
+            "mean_pin_fF": 6.390708,
+            "max_pin_fF": 6.390708
+          }
+        },
+        "control": {
+          "rst_n": {
+            "module": "ick_edge_array",
+            "label": "rst_n",
+            "driver": "input/rst_n",
+            "fanout": 79,
+            "pin_fF": 128.333838,
+            "with_wire_fF": 193.445315,
+            "max_cap_fF": null
+          },
+          "out_epoch[0]": {
+            "module": "ick_shared_array",
+            "label": "out_epoch[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 50,
+            "pin_fF": 87.750956,
+            "with_wire_fF": 127.139433,
+            "max_cap_fF": 60.73
+          },
+          "wave_done": {
+            "module": "ick_shared_array",
+            "label": "wave_done",
+            "driver": "INV_X1/ZN",
+            "fanout": 2,
+            "pin_fF": 4.872659,
+            "with_wire_fF": 5.571509,
+            "max_cap_fF": 60.73
+          },
+          "run": {
+            "module": "ick_shared_array",
+            "label": "run",
+            "driver": "NOR3_X1/ZN",
+            "fanout": 4,
+            "pin_fF": 4.558383,
+            "with_wire_fF": 6.194029,
+            "max_cap_fF": 16.0217
+          },
+          "a_addr[0]": {
+            "module": "ick_shared_array",
+            "label": "a_addr[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 33,
+            "pin_fF": 40.75837,
+            "with_wire_fF": 65.067847,
+            "max_cap_fF": 60.73
+          },
+          "a_read": {
+            "module": "ick_shared_array",
+            "label": "a_read",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 10,
+            "pin_fF": 14.49789,
+            "with_wire_fF": 19.156077,
+            "max_cap_fF": 26.7029
+          },
+          "step": {
+            "module": "ick_shared_array",
+            "label": "step",
+            "driver": "NOR4_X4/ZN",
+            "fanout": 10,
+            "pin_fF": 12.443895,
+            "with_wire_fF": 17.102082,
+            "max_cap_fF": 41.5039
+          },
+          "clk": {
+            "module": "ick_shared_array",
+            "label": "clk",
+            "driver": "input/clk",
+            "fanout": 555,
+            "pin_fF": 2146.158578,
+            "with_wire_fF": 2633.482055,
+            "max_cap_fF": null
+          },
+          "out_mask[1]": {
+            "module": "ick_shared_array",
+            "label": "out_mask[1]",
+            "driver": "OR3_X1/ZN",
+            "fanout": 41,
+            "pin_fF": 42.432016,
+            "with_wire_fF": 73.837493,
+            "max_cap_fF": 60.5774
+          },
+          "seq_out[0]": {
+            "module": "ick_shared_array",
+            "label": "seq_out[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 25,
+            "pin_fF": 54.844791,
+            "with_wire_fF": 72.058268,
+            "max_cap_fF": 60.73
+          }
+        },
+        "gated_clocks": {
+          "pe_clk[0]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[0]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[1]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[1]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[2]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[2]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[3]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[3]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[4]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[4]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[5]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[5]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[6]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[6]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          },
+          "pe_clk[7]": {
+            "fanout": 6274,
+            "pin_fF": 5958.12292,
+            "with_wire_fF": 11518.1994,
+            "limit_fF": 242.92
+          },
+          "w_clk[7]": {
+            "fanout": 184,
+            "pin_fF": 848.14587,
+            "with_wire_fF": 1006.39234,
+            "limit_fF": 242.92
+          }
+        }
+      },
+      "after": {
+        "classes": {
+          "activation_trunk": {
+            "nets": 1280,
+            "sink_pins": 2560,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "bus[0]",
+              "driver": "fakeram45_256x16/rd_out",
+              "fanout": 2,
+              "pin_fF": 6.390708,
+              "with_wire_fF": 7.089558,
+              "max_cap_fF": 500.0
+            }
+          },
+          "branch": {
+            "nets": 8960,
+            "sink_pins": 22272,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "edge_trunk_4_b2_net",
+              "driver": "BUF_X4/Z",
+              "fanout": 4,
+              "pin_fF": 15.495436,
+              "with_wire_fF": 17.131082,
+              "max_cap_fF": 242.31
+            }
+          },
+          "clock": {
+            "nets": 2640,
+            "sink_pins": 54842,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "clk",
+              "driver": "input/clk",
+              "fanout": 103,
+              "pin_fF": 194.66415,
+              "with_wire_fF": 281.063627,
+              "max_cap_fF": null
+            }
+          },
+          "constant": {
+            "nets": 25,
+            "sink_pins": 42,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "a_fault[3]",
+              "driver": "constant/0",
+              "fanout": 2,
+              "pin_fF": 5.514298,
+              "with_wire_fF": 6.213148,
+              "max_cap_fF": null
+            }
+          },
+          "global_logic": {
+            "nets": 14239,
+            "sink_pins": 21167,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "6048",
+              "driver": "BUF_X16/Z",
+              "fanout": 10,
+              "pin_fF": 124.10827,
+              "with_wire_fF": 128.766457,
+              "max_cap_fF": 965.576
+            }
+          },
+          "isolation_enable": {
+            "nets": 174,
+            "sink_pins": 2734,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_split",
+              "label": "edge_en_left_0_leaf_net",
+              "driver": "BUF_X4/Z",
+              "fanout": 16,
+              "pin_fF": 56.584016,
+              "with_wire_fF": 65.814493,
+              "max_cap_fF": 242.31
+            }
+          },
+          "local_logic": {
+            "nets": 679851,
+            "sink_pins": 1576592,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_reduce",
+              "label": "907",
+              "driver": "BUF_X4/Z",
+              "fanout": 10,
+              "pin_fF": 34.01892,
+              "with_wire_fF": 38.677107,
+              "max_cap_fF": 242.31
+            }
+          },
+          "macro_address": {
+            "nets": 416,
+            "sink_pins": 2741,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_compact_store",
+              "label": "edge_fix_16948_net",
+              "driver": "BUF_X2/Z",
+              "fanout": 7,
+              "pin_fF": 35.0,
+              "with_wire_fF": 38.30239,
+              "max_cap_fF": 121.155
+            }
+          },
+          "macro_enable": {
+            "nets": 134,
+            "sink_pins": 732,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_weight_store",
+              "label": "bank[0].wr",
+              "driver": "BUF_X2/Z",
+              "fanout": 23,
+              "pin_fF": 87.006539,
+              "with_wire_fF": 102.446016,
+              "max_cap_fF": 121.155
+            }
+          },
+          "macro_write_data": {
+            "nets": 2944,
+            "sink_pins": 7936,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_weight_store",
+              "label": "edge_fix_17358_net",
+              "driver": "BUF_X2/Z",
+              "fanout": 7,
+              "pin_fF": 35.0,
+              "with_wire_fF": 38.30239,
+              "max_cap_fF": 121.155
+            }
+          },
+          "primary_input": {
+            "nets": 3252,
+            "sink_pins": 4229,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "cmd_epoch[0]",
+              "driver": "input/cmd_epoch",
+              "fanout": 19,
+              "pin_fF": 30.473602,
+              "with_wire_fF": 42.365079,
+              "max_cap_fF": null
+            }
+          },
+          "reset": {
+            "nets": 1,
+            "sink_pins": 1,
+            "over_pin_only": 0,
+            "over_with_wire": 0,
+            "worst_load": {
+              "module": "ick_edge_array",
+              "label": "rst_n",
+              "driver": "input/rst_n",
+              "fanout": 1,
+              "pin_fF": 0.77983,
+              "with_wire_fF": 1.08957,
+              "max_cap_fF": null
+            }
+          }
+        },
+        "over_pin_only": 0,
+        "over_with_wire": 0,
+        "activation_trunk": {
+          "data": {
+            "fanout_histogram": {
+              "2": 1024
+            },
+            "min_pin_fF": 6.390708,
+            "mean_pin_fF": 6.390708,
+            "max_pin_fF": 6.390708
+          },
+          "scale": {
+            "fanout_histogram": {
+              "2": 256
+            },
+            "min_pin_fF": 6.390708,
+            "mean_pin_fF": 6.390708,
+            "max_pin_fF": 6.390708
+          }
+        },
+        "control": {
+          "wave_done": {
+            "module": "ick_shared_array",
+            "label": "wave_done",
+            "driver": "INV_X1/ZN",
+            "fanout": 2,
+            "pin_fF": 4.872659,
+            "with_wire_fF": 5.571509,
+            "max_cap_fF": 60.73
+          },
+          "run": {
+            "module": "ick_shared_array",
+            "label": "run",
+            "driver": "NOR3_X1/ZN",
+            "fanout": 4,
+            "pin_fF": 4.558383,
+            "with_wire_fF": 6.194029,
+            "max_cap_fF": 16.0217
+          },
+          "a_read": {
+            "module": "ick_shared_array",
+            "label": "a_read",
+            "driver": "NOR2_X1/ZN",
+            "fanout": 10,
+            "pin_fF": 14.49789,
+            "with_wire_fF": 19.156077,
+            "max_cap_fF": 26.7029
+          },
+          "step": {
+            "module": "ick_shared_array",
+            "label": "step",
+            "driver": "NOR4_X4/ZN",
+            "fanout": 10,
+            "pin_fF": 12.443895,
+            "with_wire_fF": 17.102082,
+            "max_cap_fF": 41.5039
+          },
+          "clk": {
+            "module": "ick_edge_array",
+            "label": "clk",
+            "driver": "input/clk",
+            "fanout": 103,
+            "pin_fF": 194.66415,
+            "with_wire_fF": 281.063627,
+            "max_cap_fF": null
+          },
+          "a_addr[0]": {
+            "module": "ick_shared_array",
+            "label": "a_addr[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 9,
+            "pin_fF": 12.397914,
+            "with_wire_fF": 16.918811,
+            "max_cap_fF": 60.73
+          },
+          "seq_out[0]": {
+            "module": "ick_shared_array",
+            "label": "seq_out[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 3,
+            "pin_fF": 4.503193,
+            "with_wire_fF": 5.649658,
+            "max_cap_fF": 60.73
+          },
+          "rst_n": {
+            "module": "ick_edge_array",
+            "label": "rst_n",
+            "driver": "input/rst_n",
+            "fanout": 1,
+            "pin_fF": 0.77983,
+            "with_wire_fF": 1.08957,
+            "max_cap_fF": null
+          },
+          "out_epoch[0]": {
+            "module": "ick_shared_array",
+            "label": "out_epoch[0]",
+            "driver": "DFF_X1/Q",
+            "fanout": 6,
+            "pin_fF": 12.794045,
+            "with_wire_fF": 15.425916,
+            "max_cap_fF": 60.73
+          },
+          "out_mask[1]": {
+            "module": "ick_shared_array",
+            "label": "out_mask[1]",
+            "driver": "OR3_X1/ZN",
+            "fanout": 5,
+            "pin_fF": 11.014836,
+            "with_wire_fF": 13.128078,
+            "max_cap_fF": 60.5774
+          }
+        },
+        "gated_clocks": {
+          "pe_clk[0]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[0]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[1]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[1]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[2]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[2]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[3]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[3]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[4]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[4]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[5]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[5]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[6]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[6]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          },
+          "pe_clk[7]": {
+            "fanout": 16,
+            "pin_fF": 22.73859,
+            "with_wire_fF": 31.96907,
+            "limit_fF": 242.92
+          },
+          "w_clk[7]": {
+            "fanout": 2,
+            "pin_fF": 2.84232,
+            "with_wire_fF": 3.54117,
+            "limit_fF": 242.92
+          }
+        }
+      },
+      "control_by_class": {
+        "local_logic": 1553,
+        "primary_data_hold": 1824,
+        "macro_enable": 84,
+        "macro_address": 400,
+        "global_logic": 266
+      },
+      "cell_delta": {
+        "BUF_X2": 4127,
+        "BUF_X4": 6570,
+        "BUF_X8": 2,
+        "CLKBUF_X1": 9930,
+        "CLKBUF_X3": 2623
+      },
+      "input_delay_cells": {
+        "w_data": 6,
+        "w_scale": 5,
+        "w_tile": 4,
+        "w_epoch": 4,
+        "w_valid": 3,
+        "w_slot": 2,
+        "w_last": 2,
+        "a_scale": 2,
+        "a_data": 2,
+        "rst_n": 2,
+        "out_ready": 2
+      },
+      "incremental_area_um2": 28044.114,
+      "cell_plus_macro_um2": 4555321.801,
+      "screens": [
+        {
+          "wire_cap_factor": 2,
+          "propagated_clock": true,
+          "setup_ns": 0.4987055,
+          "hold_ns": 0.0059566,
+          "worst_paths": {
+            "max": {
+              "start": "cluster[0].lane/hi/reduce/_2593_",
+              "end": "cluster[0].lane/hi/reduce/_2754_",
+              "slack_ns": 0.4987055
+            },
+            "min": {
+              "start": "a_window[4]",
+              "end": "activations/_2673_",
+              "slack_ns": 0.0059566
+            }
+          },
+          "clock_gating_setup_ns": 1.7131625,
+          "clock_gating_hold_ns": 0.161344,
+          "clock_gating_paths": {
+            "cluster[0].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gp/icg",
+                "slack_ns": 2.0682461
+              },
+              "min": {
+                "start": "_3297_",
+                "end": "cluster[0].gates.gp/icg",
+                "slack_ns": 0.199792
+              }
+            },
+            "cluster[0].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[0].gates.gw/icg",
+                "slack_ns": 1.7132531
+              },
+              "min": {
+                "start": "cmd_mask[0]",
+                "end": "cluster[0].gates.gw/icg",
+                "slack_ns": 0.1613546
+              }
+            },
+            "cluster[1].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gp/icg",
+                "slack_ns": 2.0299492
+              },
+              "min": {
+                "start": "_3298_",
+                "end": "cluster[1].gates.gp/icg",
+                "slack_ns": 0.1997963
+              }
+            },
+            "cluster[1].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[1].gates.gw/icg",
+                "slack_ns": 1.7146629
+              },
+              "min": {
+                "start": "cmd_mask[1]",
+                "end": "cluster[1].gates.gw/icg",
+                "slack_ns": 0.1780546
+              }
+            },
+            "cluster[2].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gp/icg",
+                "slack_ns": 2.0299492
+              },
+              "min": {
+                "start": "_3299_",
+                "end": "cluster[2].gates.gp/icg",
+                "slack_ns": 0.1997963
+              }
+            },
+            "cluster[2].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[2].gates.gw/icg",
+                "slack_ns": 1.7131625
+              },
+              "min": {
+                "start": "cmd_mask[2]",
+                "end": "cluster[2].gates.gw/icg",
+                "slack_ns": 0.161344
+              }
+            },
+            "cluster[3].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gp/icg",
+                "slack_ns": 2.0299492
+              },
+              "min": {
+                "start": "_3300_",
+                "end": "cluster[3].gates.gp/icg",
+                "slack_ns": 0.1997963
+              }
+            },
+            "cluster[3].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[3].gates.gw/icg",
+                "slack_ns": 1.7146629
+              },
+              "min": {
+                "start": "cmd_mask[3]",
+                "end": "cluster[3].gates.gw/icg",
+                "slack_ns": 0.1776117
+              }
+            },
+            "cluster[4].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gp/icg",
+                "slack_ns": 2.0682282
+              },
+              "min": {
+                "start": "_3301_",
+                "end": "cluster[4].gates.gp/icg",
+                "slack_ns": 0.1997963
+              }
+            },
+            "cluster[4].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[4].gates.gw/icg",
+                "slack_ns": 1.7146629
+              },
+              "min": {
+                "start": "cmd_mask[4]",
+                "end": "cluster[4].gates.gw/icg",
+                "slack_ns": 0.1776091
+              }
+            },
+            "cluster[5].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gp/icg",
+                "slack_ns": 2.0299492
+              },
+              "min": {
+                "start": "_3302_",
+                "end": "cluster[5].gates.gp/icg",
+                "slack_ns": 0.1997963
+              }
+            },
+            "cluster[5].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[5].gates.gw/icg",
+                "slack_ns": 1.7146629
+              },
+              "min": {
+                "start": "cmd_mask[5]",
+                "end": "cluster[5].gates.gw/icg",
+                "slack_ns": 0.1776107
+              }
+            },
+            "cluster[6].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gp/icg",
+                "slack_ns": 2.0299492
+              },
+              "min": {
+                "start": "_3303_",
+                "end": "cluster[6].gates.gp/icg",
+                "slack_ns": 0.1997963
+              }
+            },
+            "cluster[6].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[6].gates.gw/icg",
+                "slack_ns": 1.7146629
+              },
+              "min": {
+                "start": "cmd_mask[6]",
+                "end": "cluster[6].gates.gw/icg",
+                "slack_ns": 0.1776091
+              }
+            },
+            "cluster[7].gates.gp/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gp/icg",
+                "slack_ns": 2.0299296
+              },
+              "min": {
+                "start": "_3304_",
+                "end": "cluster[7].gates.gp/icg",
+                "slack_ns": 0.1997963
+              }
+            },
+            "cluster[7].gates.gw/icg/E": {
+              "max": {
+                "start": "rst_n",
+                "end": "cluster[7].gates.gw/icg",
+                "slack_ns": 1.7146631
+              },
+              "min": {
+                "start": "cmd_mask[7]",
+                "end": "cluster[7].gates.gw/icg",
+                "slack_ns": 0.1788379
+              }
+            }
+          },
+          "negative_hold_endpoints_by_launch": {},
+          "tied_endpoints": 7950,
+          "static_scan_endpoints": 16,
+          "dynamic_unconstrained": 0,
+          "transition_violations": 0,
+          "pulse_or_period_violations": 0,
+          "gating_violations": 0,
+          "ram_pins": 19143,
+          "ram_over_227ps": 0,
+          "max_ram_slew_ns": 0.1798972,
+          "broadcast": {
+            "verified": 10412,
+            "max_error_fF": 8.5e-06,
+            "over_limit": 0,
+            "by_node": {
+              "b0/AND2_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 241.699,
+                "over": 0
+              },
+              "b1/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b2/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 142.196814,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b3/AND2_X4": {
+                "nets": 1280,
+                "max_fF": 54.158002,
+                "limit_fF": 241.699,
+                "over": 0
+              },
+              "b4/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b5/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 137.850993,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "b6/BUF_X4": {
+                "nets": 1280,
+                "max_fF": 142.196814,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_leaf/BUF_X4": {
+                "nets": 160,
+                "max_fF": 60.554927,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_mid/BUF_X4": {
+                "nets": 10,
+                "max_fF": 117.96476,
+                "limit_fF": 242.31,
+                "over": 0
+              },
+              "en_root/BUF_X8": {
+                "nets": 2,
+                "max_fF": 241.472423,
+                "limit_fF": 484.009,
+                "over": 0
+              },
+              "root/fakeram45_128x256": {
+                "nets": 256,
+                "max_fF": 98.50365,
+                "limit_fF": 500.0,
+                "over": 0
+              },
+              "root/fakeram45_256x16": {
+                "nets": 1024,
+                "max_fF": 98.50365,
+                "limit_fF": 500.0,
+                "over": 0
+              }
+            }
+          },
+          "passes_timing_screen": true
+        }
+      ],
+      "passes_screen": true
+    }
+  ]
+}

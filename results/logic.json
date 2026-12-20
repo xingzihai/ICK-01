@@ -1,0 +1,27 @@
+{
+  "flow": "yosys synth -noabc, unweighted generic cells, one row",
+  "version": "Yosys 0.33 (git sha1 2584903a060)",
+  "w4": {
+    "total": 18449,
+    "by_type": {
+      "$_AND_": 8367,
+      "$_MUX_": 128,
+      "$_NOT_": 518,
+      "$_OR_": 2998,
+      "$_SDFFE_PN0P_": 292,
+      "$_XOR_": 6146
+    }
+  },
+  "w6": {
+    "total": 26448,
+    "by_type": {
+      "$_AND_": 12227,
+      "$_MUX_": 128,
+      "$_NOT_": 518,
+      "$_OR_": 4275,
+      "$_SDFFE_PN0P_": 292,
+      "$_XOR_": 9008
+    }
+  },
+  "ratio": 1.4335736354273945
+}

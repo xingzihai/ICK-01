@@ -1,0 +1,10 @@
+{
+  "source_sha256": {
+    "rtl/ick_edge_gate.sv": "2fdcd20ffb7234296a8799c96b6b44b5e445047c38f4465e25ee46da970aacdf",
+    "tests/edge_gate_tb.sv": "5c660fef30dc5ea6b59a7276bcde4b7b6c6089160fa791db27aaf4b96a534048",
+    "tools/edge_gate.py": "4a1c3b970c5baa5658c8253ab241824d796475c04533822bebb9c9b6fed9296b"
+  },
+  "pairs": 65025,
+  "passed_pulses": 122402,
+  "delayed_cells": false
+}

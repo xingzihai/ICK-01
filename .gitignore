@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+*.ick
+*.safetensors
+*.vcd
+*.fst
+
+# Local tool history, account settings and environment files
+/.history_sta
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+!.env.example
+
+# Generated source and physical-evidence packages
+/ICK-01-*.zip
+/ICK-01-*.zip.part
+/ICK-01-*.zip.sha256

@@ -1,0 +1,67 @@
+{
+  "sim": "iverilog",
+  "dataset": "synthetic",
+  "rtl_sha256": "900e37b552ec3e6e1905e46ce41711ec90fdb55f7915caed7852f3c8d4925c7d",
+  "matched_fp32": 512,
+  "output_fp32_sha256": "cbfff87267adae5f5eac36f7f75f4a2e32d1e002681d00cd313055e9552d8121",
+  "mac_per_tile": 262144,
+  "cycles_no_stalls": 4121,
+  "timing": [
+    {
+      "tile": 0,
+      "cycles": 4121,
+      "first_transfer_edge": 4105,
+      "input_bubbles": 0,
+      "output_stalls": 0
+    },
+    {
+      "tile": 1,
+      "cycles": 5556,
+      "first_transfer_edge": 5540,
+      "input_bubbles": 1418,
+      "output_stalls": 17
+    },
+    {
+      "tile": 2,
+      "cycles": 4121,
+      "first_transfer_edge": 4105,
+      "input_bubbles": 0,
+      "output_stalls": 0
+    },
+    {
+      "tile": 3,
+      "cycles": 5629,
+      "first_transfer_edge": 5600,
+      "input_bubbles": 1478,
+      "output_stalls": 30
+    },
+    {
+      "tile": 4,
+      "cycles": 4121,
+      "first_transfer_edge": 4105,
+      "input_bubbles": 0,
+      "output_stalls": 0
+    },
+    {
+      "tile": 5,
+      "cycles": 5505,
+      "first_transfer_edge": 5484,
+      "input_bubbles": 1362,
+      "output_stalls": 22
+    },
+    {
+      "tile": 6,
+      "cycles": 4121,
+      "first_transfer_edge": 4105,
+      "input_bubbles": 0,
+      "output_stalls": 0
+    },
+    {
+      "tile": 7,
+      "cycles": 5523,
+      "first_transfer_edge": 5506,
+      "input_bubbles": 1384,
+      "output_stalls": 18
+    }
+  ]
+}

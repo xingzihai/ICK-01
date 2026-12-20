@@ -1,0 +1,52 @@
+{
+  "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+  "sha256": {
+    "rtl/ick_weight_store.sv": "01ee340cedb083764f4f51571cc389a95c5c262252b6d2a07f1f3e6db318c5d8",
+    "formal/weight_properties.sv": "b2fea6292b2ad1a00ffdef39da791a969b8cce5b17bd98fd6acd88e7d176cbe5",
+    "formal/weight_witness.sv": "92fef858c7593e440c2833916a82d28962a4d65ea4210b5dc028a2aa0a01e227",
+    "tools/weight_formal.py": "aa6ea7f320788e6cd1c6a6a68a39987a9e48ec297d9d864c6bffb87fc8a19122"
+  },
+  "rtl_branch": "default inferred RAM",
+  "safety": {
+    "method": "Yosys SAT temporal induction",
+    "induction_length": 1,
+    "base_case": "pass",
+    "induction_step": "pass",
+    "unbounded_safety": true,
+    "enabled": "after synchronous active-low reset",
+    "input_assumptions": [],
+    "memory_abstraction": "4 externalized RAMs, arbitrary read values, retained output registers",
+    "invariants": [
+      "reset_ok",
+      "fault_ok",
+      "directory_ok",
+      "lock_ok",
+      "arbitration_ok",
+      "write_ok",
+      "read_ok"
+    ],
+    "separate_sat_witness": {
+      "steps": 4,
+      "reset_then_slot_switch_fault": true
+    }
+  },
+  "simulation_witness": {
+    "method": "Icarus Verilog, four concrete RAM arrays",
+    "cycles": 16420,
+    "tool": "Icarus Verilog version 12.0 (stable) ()",
+    "events": 16,
+    "faults": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "checked_weight_and_scale_responses_by_slot": [
+      4096,
+      4096
+    ]
+  }
+}

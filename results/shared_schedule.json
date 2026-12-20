@@ -1,0 +1,468 @@
+{
+  "script_sha256": "9004bed13c429fef999348c1cf2baa464d34481b8b61ad1be89d6f3cb39a6d9c",
+  "drain": [
+    {
+      "ports": 1,
+      "stall_first": 0,
+      "wave_drains": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "cycles": 16941,
+      "extra_cycles": 448
+    },
+    {
+      "ports": 1,
+      "stall_first": 1024,
+      "wave_drains": [
+        1150,
+        128,
+        128,
+        128
+      ],
+      "cycles": 17963,
+      "extra_cycles": 1470
+    },
+    {
+      "ports": 2,
+      "stall_first": 0,
+      "wave_drains": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "cycles": 16685,
+      "extra_cycles": 192
+    },
+    {
+      "ports": 2,
+      "stall_first": 1024,
+      "wave_drains": [
+        1086,
+        64,
+        64,
+        64
+      ],
+      "cycles": 17707,
+      "extra_cycles": 1214
+    },
+    {
+      "ports": 4,
+      "stall_first": 0,
+      "wave_drains": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "cycles": 16557,
+      "extra_cycles": 64
+    },
+    {
+      "ports": 4,
+      "stall_first": 1024,
+      "wave_drains": [
+        1056,
+        32,
+        32,
+        32
+      ],
+      "cycles": 17581,
+      "extra_cycles": 1088
+    },
+    {
+      "ports": 8,
+      "stall_first": 0,
+      "wave_drains": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cycles": 16493,
+      "extra_cycles": 0
+    },
+    {
+      "ports": 8,
+      "stall_first": 1024,
+      "wave_drains": [
+        1040,
+        16,
+        16,
+        16
+      ],
+      "cycles": 17517,
+      "extra_cycles": 1024
+    }
+  ],
+  "direct": {
+    "drain": [
+      {
+        "ports": 1,
+        "stall_first": 0,
+        "wave_drains": [
+          128,
+          128,
+          128,
+          128
+        ],
+        "cycles": 16937,
+        "extra_cycles": 448
+      },
+      {
+        "ports": 1,
+        "stall_first": 1024,
+        "wave_drains": [
+          1151,
+          128,
+          128,
+          128
+        ],
+        "cycles": 17960,
+        "extra_cycles": 1471
+      },
+      {
+        "ports": 2,
+        "stall_first": 0,
+        "wave_drains": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "cycles": 16681,
+        "extra_cycles": 192
+      },
+      {
+        "ports": 2,
+        "stall_first": 1024,
+        "wave_drains": [
+          1087,
+          64,
+          64,
+          64
+        ],
+        "cycles": 17704,
+        "extra_cycles": 1215
+      },
+      {
+        "ports": 4,
+        "stall_first": 0,
+        "wave_drains": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "cycles": 16553,
+        "extra_cycles": 64
+      },
+      {
+        "ports": 4,
+        "stall_first": 1024,
+        "wave_drains": [
+          1055,
+          32,
+          32,
+          32
+        ],
+        "cycles": 17576,
+        "extra_cycles": 1087
+      },
+      {
+        "ports": 8,
+        "stall_first": 0,
+        "wave_drains": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "cycles": 16489,
+        "extra_cycles": 0
+      },
+      {
+        "ports": 8,
+        "stall_first": 1024,
+        "wave_drains": [
+          1040,
+          16,
+          16,
+          16
+        ],
+        "cycles": 17513,
+        "extra_cycles": 1024
+      }
+    ],
+    "prefill": {
+      "n": 8,
+      "relay": 0,
+      "activation_fill_B": 934315008,
+      "group_commands": 425123,
+      "activation_source_B": 934315008,
+      "local_sram_B": 30015488,
+      "cycles": 227326782,
+      "modeled_with_serial_merge_ms": 1060.72006
+    },
+    "decode": [
+      {
+        "n": 8,
+        "relay": 0,
+        "load_fanout": 1,
+        "extra_stall_each_round": 0,
+        "ext_percent": 100,
+        "physical_fills": 1736,
+        "activation_fill_B": 58662912,
+        "activation_source_B": 58662912,
+        "activation_cycles": 528,
+        "group_commands": 14435,
+        "external_B": 7021478656,
+        "local_sram_B": 7503872,
+        "cycles": 9465910,
+        "modeled_ms": 37.86364
+      },
+      {
+        "n": 8,
+        "relay": 0,
+        "load_fanout": 1,
+        "extra_stall_each_round": 128,
+        "ext_percent": 100,
+        "physical_fills": 1736,
+        "activation_fill_B": 58662912,
+        "activation_source_B": 58662912,
+        "activation_cycles": 528,
+        "group_commands": 14435,
+        "external_B": 7021478656,
+        "local_sram_B": 7503872,
+        "cycles": 9659621,
+        "modeled_ms": 38.638484
+      },
+      {
+        "n": 8,
+        "relay": 0,
+        "load_fanout": 1,
+        "extra_stall_each_round": 1024,
+        "ext_percent": 100,
+        "physical_fills": 1736,
+        "activation_fill_B": 58662912,
+        "activation_source_B": 58662912,
+        "activation_cycles": 528,
+        "group_commands": 14435,
+        "external_B": 7021478656,
+        "local_sram_B": 7503872,
+        "cycles": 11276901,
+        "modeled_ms": 45.107604
+      },
+      {
+        "n": 8,
+        "relay": 0,
+        "load_fanout": 1,
+        "extra_stall_each_round": 0,
+        "ext_percent": 90,
+        "physical_fills": 1736,
+        "activation_fill_B": 58662912,
+        "activation_source_B": 58662912,
+        "activation_cycles": 528,
+        "group_commands": 14435,
+        "external_B": 7021478656,
+        "local_sram_B": 7503872,
+        "cycles": 10401040,
+        "modeled_ms": 41.60416
+      }
+    ]
+  },
+  "baseline": {
+    "n": 1,
+    "relay": 0,
+    "load_fanout": 8,
+    "extra_stall_each_round": 0,
+    "ext_percent": 100,
+    "physical_fills": 13888,
+    "activation_fill_B": 469303296,
+    "activation_source_B": 58662912,
+    "activation_cycles": 528,
+    "group_commands": 115480,
+    "external_B": 7021478656,
+    "local_sram_B": 15073280,
+    "cycles": 9465910,
+    "modeled_ms": 37.86364
+  },
+  "decode": [
+    {
+      "n": 2,
+      "relay": 1,
+      "load_fanout": 4,
+      "extra_stall_each_round": 0,
+      "ext_percent": 100,
+      "physical_fills": 6944,
+      "activation_fill_B": 234651648,
+      "activation_source_B": 58662912,
+      "activation_cycles": 528,
+      "group_commands": 57740,
+      "external_B": 7021478656,
+      "local_sram_B": 10747904,
+      "cycles": 9466092,
+      "modeled_ms": 37.864368
+    },
+    {
+      "n": 4,
+      "relay": 1,
+      "load_fanout": 2,
+      "extra_stall_each_round": 0,
+      "ext_percent": 100,
+      "physical_fills": 3472,
+      "activation_fill_B": 117325824,
+      "activation_source_B": 58662912,
+      "activation_cycles": 528,
+      "group_commands": 28870,
+      "external_B": 7021478656,
+      "local_sram_B": 8585216,
+      "cycles": 9466092,
+      "modeled_ms": 37.864368
+    },
+    {
+      "n": 8,
+      "relay": 1,
+      "load_fanout": 1,
+      "extra_stall_each_round": 0,
+      "ext_percent": 100,
+      "physical_fills": 1736,
+      "activation_fill_B": 58662912,
+      "activation_source_B": 58662912,
+      "activation_cycles": 528,
+      "group_commands": 14435,
+      "external_B": 7021478656,
+      "local_sram_B": 7503872,
+      "cycles": 9466092,
+      "modeled_ms": 37.864368
+    }
+  ],
+  "decode_experiments": [
+    {
+      "n": 8,
+      "relay": 0,
+      "load_fanout": 1,
+      "extra_stall_each_round": 0,
+      "ext_percent": 100,
+      "physical_fills": 1736,
+      "activation_fill_B": 58662912,
+      "activation_source_B": 58662912,
+      "activation_cycles": 528,
+      "group_commands": 14435,
+      "external_B": 7021478656,
+      "local_sram_B": 7503872,
+      "cycles": 9465910,
+      "modeled_ms": 37.86364
+    },
+    {
+      "n": 8,
+      "relay": 1,
+      "load_fanout": 8,
+      "extra_stall_each_round": 0,
+      "ext_percent": 100,
+      "physical_fills": 1736,
+      "activation_fill_B": 58662912,
+      "activation_source_B": 7332864,
+      "activation_cycles": 258,
+      "group_commands": 14435,
+      "external_B": 7021478656,
+      "local_sram_B": 7503872,
+      "cycles": 9407772,
+      "modeled_ms": 37.631088
+    },
+    {
+      "n": 8,
+      "relay": 1,
+      "load_fanout": 1,
+      "extra_stall_each_round": 128,
+      "ext_percent": 100,
+      "physical_fills": 1736,
+      "activation_fill_B": 58662912,
+      "activation_source_B": 58662912,
+      "activation_cycles": 528,
+      "group_commands": 14435,
+      "external_B": 7021478656,
+      "local_sram_B": 7503872,
+      "cycles": 9661426,
+      "modeled_ms": 38.645704
+    },
+    {
+      "n": 8,
+      "relay": 1,
+      "load_fanout": 1,
+      "extra_stall_each_round": 1024,
+      "ext_percent": 100,
+      "physical_fills": 1736,
+      "activation_fill_B": 58662912,
+      "activation_source_B": 58662912,
+      "activation_cycles": 528,
+      "group_commands": 14435,
+      "external_B": 7021478656,
+      "local_sram_B": 7503872,
+      "cycles": 11278706,
+      "modeled_ms": 45.114824
+    },
+    {
+      "n": 8,
+      "relay": 1,
+      "load_fanout": 1,
+      "extra_stall_each_round": 0,
+      "ext_percent": 90,
+      "physical_fills": 1736,
+      "activation_fill_B": 58662912,
+      "activation_source_B": 58662912,
+      "activation_cycles": 528,
+      "group_commands": 14435,
+      "external_B": 7021478656,
+      "local_sram_B": 7503872,
+      "cycles": 10401222,
+      "modeled_ms": 41.604888
+    }
+  ],
+  "prefill": [
+    {
+      "n": 1,
+      "relay": 0,
+      "activation_fill_B": 7474520064,
+      "group_commands": 3400984,
+      "activation_source_B": 934315008,
+      "local_sram_B": 60293120,
+      "cycles": 227326782,
+      "modeled_with_serial_merge_ms": 1060.72006
+    },
+    {
+      "n": 2,
+      "relay": 1,
+      "activation_fill_B": 3737260032,
+      "group_commands": 1700492,
+      "activation_source_B": 934315008,
+      "local_sram_B": 42991616,
+      "cycles": 227380961,
+      "modeled_with_serial_merge_ms": 1060.936776
+    },
+    {
+      "n": 4,
+      "relay": 1,
+      "activation_fill_B": 1868630016,
+      "group_commands": 850246,
+      "activation_source_B": 934315008,
+      "local_sram_B": 34340864,
+      "cycles": 227380961,
+      "modeled_with_serial_merge_ms": 1060.936776
+    },
+    {
+      "n": 8,
+      "relay": 1,
+      "activation_fill_B": 934315008,
+      "group_commands": 425123,
+      "activation_source_B": 934315008,
+      "local_sram_B": 30015488,
+      "cycles": 227380961,
+      "modeled_with_serial_merge_ms": 1060.936776
+    }
+  ],
+  "end_to_end": false
+}

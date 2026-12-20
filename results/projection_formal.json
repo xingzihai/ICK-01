@@ -1,0 +1,77 @@
+{
+  "yosys": "Yosys 0.33 (git sha1 2584903a060)",
+  "sha256": {
+    "rtl/ick_projection.sv": "8dfe096aca8571d277d7667e39eb1b87641b140262dbc05e39f435bd0524ac8a",
+    "formal/projection_properties.sv": "4b9dc7df3847e345fe4fe5055cbf2cb61a0c1c86c0d42425f8d70da7cf3ed85b",
+    "formal/projection_witness.sv": "0cb6c53bbb8ef69a7fb34b86a63c7afd00b68e5907fa7045692e9a07be771133",
+    "tools/projection_formal.py": "6b3382213254f5a4a4ae5854e74908bd21f87307e3a1fd87de64aa8e14ac4d14"
+  },
+  "safety": {
+    "method": "Yosys SAT temporal induction",
+    "induction_length": 1,
+    "base_case": "pass",
+    "induction_step": "pass",
+    "unbounded_safety": true,
+    "enabled": "after a synchronous active-low reset",
+    "free_datapath_inputs": [
+      "pe_ready",
+      "row_valid",
+      "row_data[127:0]",
+      "fp_error"
+    ],
+    "input_assumptions": [],
+    "invariants": [
+      "reset_ok",
+      "fault_ok",
+      "counts_ok",
+      "ports_ok",
+      "stall_ok"
+    ],
+    "separate_sat_witness": {
+      "steps": 4,
+      "reset_then_two_handshakes_bad_epoch": true
+    }
+  },
+  "simulation_witness": {
+    "method": "Yosys sim -w with SAT check of final flags",
+    "cycles": 8290,
+    "milestones": [
+      "first_input_tail",
+      "first_row_stalled",
+      "last_row_stalled",
+      "last_row_sent",
+      "next_frame_accepted",
+      "second_input_tail",
+      "timeout_sticky",
+      "accepted_after_fault_reset"
+    ],
+    "rows_with_correct_test_payload": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "faults": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  }
+}
