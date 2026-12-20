@@ -10,7 +10,7 @@ ICK-01 stores the input once and broadcasts it to the clusters. Sharing saves me
 
 A hobbyist with no professional chip design background started ICK-01 with extensive AI assistance. The most useful contribution now is an independent check. You can question a number, trace a signal or show where a test misses a failure.
 
-**Research prototype.** All six eight-cluster layouts still have routing overflow and fail timing at all three tested corners. No silicon has been fabricated. System power is unmeasured, and a cost or energy advantage over GPUs remains unproven.
+**Research prototype.** All six routing runs on the eight-cluster array show overflow and timing violations at all three tested corners. No silicon has been fabricated. System power is unmeasured, and a cost or energy advantage over GPUs remains unproven.
 
 ## What did the quieter wires cost?
 
@@ -74,7 +74,7 @@ PASS  21 resets and 845 expected fp_error pulses matched.
 | [Setup guide](community/README.md) | Try a clean install. Report the first missing step with OS, tool versions and a corrected command. |
 | [Python tests](tests/test_spine.py) | Extend the two-task check to one tricky three-task case. Enumerate valid assignments by hand and compare the minimum branch cost with the scheduler's choice. |
 | [Control testbench](tests/spine_control_tb.sv) | Trace a weight write that collides with a command. Show the cycle when the write is accepted, or a short sequence that would accept it twice. |
-| [Routing map](results/spine_grid.html) | Compare the first two layouts (5 and 9 iterations). Find a spot where vertical overflow rises despite lower overall congestion. Give the coordinates and both counts. Each map has its own color scale. |
+| [Routing map](results/spine_grid.html) | Compare the first two runs on the same placement (5 and 9 iterations). Find a spot where vertical overflow rises despite lower overall congestion. Give the coordinates and both counts. Each map has its own color scale. |
 
 [Claim a task or report a mismatch](CONTRIBUTING.md) in English or Chinese. A small counterexample is useful on its own. Reports and discussion need no contributor agreement.
 
