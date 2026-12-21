@@ -89,12 +89,16 @@ PASS  21 resets and 845 expected fp_error pulses matched.
 | --- | --- |
 | [#2](https://github.com/xingzihai/ICK-01/issues/2) [Setup guide](community/README.md) | Try a clean install. Report the first missing step with OS, tool versions and a corrected command. |
 | [#3](https://github.com/xingzihai/ICK-01/issues/3) [Python tests](tests/test_spine.py) | Extend the two-task check to one tricky three-task case. Enumerate valid assignments by hand and compare the minimum branch cost with the scheduler's choice. |
-| [#4](https://github.com/xingzihai/ICK-01/issues/4) [Control testbench](tests/spine_control_tb.sv) | Trace a weight write that collides with a command. Show the cycle when the write is accepted, or a short sequence that would accept it twice. |
-| [#5](https://github.com/xingzihai/ICK-01/issues/5) [Routing map](results/spine_grid.html) | Compare the first two runs on the same placement (5 and 9 iterations). Find a spot where vertical overflow rises despite lower overall congestion. Give the coordinates and both counts. Each map has its own color scale. |
+| [#4](https://github.com/xingzihai/ICK-01/issues/4) [Routing map](results/spine_grid.html) | Compare the first two runs on the same placement (5 and 9 iterations). Find a spot where vertical overflow rises despite lower overall congestion. Give the coordinates and both counts. Each map has its own color scale. |
+| [#5](https://github.com/xingzihai/ICK-01/issues/5) [Control testbench](tests/spine_control_tb.sv) | Trace a weight write that collides with a command. Show the cycle when the write is accepted, or a short sequence that would accept it twice. |
 
 [Claim a task](https://github.com/xingzihai/ICK-01/issues/new?template=starter.yml) · [Report a mismatch](https://github.com/xingzihai/ICK-01/issues/new?template=reproduction.yml) · [Code of conduct](CODE_OF_CONDUCT.md)
 
 [Contribute](CONTRIBUTING.md) in English or Chinese. A small counterexample is useful on its own. Reports and discussion need no contributor agreement.
+
+## Community link
+
+ICK-01 shares the [LINUX DO](https://linux.do/) community’s values of sincerity, kindness, solidarity and professionalism. We welcome LINUX DO members to reproduce an experiment, share a different result or suggest what to test next.
 
 ## Inside the array
 
