@@ -4,6 +4,12 @@
 
 [简体中文](README.zh-CN.md) · [Try the scheduler](#try-the-scheduler) · [Simulate the RTL](community/README.md) · [Pick a task](#pick-a-task) · [Licensing](LICENSING.md)
 
+[![Paper and Silicon — a paper bird connects a golden 7 to a chip. Download the three-minute film](docs/film/cover.jpg)](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4)
+
+**Paper and Silicon · 3 min** · [Landscape MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4) · [Portrait MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-9x16.mp4) · [Chapters and captions](docs/film/README.md) · [Check the numbers](docs/film/README.md#check-the-ending)
+
+You need the number 7 a million times tonight. Tomorrow it changes to 5. Where would you store it? Follow a paper bird through GPUs, TPUs, FPGAs and Taalas HC1 to the wiring problem we found in ICK-01. Music with on-screen Chinese and selectable English subtitles.
+
 One token arrives. Only one of eight compute clusters needs it. **Why are wires on the other side of the chip still switching?**
 
 ICK-01 stores the input once and broadcasts it to the clusters. Sharing saves memory, but driving long wires costs energy even when most clusters sit idle. In [v0.10](docs/spine.md) we split the broadcast into east and west branches so the unused half could stay quiet. The new design reproduced all **8,096 FP32 outputs**. It also made the chip much harder to route.
@@ -76,7 +82,9 @@ PASS  21 resets and 845 expected fp_error pulses matched.
 | [Control testbench](tests/spine_control_tb.sv) | Trace a weight write that collides with a command. Show the cycle when the write is accepted, or a short sequence that would accept it twice. |
 | [Routing map](results/spine_grid.html) | Compare the first two runs on the same placement (5 and 9 iterations). Find a spot where vertical overflow rises despite lower overall congestion. Give the coordinates and both counts. Each map has its own color scale. |
 
-[Claim a task or report a mismatch](CONTRIBUTING.md) in English or Chinese. A small counterexample is useful on its own. Reports and discussion need no contributor agreement.
+[Claim a task](https://github.com/xingzihai/ICK-01/issues/new?template=starter.yml) · [Report a mismatch](https://github.com/xingzihai/ICK-01/issues/new?template=reproduction.yml) · [Code of conduct](CODE_OF_CONDUCT.md)
+
+[Contribute](CONTRIBUTING.md) in English or Chinese. A small counterexample is useful on its own. Reports and discussion need no contributor agreement.
 
 ## Inside the array
 
@@ -94,8 +102,8 @@ The host can reload volatile SRAM when models change. Try `make demo` to [switch
 
 After [setup](community/README.md), run `make check` for offline regressions and `make pipe-report spine-report` to verify [stored results](results/pipe_summary.json) and maps. These report targets do not rerun layout. [Rebuilding v0.9](docs/development.md#v09-八簇本地控制与流水) and [v0.10](docs/spine_reproduce.md) requires separate tools, process data and local artifacts.
 
-[Earlier map](results/pipe_congestion.html) · [Engineering history in Chinese](HISTORY.zh-CN.md) · [v0.9 candidate scope](community/RELEASE.md) · [Security reporting](SECURITY.md) · [Third-party inputs](THIRD_PARTY.md)
+[Earlier map](results/pipe_congestion.html) · [Engineering history in Chinese](HISTORY.zh-CN.md) · [v0.10 source review](community/RELEASE.md) · [Security reporting](SECURITY.md) · [Third-party inputs](THIRD_PARTY.md)
 
 ## Use and licensing
 
-Hardware and designated design generators use **CERN-OHL-S-2.0**, standalone software **Apache-2.0**, and documentation and results **CC BY 4.0**. Companies may use the design commercially under the applicable public licenses. Where the reciprocal obligations conflict with a planned delivery, [separate paid terms](COMMERCIAL.md) may be negotiated for rights the project controls. See the [license notice](LICENSE), [path assignments](REUSE.toml) and [hardware guide](LICENSING.md). The [contributor agreement](CLA.md) addresses alternative licensing of accepted contributions.
+Hardware and designated design generators use **CERN-OHL-S-2.0**, standalone software **Apache-2.0**, and documentation and results **CC BY 4.0**. The [film soundtrack](docs/film/README.md#credits) is separately licensed. Companies may use the design commercially under the applicable public licenses. Where the reciprocal obligations conflict with a planned delivery, [separate paid terms](COMMERCIAL.md) may be negotiated for rights the project controls. See the [license notice](LICENSE), [path assignments](REUSE.toml) and [hardware guide](LICENSING.md). The [contributor agreement](CLA.md) addresses alternative licensing of accepted contributions.

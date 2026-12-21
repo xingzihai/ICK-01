@@ -20,6 +20,9 @@ jobs:
       - name: Check release metadata and file inventory
         run: /usr/bin/python3 community/check_release.py
 
+      - name: Recalculate the film comparison without site packages
+        run: /usr/bin/python3 -S community/film_check.py
+
       - name: Install simulation and test dependencies
         run: |
           sudo apt-get update

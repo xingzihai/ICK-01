@@ -4,10 +4,13 @@
 .github/ISSUE_TEMPLATE/contact.yml
 .github/ISSUE_TEMPLATE/design.yml
 .github/ISSUE_TEMPLATE/reproduction.yml
+.github/ISSUE_TEMPLATE/starter.yml
 .github/PULL_REQUEST_TEMPLATE.md
 .github/workflows/verify.yml
 .gitignore
+CITATION.cff
 CLA.md
+CODE_OF_CONDUCT.md
 COMMERCIAL.md
 CONTRIBUTING.md
 HISTORY.zh-CN.md
@@ -22,10 +25,12 @@ README.zh-CN.md
 REUSE.toml
 SECURITY.md
 THIRD_PARTY.md
+community/MAINTAINING.md
 community/README.md
 community/RELEASE.md
 community/__init__.py
 community/check_release.py
+community/film_check.py
 community/smoke.py
 community/source-files.txt
 configs/qwen3-06.json
@@ -91,6 +96,10 @@ docs/edge_pad_rc.md
 docs/edge_padding_energy.md
 docs/edge_rc_energy.md
 docs/fadd.md
+docs/film/ICK-01.en.srt
+docs/film/ICK-01.zh.srt
+docs/film/README.md
+docs/film/cover.jpg
 docs/fmul.md
 docs/isolation_energy.md
 docs/pe-study.md
@@ -376,6 +385,7 @@ tests/test_array_buffer.py
 tests/test_array_dispatch.py
 tests/test_array_fixtures.py
 tests/test_array_schedule.py
+tests/test_community.py
 tests/test_compact_store.py
 tests/test_decode_schedule.py
 tests/test_edge.py

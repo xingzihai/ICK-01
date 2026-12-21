@@ -66,6 +66,7 @@ SPDX-License-Identifier = "Apache-2.0"
 [[annotations]]
 path = [
     "*.md", "docs/*.md", "docs/assets/*.svg", "community/*.md", ".github/*.md",
+    "docs/film/README.md", "docs/film/cover.jpg", "docs/film/*.srt", "CITATION.cff",
     "examples/probe.txt", "results/*.json", "results/*.csv", "results/*.html",
 ]
 precedence = "aggregate"

@@ -1,6 +1,6 @@
 # 开发与复现实验
 
-从工程根目录运行。基础依赖为 Python 3.10 以上、NumPy、GNU Make、Icarus Verilog 和 Yosys。整模实验另需 PyTorch、safetensors、tokenizers 与 Transformers。首次验证环境为 Python 3.12、NumPy 2.5.4、PyTorch 2.14.1 CPU、safetensors 0.8.0、tokenizers 0.23.2、Transformers 5.19.0、Icarus Verilog 12.0 和 Yosys 0.33。
+从工程根目录运行。当前完整离线检查使用 Python 3.11 及以上、NumPy、SciPy、GNU Make、Icarus Verilog 和 Yosys。首次参与请先看[入门指南](../community/README.md#中文)和 [v0.10 复核说明](spine_reproduce.md)。整模实验另需 PyTorch、safetensors、tokenizers 与 Transformers。首次验证环境为 Python 3.12、NumPy 2.5.4、PyTorch 2.14.1 CPU、safetensors 0.8.0、tokenizers 0.23.2、Transformers 5.19.0、Icarus Verilog 12.0 和 Yosys 0.33。
 
 ## 现有工作区
 

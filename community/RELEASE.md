@@ -1,31 +1,31 @@
-# ICK-01 v0.9.0-rc.1 · Source candidate / 源码候选版
+# ICK-01 v0.10 · Source review / 源码复核
 
-**Draft release notes.** The version identifies a packaging candidate for the existing v0.9 research baseline. It does not indicate a public release, tag, manufacturing milestone or a new physical run.
+These notes describe the current research snapshot. No hardware release or fabrication milestone is implied. 本文说明当前源码和实验范围，项目尚未流片。
 
-**发布说明草稿。** 版本号用于标记 v0.9 研究基线的源码候选包。这里没有新增物理实验，也不表示已发布、打标签或批准流片。
+## What can I check? · 我能复现什么？
 
-## Included · 收录范围
+| Level · 层级 | Inputs · 输入 | Result · 证据 |
+|---|---|---|
+| [Paper and Silicon / 纸与硅](../docs/film/README.md) | Python 3.11+ | Recalculate light and full load changes, bar count and the overflow ratio. 复算两组能量变化、热柱数量和总溢出倍数。 |
+| [First operator / 首个算子](README.md) | Python, Icarus Verilog | Replay 17,331 cycles of the v0.9 reduction pipeline. All 845 injected error pulses are expected. 重放归约流水线，核对每次预期异常。 |
+| [Offline checks / 离线检查](../CONTRIBUTING.md#offline-checks) | GNU Make, Yosys, NumPy, SciPy, Icarus Verilog | Test the host, tile and v0.10 control across 256 masks with simplified children. Check both archived reports. 验证主机、计算块和简化子模块下的顶层控制，复核存档数据。 |
+| [Full replay and implementation / 完整回放与物理实现](../docs/spine_reproduce.md) | [External inputs / 外部材料](../THIRD_PARTY.md) and reconstructed [v0.9 baseline / 基线](../docs/development.md#v09-八簇本地控制与流水) | Separate experiments. Neither a full-model replay nor fresh physical implementation runs in CI. 完整模型和布局布线需另行准备和运行。 |
 
-- [Eight-cluster RTL](../rtl/ick_pipe_array.sv), verification, scheduling studies, implementation scripts, [host model tools](../ick/) and [recorded evidence](../results/pipe_summary.json) from the v0.9 baseline. 包含八簇 RTL、验证、调度研究、物理实现脚本、主机工具与结果摘要。
-- [First operator](README.md), [architecture diagram](../docs/assets/ick-architecture.svg), [English](../README.md) and [Chinese](../README.zh-CN.md) guides, [earlier work](../HISTORY.zh-CN.md) and [file licenses](../REUSE.toml). 新增入门实验、架构图、双语首页与许可清单，保留旧版技术记录。
-- No weights, proprietary process inputs, tool binaries or local physical archives. See [external dependencies](../THIRD_PARTY.md). Model switching is a host demonstration. SRAM stores replaceable tiles. 本包不含模型权重、受限工艺数据、工具二进制和本地物理证据包。模型切换为主机演示，片上 SRAM 驻留可更换的权重块。
-
-## Reproduction · 复核
-
-Run the [setup instructions](README.md) on Ubuntu 24.04. The inventory check needs Python 3.11+. The first two commands do not need NumPy or SciPy.
+Use the [setup guide](README.md) first. Run from the repository root. 请按[入门说明](README.md#中文)安装依赖，在仓库根目录执行。
 
 ```sh
+python3 -S community/film_check.py
 python3 community/check_release.py
-python3 community/smoke.py
-make PYTHON=/usr/bin/python3 check pipe-report
+python3 -S community/smoke.py
+make PYTHON=/usr/bin/python3 check pipe-report spine-report
 ```
 
-The smoke test replays 17,331 cycles. One unit test requires an external mapped netlist and timing library and skips on a clean checkout. The report command checks stored evidence. Independent full-array replay and layout reconstruction need [additional inputs](../docs/development.md#v09-八簇本地控制与流水). References in historical notes to separate physical packages describe local experiments. They are not part of this candidate.
+A clean checkout skips one test that needs an external mapped store and Liberty file. The [source inventory](source-files.txt) includes code, results, the cover and captions. The two MP4s are optional, hosted on a separate branch. No model weights, PDKs, tool binaries, generated netlists or local evidence bundles are included. See [licenses](../LICENSING.md) and [contribution terms](../CONTRIBUTING.md).
 
-请先按[入门指南](README.md#中文)准备依赖。清单检查要求 Python 3.11 及以上。首项仿真重放 17,331 拍。干净检出会跳过一项依赖映射网表和时序库的单元测试。报告检查使用已存档数据。完整阵列重放和物理重建另需外部输入。历史记录中提及的独立物理包仅供本地实验。
+干净检出会跳过一项需要外部存储网表和 Liberty 库的测试。[源码清单](source-files.txt)包含代码、存档结果、封面和字幕。两版影片另存于独立分支。源码不含模型权重、工艺库、工具二进制、生成的网表或本地证据包。另见[许可](../LICENSING.md)和[参与方式](../CONTRIBUTING.md#中文)。
 
-## Unresolved · 尚未解决
+## Engineering decision · 工程结论
 
-Eight-cluster routing overflow and negative slack remain. A later detailed-routing attempt on the isolated engine stopped before completion. No clean final DRC or extracted full-chip timing result is claimed. Low-occupancy distribution energy, local switching and area all require work. [Engineering evidence](../docs/pipe.md) includes regressions. No production readiness, measured energy advantage or freedom to manufacture is implied.
+The [v0.10 split-bus implementation](../rtl/ick_spine_array.sv) matched 8,096 recorded FP32 values, with one extra cycle per unstalled wave. The [original topology](../rtl/ick_pipe_array.sv) remains the physical baseline. The compact variant reduces estimated distribution energy for job 12 but increases it for job 0. [Every run](../docs/spine.md) has routing overflow and negative timing slack. The isolated engine's earlier detailed-route attempt was incomplete. There is no measured system power, signoff or demonstrated GPU cost advantage.
 
-八簇布线仍有溢出和负裕量。后续单投影块详细布线尝试已在完成前停止，未取得最终零违规或整芯片提取后时序结果。低占用率分发开销、局部充电和面积仍待降低。当前无生产签核、实测能效优势或量产权利保证。
+v0.10 的分支隔离版本逐位匹配存档的 8,096 个 FP32 结果，无停顿时每波多一拍。原版仍是物理基线。精简版降低任务 12 的分发能量估算，任务 0 的估算却上升。六组实验都有布线溢出和时序违例。早先单引擎详细布线未完成。尚无整机功耗实测、生产签核或优于 GPU 的成本证据。

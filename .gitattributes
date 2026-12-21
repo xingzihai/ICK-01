@@ -2,3 +2,4 @@
 * text=auto eol=lf
 # Python's original CSV exports use CRLF. Keep those bytes intact.
 results/*.csv -text
+docs/film/cover.jpg binary

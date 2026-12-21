@@ -12,6 +12,9 @@ import tomllib
 
 ROOT = Path(__file__).resolve().parents[1]
 INVENTORY = "community/source-files.txt"
+# Only the reviewed still is binary. Do not exempt other artwork by extension.
+COVER = "docs/film/cover.jpg"
+COVER_SHA256 = "d94ebb7909d7e38c5405beb2786ffd7788b3428e51896d4c554d4129e9ac6de7"
 # Unmodified text files from https://github.com/spdx/license-list-data/tree/v3.27.0/text
 LICENSES = {
     "CERN-OHL-S-2.0": "d6475a84171f0cf7ff52667dea714df268fc65cea42f0bf328b0b70d4cd0ebab",
@@ -21,7 +24,10 @@ LICENSES = {
 REQUIRED = {"REUSE.toml", "LICENSE", "LICENSING.md", "THIRD_PARTY.md", "COMMERCIAL.md",
             "README.md", "README.zh-CN.md", "CLA.md", "CONTRIBUTING.md", "SECURITY.md",
             INVENTORY, "community/check_release.py", "community/smoke.py",
-            "docs/assets/ick-architecture.svg", "rtl/ick_pipe_array.sv", "results/pipe_summary.json"}
+            "docs/assets/ick-architecture.svg", "rtl/ick_pipe_array.sv", "results/pipe_summary.json",
+            "rtl/ick_spine_array.sv", "results/spine.json", "results/spine_grid.json",
+            "CODE_OF_CONDUCT.md", "community/RELEASE.md", "community/film_check.py",
+            COVER, "docs/film/README.md", "docs/film/ICK-01.en.srt", "docs/film/ICK-01.zh.srt"}
 # Deliberately narrow. A match needs review. Never print matched content to a log.
 REVIEW = re.compile(
     r"-----BEGIN (?:[A-Z0-9]+ )*PRIVATE KEY-----|(?:github_pat_|gh[pousr]_)[A-Za-z0-9_]{28,}"
@@ -73,6 +79,26 @@ def matches(name, pattern):
     return name.count("/") == pattern.count("/") and fnmatchcase(name, pattern)
 
 
+def check_links(path, text, included):
+    """Check repository links including local headings and Issue form names."""
+    for link in re.findall(r"\]\(([^\s)]+)\)", text):
+        target, _, fragment = link.partition("#")
+        form = "https://github.com/xingzihai/ICK-01/issues/new?template="
+        if target.startswith(form):
+            require(ROOT / ".github/ISSUE_TEMPLATE" / target[len(form):] in included,
+                    f"missing issue form: {link}")
+        if target.startswith(("https://", "http://", "mailto:")):
+            continue
+        dest = (path.parent / target).resolve() if target else path
+        require(dest in included or any(dest in p.parents and dest.is_relative_to(ROOT)
+                                        for p in included), f"missing link: {path.name} -> {target}")
+        if fragment and dest.suffix == ".md":
+            # The docs use unique ATX headings and simple fragment identifiers.
+            headings = re.findall(r"^#{1,6} +(.+)$", dest.read_text(encoding="utf-8"), re.MULTILINE)
+            anchors = {re.sub(r"[^\w -]", "", h.lower()).strip().replace(" ", "-") for h in headings}
+            require(fragment in anchors, f"missing heading: {path.name} -> {link}")
+
+
 def check(refresh=False):
     paths = source_paths(refresh)
     names = [path.relative_to(ROOT).as_posix() for path in paths]
@@ -92,8 +118,14 @@ def check(refresh=False):
             require(name == f"LICENSES/{path.stem}.txt" and path.stem in LICENSES and
                     sha256(path.read_bytes()).hexdigest() == LICENSES[path.stem], f"license text drift: {name}")
             continue
-        text = listing if refresh and name == INVENTORY else path.read_text(encoding="utf-8")
-        require("\x00" not in text and not REVIEW.search(text), f"review content before packaging: {name}")
+        if name == COVER:
+            require(sha256(path.read_bytes()).hexdigest() == COVER_SHA256,
+                    f"unreviewed cover: {name}")
+        else:
+            text = listing if refresh and name == INVENTORY else path.read_text(encoding="utf-8")
+            require("\x00" not in text and not REVIEW.search(text), f"review content before packaging: {name}")
+            if path.suffix == ".md":
+                check_links(path, text, included)
         if name in {"LICENSE", "REUSE.toml"}:
             continue
         licenses = [rule["SPDX-License-Identifier"] for rule in rules
@@ -102,14 +134,6 @@ def check(refresh=False):
         if path.suffix in {".sv", ".svh", ".tcl", ".sdc"}:
             require(licenses[0] == "CERN-OHL-S-2.0", f"review hardware terms: {name}")
         totals[licenses[0]] += 1
-        if path.suffix == ".md":
-            for link in re.findall(r"\]\(([^\s)]+)\)", text):
-                target = link.partition("#")[0]
-                if not target or target.startswith(("https://", "http://", "mailto:")):
-                    continue
-                dest = (path.parent / target).resolve()
-                require(dest in included or any(dest in p.parents and dest.is_relative_to(ROOT)
-                                                for p in included), f"missing link: {name} -> {target}")
     if refresh:
         (ROOT / INVENTORY).write_text(listing, encoding="utf-8")
     print(f"Checked {len(paths)} files including license texts and notices. Assignments: {dict(totals)}")

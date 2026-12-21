@@ -1,0 +1,30 @@
+name: 第一次贡献 / First contribution
+description: 认领一个小实验或带回观察结果。Choose a task or report an observation.
+title: "[Starter] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先搜索已有任务，欢迎直接在同一议题下补充。只讨论或汇报无需签署 CLA。
+        Search for an existing thread first. No CLA is needed to report a result.
+        [Tasks / 小任务](https://github.com/xingzihai/ICK-01#pick-a-task) · [Private reporting / 私密报告](https://github.com/xingzihai/ICK-01/blob/main/SECURITY.md)
+        只提交可公开内容。Omit personal paths, credentials, models and PDKs.
+  - type: dropdown
+    id: task
+    attributes:
+      label: 选择方向 / Task
+      options:
+        - "Film · 片中数据或字幕复核"
+        - "Setup · 首次安装"
+        - "Scheduler · 三任务调度"
+        - "RTL · 权重写入握手"
+        - "Routing · 拥塞网格"
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: 计划或发现 / Plan or observation
+      description: 准备验证什么？若已尝试，请附提交号、命令、时间码或坐标以及观察值。What will you check? If tried, include the revision, command, timecode or coordinates and observed values.
+    validations:
+      required: true

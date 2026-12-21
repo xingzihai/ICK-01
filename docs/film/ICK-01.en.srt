@@ -1,0 +1,287 @@
+1
+00:00:00,292 --> 00:00:02,458
+Past the window flies a…
+
+2
+00:00:03,542 --> 00:00:05,208
+Let’s save that last word.
+
+3
+00:00:05,208 --> 00:00:06,792
+Imagine a number
+
+4
+00:00:06,792 --> 00:00:08,917
+you’ll use a million times tonight.
+
+5
+00:00:08,917 --> 00:00:12,083
+By morning, that 7 must become a 5.
+
+6
+00:00:12,083 --> 00:00:15,292
+Where would you write it down?
+
+7
+00:00:15,292 --> 00:00:17,417
+I never studied chip design.
+
+8
+00:00:17,417 --> 00:00:20,625
+But I kept asking myself one question.
+
+9
+00:00:20,625 --> 00:00:22,750
+Memory costs money. Inference takes power.
+
+10
+00:00:22,750 --> 00:00:25,417
+Could we move those numbers less often
+
+11
+00:00:25,417 --> 00:00:28,042
+and still switch models at will?
+
+12
+00:00:28,042 --> 00:00:31,250
+I teamed up with AI to find out.
+
+13
+00:00:31,250 --> 00:00:32,833
+Try a tiny calculation.
+
+14
+00:00:32,833 --> 00:00:34,958
+Two times four plus three times seven
+
+15
+00:00:34,958 --> 00:00:37,125
+equals 29.
+
+16
+00:00:37,125 --> 00:00:40,292
+The model learned two weights, 4 and 7.
+
+17
+00:00:40,292 --> 00:00:44,000
+New inputs come in. The 7 stays.
+
+18
+00:00:44,000 --> 00:00:47,208
+GPUs can switch tasks with ease.
+
+19
+00:00:47,208 --> 00:00:49,875
+When you wait for each word of a reply,
+
+20
+00:00:49,875 --> 00:00:52,542
+the processor may be waiting too.
+
+21
+00:00:52,542 --> 00:00:55,208
+It needs weights from memory.
+
+22
+00:00:55,208 --> 00:00:57,833
+Batch several requests together,
+
+23
+00:00:57,833 --> 00:01:00,500
+and one read of that 7 serves them all.
+
+24
+00:01:00,500 --> 00:01:03,167
+What happens inside the chip?
+
+25
+00:01:03,167 --> 00:01:06,083
+Look at the matrix array in Google’s TPU.
+
+26
+00:01:06,083 --> 00:01:08,208
+Hold the 7 in place.
+
+27
+00:01:08,208 --> 00:01:09,833
+Each time the input moves,
+
+28
+00:01:09,833 --> 00:01:12,750
+the next unit can reuse it.
+
+29
+00:01:12,750 --> 00:01:14,875
+If the matrix doesn’t fit,
+
+30
+00:01:14,875 --> 00:01:17,542
+we may need to pad it with zeros.
+
+31
+00:01:17,542 --> 00:01:21,250
+Could the circuit fit our algorithm?
+
+32
+00:01:21,250 --> 00:01:23,125
+On an FPGA,
+
+33
+00:01:23,125 --> 00:01:25,792
+we can reconfigure logic and wiring.
+
+34
+00:01:25,792 --> 00:01:29,250
+How many bits? Where does the result go?
+
+35
+00:01:29,250 --> 00:01:30,833
+You decide.
+
+36
+00:01:30,833 --> 00:01:32,958
+But the switches take up space.
+
+37
+00:01:32,958 --> 00:01:35,625
+What if we hardwired the 7 too?
+
+38
+00:01:35,625 --> 00:01:39,083
+What would that save?
+
+39
+00:01:39,083 --> 00:01:42,000
+Taalas built its first chip
+
+40
+00:01:42,000 --> 00:01:44,667
+with a base model etched into silicon.
+
+41
+00:01:44,667 --> 00:01:47,042
+The weights sit right next to the logic,
+
+42
+00:01:47,042 --> 00:01:49,167
+saving many trips back and forth.
+
+43
+00:01:49,167 --> 00:01:51,583
+Now it’s morning.
+
+44
+00:01:51,583 --> 00:01:53,708
+Remember that 5?
+
+45
+00:01:53,708 --> 00:01:55,833
+Small adaptations are possible.
+
+46
+00:01:55,833 --> 00:01:57,417
+But replacing the entire base model
+
+47
+00:01:57,417 --> 00:01:59,542
+takes more than loading a file.
+
+48
+00:01:59,542 --> 00:02:01,958
+In our ICK-01 prototype,
+
+49
+00:02:01,958 --> 00:02:04,625
+the compute logic stays fixed.
+
+50
+00:02:04,625 --> 00:02:07,000
+We write blocks of weights on chip.
+
+51
+00:02:07,000 --> 00:02:09,417
+Several tokens share one block
+
+52
+00:02:09,417 --> 00:02:12,042
+as another slot loads the next one.
+
+53
+00:02:12,042 --> 00:02:14,458
+Now we can swap the 7 for a 5.
+
+54
+00:02:14,458 --> 00:02:17,625
+Look, something else is still moving.
+
+55
+00:02:17,625 --> 00:02:19,250
+It’s the input.
+
+56
+00:02:19,250 --> 00:02:21,917
+Eight clusters share the same input.
+
+57
+00:02:21,917 --> 00:02:23,500
+If only the left side needs it,
+
+58
+00:02:23,500 --> 00:02:26,167
+must the wires on the right switch too?
+
+59
+00:02:26,167 --> 00:02:29,083
+We split the broadcast into two branches.
+
+60
+00:02:29,083 --> 00:02:31,458
+At light load, estimated delivery energy
+
+61
+00:02:31,458 --> 00:02:33,083
+fell by over half.
+
+62
+00:02:33,083 --> 00:02:35,708
+At full load, it rose slightly.
+
+63
+00:02:35,708 --> 00:02:38,667
+Worse, the wires ran out of room.
+
+64
+00:02:38,667 --> 00:02:40,250
+After five rounds for each design,
+
+65
+00:02:40,250 --> 00:02:42,125
+total global routing overflow
+
+66
+00:02:42,125 --> 00:02:43,958
+was nearly ten times the original.
+
+67
+00:02:43,958 --> 00:02:46,375
+None of the six designs passed.
+
+68
+00:02:46,375 --> 00:02:49,500
+We haven’t taped out yet.
+
+69
+00:02:50,167 --> 00:02:52,750
+Past the window flies a…
+
+70
+00:02:52,750 --> 00:02:54,125
+bird.
+
+71
+00:02:54,125 --> 00:02:56,167
+If this wire were yours to connect,
+
+72
+00:02:56,167 --> 00:02:58,958
+where would you run it?

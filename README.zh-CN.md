@@ -4,6 +4,12 @@
 
 [English](README.md) · [试试调度器](#试试调度器) · [仿真电路](community/README.md#中文) · [认领小任务](#认领小任务) · [许可说明](LICENSING.md)
 
+[![纸与硅 · 一个 7，五种 AI 芯片。点击下载三分钟横屏影片](docs/film/cover.jpg)](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4)
+
+**《纸与硅》 · 3 分钟**　[横屏 MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4) · [竖屏 MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-9x16.mp4) · [字幕与分章讲解](docs/film/README.md) · [复算片尾数据](docs/film/README.md#check-the-ending)
+
+今晚要用一百万次的 7，明早得换成 5。你会把它写在哪儿？跟着纸鸟看完 GPU、TPU、FPGA 和 Taalas HC1，再回来试试 ICK-01 遇到的难题。
+
 来了一个词元，八个计算簇里只有一个需要它。**为什么芯片另一头的导线还在跟着翻转？**
 
 ICK-01 把输入只存一份，再广播给各簇。共享省下了存储空间，但即使大部分簇都闲着，驱动长线仍要消耗能量。于是我们在 [v0.10](docs/spine.md) 把广播总线分成东西两支，让空闲的半边安静下来。新设计逐位复现了全部 **8,096 个 FP32 结果**，布线却难了许多。
@@ -76,7 +82,9 @@ PASS  21 resets and 845 expected fp_error pulses matched.
 | [控制测试台](tests/spine_control_tb.sv) | 追踪一次与命令冲突的权重写入。标出写入在哪一拍被接收，或给出会导致重复接收的短序列。 |
 | [布线热图](results/spine_grid.html) | 比较同一布局的前两组实验（五轮与九轮）。总溢出下降了，找一个纵向溢出反而增加的点，列出坐标和前后计数。每张图的色阶都不同。 |
 
-按[贡献指南](CONTRIBUTING.md#中文)用中文或英文认领任务、报告差异。一个可复现的小反例就很有用。只报告问题或参加讨论无需签署贡献者协议。
+[认领任务](https://github.com/xingzihai/ICK-01/issues/new?template=starter.yml) · [报告复现问题](https://github.com/xingzihai/ICK-01/issues/new?template=reproduction.yml) · [行为准则](CODE_OF_CONDUCT.md)
+
+欢迎用中文或英文参与，详见[贡献指南](CONTRIBUTING.md#中文)。一个可复现的小反例就很有用。只报告问题或参加讨论无需签署贡献者协议。
 
 ## 阵列内部
 
@@ -94,8 +102,8 @@ PASS  21 resets and 845 expected fp_error pulses matched.
 
 [装好依赖](community/README.md#中文)后，执行 `make check` 跑离线回归，执行 `make pipe-report spine-report` 核对[存档结果](results/pipe_summary.json)和热图。报告命令不会重新布局布线。重建 [v0.9](docs/development.md#v09-八簇本地控制与流水) 和 [v0.10](docs/spine_reproduce.md) 物理实验还需另行准备工具、工艺数据和本地物理文件。
 
-[早期热图](results/pipe_congestion.html) · [历版工程记录](HISTORY.zh-CN.md) · [v0.9 候选版本说明](community/RELEASE.md) · [安全问题](SECURITY.md) · [第三方材料](THIRD_PARTY.md)
+[早期热图](results/pipe_congestion.html) · [历版工程记录](HISTORY.zh-CN.md) · [v0.10 源码复核](community/RELEASE.md) · [安全问题](SECURITY.md) · [第三方材料](THIRD_PARTY.md)
 
 ## 如何使用和商用
 
-硬件和指定设计生成器采用 **CERN-OHL-S-2.0**，独立软件采用 **Apache-2.0**，文档和实验记录采用 **CC BY 4.0**。企业合规使用可以免费商用。如果交付要求与硬件开源义务冲突，可就项目有权授予的部分[洽谈付费授权](COMMERCIAL.md)。详见[许可声明](LICENSE)、[逐路径清单](REUSE.toml)和[硬件许可指南](LICENSING.md)。希望合入改动的贡献者请先阅读[贡献者协议](CLA.md)。
+硬件和指定设计生成器采用 **CERN-OHL-S-2.0**，独立软件采用 **Apache-2.0**，文档和实验记录采用 **CC BY 4.0**。影片中的[第三方配乐](docs/film/README.md#credits)另有授权。企业合规使用可以免费商用。如果交付要求与硬件开源义务冲突，可就项目有权授予的部分[洽谈付费授权](COMMERCIAL.md)。详见[许可声明](LICENSE)、[逐路径清单](REUSE.toml)和[硬件许可指南](LICENSING.md)。希望合入改动的贡献者请先阅读[贡献者协议](CLA.md)。
