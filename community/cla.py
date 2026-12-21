@@ -165,15 +165,43 @@ def evaluate(number, pr):
     return True, "All detected contributors confirmed this revision. Review authority separately.", "\n".join(rows)
 
 
+def open_heads():
+    # Fork workflow_run payloads can omit the PR number. Resolve the head
+    # against live PRs, not an artifact supplied by the preceding workflow.
+    raw = subprocess.check_output(
+        ["gh", "api", "--paginate", f"repos/{REPO}/pulls?state=open&base=main&per_page=100",
+         "--jq", ".[] | [.number, .head.sha] | @tsv"], text=True, timeout=60)
+    heads = {}
+    for line in raw.splitlines():
+        number, sha = line.split()
+        if not re.fullmatch("[0-9a-f]{40}", sha):
+            raise ValueError("Invalid head revision")
+        heads.setdefault(sha, []).append(int(number))
+    return heads
+
+
 def main():
+    if os.environ["GITHUB_REPOSITORY"] != REPO:
+        raise ValueError("Unexpected repository")
     raw = os.environ["PR_NUMBER"]
-    if not re.fullmatch("[1-9][0-9]{0,8}", raw) or os.environ["GITHUB_REPOSITORY"] != REPO:
-        raise ValueError("Expected an ICK-01 PR number")
-    number = int(raw)
+    verified = os.environ.get("VERIFY_HEAD", "")
+    heads = open_heads()
+    if verified:
+        if not re.fullmatch("[0-9a-f]{40}", verified) or raw:
+            raise ValueError("Invalid workflow revision")
+        if verified not in heads:
+            return  # Already closed or superseded by a new push.
+        number = heads[verified][0]
+    else:
+        if not re.fullmatch("[1-9][0-9]{0,8}", raw):
+            raise ValueError("Expected an ICK-01 PR number")
+        number = int(raw)
     pr = snapshot(number)
     if pr["state"] != "OPEN" or pr["baseRefName"] != "main":
         return
     head = pr["headRefOid"]
+    if verified and verified != head:
+        return
     if not re.fullmatch("[0-9a-f]{40}", head):
         raise ValueError("Invalid head revision")
 
@@ -184,6 +212,8 @@ def main():
 
     status("pending", "Checking contributor confirmations for this revision.")
     try:
+        if heads.get(head) != [number]:
+            raise Blocked("Expected one open PR to main for this exact revision.")
         ok, message, details = evaluate(number, pr)
         if snapshot(number) != pr:
             raise Blocked("The PR changed. Recheck the latest revision.")

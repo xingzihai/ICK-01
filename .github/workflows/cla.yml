@@ -1,9 +1,9 @@
 name: Contributor confirmations
 
 on:
-  pull_request_target:
-    branches: [main]
-    types: [opened, reopened, synchronize, edited, ready_for_review]
+  workflow_run:
+    workflows: [Verify]
+    types: [requested, completed]
   issue_comment:
     types: [created, edited, deleted]
   workflow_dispatch:
@@ -23,10 +23,11 @@ jobs:
   confirm:
     if: >-
       github.repository == 'xingzihai/ICK-01' &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'pull_request') &&
       (github.event_name != 'issue_comment' || github.event.issue.pull_request) &&
       (github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main')
     concurrency:
-      group: confirmations-${{ github.event.pull_request.number || github.event.issue.number || inputs.number }}
+      group: confirmations-${{ github.event.issue.number || inputs.number || github.event.workflow_run.pull_requests[0].number || github.event.workflow_run.head_sha }}
       cancel-in-progress: false
     runs-on: ubuntu-24.04
     timeout-minutes: 5
@@ -43,5 +44,6 @@ jobs:
       - name: Evaluate the current PR and publish its commit status
         env:
           GH_TOKEN: ${{ github.token }}
-          PR_NUMBER: ${{ github.event.pull_request.number || github.event.issue.number || inputs.number }}
+          PR_NUMBER: ${{ github.event.issue.number || inputs.number }}
+          VERIFY_HEAD: ${{ github.event.workflow_run.head_sha }}
         run: python3 -I community/cla.py
