@@ -30,8 +30,8 @@ class CommunityChecks(unittest.TestCase):
 
     def test_subtitle_cues_are_paired_and_fit_the_edit(self):
         languages = []
-        for lang in ('en', 'zh'):
-            content = (ROOT / f'docs/film/ICK-01.{lang}.srt').read_text(encoding='utf-8')
+        for name in ('ICK-01.en.srt', 'ICK-01.zh.srt', 'ICK-01-EN.srt'):
+            content = (ROOT / 'docs/film' / name).read_text(encoding='utf-8')
             stamps = []
             last = 0
             for i, cue in enumerate(content.strip().split('\n\n'), 1):
@@ -51,14 +51,19 @@ class CommunityChecks(unittest.TestCase):
                 last = end
             self.assertEqual(72, len(stamps))
             languages.append(stamps)
-        self.assertEqual(*languages)
+        original, chinese, english = languages
+        self.assertEqual(original, chinese)
+        self.assertEqual(chinese[:68], english[:68])  # The English closing cards have new timings.
 
-    def test_readmes_point_to_the_same_two_films(self):
+    def test_all_editions_are_linked_and_posters_match_the_language(self):
         base = 'https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-'
         for name in ('README.md', 'README.zh-CN.md', 'docs/film/README.md'):
             text = (ROOT / name).read_text(encoding='utf-8')
-            self.assertIn('cover.jpg)](' + base + '16x9.mp4)', text)
-            self.assertIn('](' + base + '9x16.mp4)', text)
+            for edition in ('', 'EN-'):
+                for shape in ('16x9', '9x16'):
+                    self.assertIn('](' + base + edition + shape + '.mp4)', text)
+            cover, edition = ('cover.jpg', '') if name == 'README.zh-CN.md' else ('cover-en.jpg', 'EN-')
+            self.assertIn(cover + ')](' + base + edition + '16x9.mp4)', text)
 
     def test_scheduler_walkthrough(self):
         runs = json.loads((ROOT / 'results/spine.json').read_text())['summary']['runs']

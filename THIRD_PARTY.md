@@ -55,10 +55,10 @@ upstream notices before distributing any such output, including in an archive.
 
 ## Paper and Silicon · 纸与硅
 
-The [film guide](docs/film/README.md) links to two MP4s on a separate media branch. The source tree includes the original cover and subtitle files under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) to the extent rights are held. Credit ICK-01 contributors, the title, the [project](https://github.com/xingzihai/ICK-01) and the license, and note edits.
+The [film guide](docs/film/README.md) links to four MP4s in English and Chinese on a separate media branch. The source tree includes the original covers and subtitle files under [CC BY 4.0](LICENSES/CC-BY-4.0.txt) to the extent rights are held. Credit ICK-01 contributors, the title, the [project](https://github.com/xingzihai/ICK-01) and the license, and note edits.
 
 The music cut includes *We Never (Remix) / 若如初见*. The maintainer has confirmed permission to distribute the film with the music. Rights in the recording and composition remain with their holders. The [audio source notes](https://github.com/xiaominggpT7890/vibe-bgm-skill/blob/main/MUSIC.md) document provenance, not a grant to reuse the track. No project license covers the music.
 
 The geometry and diagrams are explanatory models created for the project. The footage includes text rendered using [Noto CJK](https://github.com/notofonts/noto-cjk) and [Ubuntu fonts](https://design.ubuntu.com/font). No model weights, font files, third-party footage or PDK files are bundled with the film. Company names identify the architectures discussed. No manufacturer endorsement is implied.
 
-[影片指南](docs/film/README.md)链接到独立媒体分支的两个 MP4。封面和字幕按 CC BY 4.0 提供。发起人已确认取得《We Never (Remix) / 若如初见》随影片公开分发的授权。音乐权利仍归原权利人，不属于项目开源许可范围。音源说明仅记录出处。仓库未提供独立音轨、模型权重、字体文件、厂商影像或工艺库。
+[影片指南](docs/film/README.md)链接到独立媒体分支的中英文四个 MP4。封面和字幕按 CC BY 4.0 提供。发起人已确认取得《We Never (Remix) / 若如初见》随影片公开分发的授权。音乐权利仍归原权利人，不属于项目开源许可范围。音源说明仅记录出处。仓库未提供独立音轨、模型权重、字体文件、厂商影像或工艺库。

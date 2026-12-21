@@ -4,11 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [Try the scheduler](#try-the-scheduler) · [Simulate the RTL](community/README.md) · [Pick a task](#pick-a-task) · [Licensing](LICENSING.md)
 
-[![Paper and Silicon — a paper bird connects a golden 7 to a chip. Download the three-minute film](docs/film/cover.jpg)](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4)
+[![Paper and Silicon — a paper bird connects a golden 7 to a chip. Download the three-minute film](docs/film/cover-en.jpg)](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-16x9.mp4)
 
-**Paper and Silicon · 3 min** · [Landscape MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4) · [Portrait MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-9x16.mp4) · [Chapters and captions](docs/film/README.md) · [Check the numbers](docs/film/README.md#check-the-ending)
+**Paper and Silicon · English · 3 min** · [Landscape MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-16x9.mp4) · [Portrait MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-9x16.mp4) · [Chapters and captions](docs/film/README.md) · [Check the numbers](docs/film/README.md#check-the-ending)
 
-You need the number 7 a million times tonight. Tomorrow it changes to 5. Where would you store it? Follow a paper bird through GPUs, TPUs, FPGAs and Taalas HC1 to the wiring problem we found in ICK-01. Music with on-screen Chinese and selectable English subtitles.
+You need the number 7 a million times tonight. Tomorrow it changes to 5. Where would you store it? Follow a paper bird through GPUs, TPUs, FPGAs and Taalas HC1 to the wiring problem we found in ICK-01. The English edition has English diagrams and captions, with music and no narration. [中文横屏](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4) · [中文竖屏](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-9x16.mp4)
 
 One token arrives. Only one of eight compute clusters needs it. **Why are wires on the other side of the chip still switching?**
 

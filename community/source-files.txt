@@ -99,9 +99,11 @@ docs/edge_pad_rc.md
 docs/edge_padding_energy.md
 docs/edge_rc_energy.md
 docs/fadd.md
+docs/film/ICK-01-EN.srt
 docs/film/ICK-01.en.srt
 docs/film/ICK-01.zh.srt
 docs/film/README.md
+docs/film/cover-en.jpg
 docs/film/cover.jpg
 docs/fmul.md
 docs/isolation_energy.md

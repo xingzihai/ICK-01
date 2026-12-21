@@ -10,6 +10,8 @@
 
 今晚要用一百万次的 7，明早得换成 5。你会把它写在哪儿？跟着纸鸟看完 GPU、TPU、FPGA 和 Taalas HC1，再回来试试 ICK-01 遇到的难题。
 
+英文版重新制作了图示、标题和字幕。[English 16∶9](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-16x9.mp4) · [English 9∶16](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-9x16.mp4)
+
 来了一个词元，八个计算簇里只有一个需要它。**为什么芯片另一头的导线还在跟着翻转？**
 
 ICK-01 把输入只存一份，再广播给各簇。共享省下了存储空间，但即使大部分簇都闲着，驱动长线仍要消耗能量。于是我们在 [v0.10](docs/spine.md) 把广播总线分成东西两支，让空闲的半边安静下来。新设计逐位复现了全部 **8,096 个 FP32 结果**，布线却难了许多。
