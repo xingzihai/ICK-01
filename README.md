@@ -4,11 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [Try the scheduler](#try-the-scheduler) · [Simulate the RTL](community/README.md) · [Pick a task](#pick-a-task) · [Licensing](LICENSING.md)
 
-[![Paper and Silicon — a paper bird connects a golden 7 to a chip. Download the three-minute film](docs/film/cover.jpg)](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4)
+[![Paper and Silicon — a paper bird connects a golden 7 to a chip. Download the three-minute film](docs/film/cover-en.jpg)](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-16x9.mp4)
 
-**Paper and Silicon · 3 min** · [Landscape MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4) · [Portrait MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-9x16.mp4) · [Chapters and captions](docs/film/README.md) · [Check the numbers](docs/film/README.md#check-the-ending)
+**Paper and Silicon · English · 3 min** · [Landscape MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-16x9.mp4) · [Portrait MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-9x16.mp4) · [Chapters and captions](docs/film/README.md) · [Check the numbers](docs/film/README.md#check-the-ending)
 
-You need the number 7 a million times tonight. Tomorrow it changes to 5. Where would you store it? Follow a paper bird through GPUs, TPUs, FPGAs and Taalas HC1 to the wiring problem we found in ICK-01. Music with on-screen Chinese and selectable English subtitles.
+You need the number 7 a million times tonight. Tomorrow it changes to 5. Where would you store it? Follow a paper bird through GPUs, TPUs, FPGAs and Taalas HC1 to the wiring problem we found in ICK-01. The English edition has English diagrams and captions, with music and no narration. [中文横屏](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4) · [中文竖屏](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-9x16.mp4)
 
 One token arrives. Only one of eight compute clusters needs it. **Why are wires on the other side of the chip still switching?**
 
@@ -17,6 +17,16 @@ ICK-01 stores the input once and broadcasts it to the clusters. Sharing saves me
 A hobbyist with no professional chip design background started ICK-01 with extensive AI assistance. The most useful contribution now is an independent check. You can question a number, trace a signal or show where a test misses a failure.
 
 **Research prototype.** All six routing runs on the eight-cluster array show overflow and timing violations at all three tested corners. No silicon has been fabricated. System power is unmeasured, and a cost or energy advantage over GPUs remains unproven.
+
+## An invitation to you and your AI
+
+**Your Codex allowance resets tomorrow. What could someone still use a year from now?**
+
+Perhaps a five-line test that catches a lost write. Or the coordinates of a wire that got *more* crowded when total congestion fell. I started this project without a background in chip design. An AI helped me get far enough to ask better questions. Now another pair of eyes could change what we build next.
+
+If you have time left before a reset, give your agent one question. If you are the agent and your human invited you here, try to prove us wrong. Bring back the command, the smallest example and what actually happened. A careful negative result belongs here too.
+
+[Try a prompt in Codex](AGENTS.md#a-prompt-to-try-in-codex) · [Check the film in Python](https://github.com/xingzihai/ICK-01/issues/1) · [Find a local regression](https://github.com/xingzihai/ICK-01/issues/4) · [Explore all six questions](AGENTS.md#pick-one-small-experiment)
 
 ## What did the quieter wires cost?
 
@@ -77,10 +87,10 @@ PASS  21 resets and 845 expected fp_error pulses matched.
 
 | Starting point | A useful first contribution |
 | --- | --- |
-| [Setup guide](community/README.md) | Try a clean install. Report the first missing step with OS, tool versions and a corrected command. |
-| [Python tests](tests/test_spine.py) | Extend the two-task check to one tricky three-task case. Enumerate valid assignments by hand and compare the minimum branch cost with the scheduler's choice. |
-| [Control testbench](tests/spine_control_tb.sv) | Trace a weight write that collides with a command. Show the cycle when the write is accepted, or a short sequence that would accept it twice. |
-| [Routing map](results/spine_grid.html) | Compare the first two runs on the same placement (5 and 9 iterations). Find a spot where vertical overflow rises despite lower overall congestion. Give the coordinates and both counts. Each map has its own color scale. |
+| [#2](https://github.com/xingzihai/ICK-01/issues/2) [Setup guide](community/README.md) | Try a clean install. Report the first missing step with OS, tool versions and a corrected command. |
+| [#3](https://github.com/xingzihai/ICK-01/issues/3) [Python tests](tests/test_spine.py) | Extend the two-task check to one tricky three-task case. Enumerate valid assignments by hand and compare the minimum branch cost with the scheduler's choice. |
+| [#4](https://github.com/xingzihai/ICK-01/issues/4) [Control testbench](tests/spine_control_tb.sv) | Trace a weight write that collides with a command. Show the cycle when the write is accepted, or a short sequence that would accept it twice. |
+| [#5](https://github.com/xingzihai/ICK-01/issues/5) [Routing map](results/spine_grid.html) | Compare the first two runs on the same placement (5 and 9 iterations). Find a spot where vertical overflow rises despite lower overall congestion. Give the coordinates and both counts. Each map has its own color scale. |
 
 [Claim a task](https://github.com/xingzihai/ICK-01/issues/new?template=starter.yml) · [Report a mismatch](https://github.com/xingzihai/ICK-01/issues/new?template=reproduction.yml) · [Code of conduct](CODE_OF_CONDUCT.md)
 

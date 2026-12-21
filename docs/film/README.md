@@ -1,12 +1,17 @@
 # Paper and Silicon · 纸与硅
 
-[![A folded paper bird connects a gold 7 to a chip · 纸鸟把金色的 7 接入芯片](cover.jpg)](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4)
+[![Paper and Silicon · One weight. Five AI chips.](cover-en.jpg)](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-16x9.mp4)
 
-[16∶9 MP4 · 横屏](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4) · [9∶16 MP4 · 竖屏](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-9x16.mp4) · [English SRT](ICK-01.en.srt) · [中文字幕](ICK-01.zh.srt) · [Checksums / 校验值](https://github.com/xingzihai/ICK-01/raw/film-v2/SHA256SUMS.txt)
+| Edition · 版本 | Landscape · 横屏 | Portrait · 竖屏 | Captions · 字幕 |
+| --- | --- | --- | --- |
+| English | [16∶9 MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-16x9.mp4) | [9∶16 MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-9x16.mp4) | [English SRT](ICK-01-EN.srt) |
+| [中文](cover.jpg) | [16∶9 MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-16x9.mp4) | [9∶16 MP4](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-9x16.mp4) | [中文 SRT](ICK-01.zh.srt) · [English translation](ICK-01.en.srt) |
 
-**A 7 you will use a million times tonight becomes a 5 tomorrow. Where would you keep it?** Follow a paper bird from this small question to an eight-cluster routing problem. The music cut has on-screen Chinese captions, no narration and a selectable English subtitle track. Open the downloaded MP4 in a player that supports subtitles. The separate captions work with either cut.
+[Checksums / 校验值](https://github.com/xingzihai/ICK-01/raw/film-v2/SHA256SUMS.txt) · [Report a caption issue / 反馈字幕问题](https://github.com/xingzihai/ICK-01/issues/new?template=starter.yml)
 
-**今晚用一百万次的 7，明早要改成 5，你会把它写在哪儿？** 纸鸟从一次乘法飞到八簇的布线难题。两版均为三分钟，无旁白，画面含中文字幕，可在播放器里选用英文字幕。若浏览器开始下载，保存后直接播放即可。外置字幕适用于两种画幅。
+**A 7 you will use a million times tonight becomes a 5 tomorrow. Where would you keep it?** Follow a paper bird from this small question to an eight-cluster routing problem. Each three-minute edition has its own on-screen titles, diagrams and captions, with music and no narration. Both include a selectable English track. Choose the SRT from the matching row for either aspect ratio. The English edition has its own ending cues.
+
+**今晚用一百万次的 7，明早要改成 5，你会把它写在哪儿？** 纸鸟从一次乘法飞到八簇的布线难题。中英文均为三分钟，无旁白，图表与字幕按语言分别排版。两个版本的片尾字幕时间略有不同，横竖屏请使用对应语言那一行的字幕。若浏览器开始下载，保存后直接播放即可。
 
 | Time | Try following one number · 跟着一个数字走 |
 |---|---|

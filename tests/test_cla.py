@@ -130,6 +130,18 @@ class Confirmations(TestCase):
             self.assertEqual(cla.open_heads(), {HEAD: [7, 8], OLD: [9]})
             self.assertIn("--paginate", runner.call_args.args[0])
 
+    def test_verify_and_protection_names_stay_in_sync(self):
+        workflows = Path(__file__).resolve().parents[1] / ".github/workflows"
+        verify = (workflows / "verify.yml").read_text()
+        confirm = (workflows / "cla.yml").read_text()
+        self.assertIn("name: Verify\n", verify)
+        self.assertIn("workflows: [Verify]", confirm)
+        self.assertIn("  push:\n    branches: [main]\n  pull_request:", verify)
+        self.assertIn("  offline:\n", verify)
+        self.assertIn("permissions:\n  contents: read", verify)
+        self.assertNotIn(": write", verify)
+        self.assertEqual(cla.CONTEXT, "ICK-01 CLA")
+
     def test_privileged_job_reads_the_default_branch_only(self):
         yml = (Path(__file__).resolve().parents[1] / ".github/workflows/cla.yml").read_text()
         for value in ("ref: refs/heads/main", "statuses: write", "persist-credentials: false",

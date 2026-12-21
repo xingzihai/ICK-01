@@ -1,7 +1,9 @@
 name: Verify
 
 on:
+  # A PR from a project branch needs one offline result, just like a fork.
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
 

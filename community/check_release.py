@@ -12,23 +12,25 @@ import tomllib
 
 ROOT = Path(__file__).resolve().parents[1]
 INVENTORY = "community/source-files.txt"
-# Only the reviewed still is binary. Do not exempt other artwork by extension.
-COVER = "docs/film/cover.jpg"
-COVER_SHA256 = "d94ebb7909d7e38c5405beb2786ffd7788b3428e51896d4c554d4129e9ac6de7"
+# Only reviewed stills are binary. Do not exempt artwork by extension.
+COVERS = {
+    "docs/film/cover.jpg": "d94ebb7909d7e38c5405beb2786ffd7788b3428e51896d4c554d4129e9ac6de7",
+    "docs/film/cover-en.jpg": "cfd4c6d0f2277f9809efd61772622a0a3d76dd2ff5799b2c354f5db78169d7db",
+}
 # Unmodified text files from https://github.com/spdx/license-list-data/tree/v3.27.0/text
 LICENSES = {
     "CERN-OHL-S-2.0": "d6475a84171f0cf7ff52667dea714df268fc65cea42f0bf328b0b70d4cd0ebab",
     "Apache-2.0": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
     "CC-BY-4.0": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
 }
-REQUIRED = {"REUSE.toml", "LICENSE", "LICENSING.md", "THIRD_PARTY.md", "COMMERCIAL.md",
+REQUIRED = {"AGENTS.md", "REUSE.toml", "LICENSE", "LICENSING.md", "THIRD_PARTY.md", "COMMERCIAL.md",
             "README.md", "README.zh-CN.md", "CLA.md", "CONTRIBUTING.md", "SECURITY.md",
             INVENTORY, "community/check_release.py", "community/smoke.py",
             ".github/workflows/cla.yml", "community/cla.py", "tests/test_cla.py",
             "docs/assets/ick-architecture.svg", "rtl/ick_pipe_array.sv", "results/pipe_summary.json",
             "rtl/ick_spine_array.sv", "results/spine.json", "results/spine_grid.json",
             "CODE_OF_CONDUCT.md", "community/RELEASE.md", "community/film_check.py",
-            COVER, "docs/film/README.md", "docs/film/ICK-01.en.srt", "docs/film/ICK-01.zh.srt"}
+            *COVERS, "docs/film/ICK-01-EN.srt", "docs/film/README.md", "docs/film/ICK-01.en.srt", "docs/film/ICK-01.zh.srt"}
 # Deliberately narrow. A match needs review. Never print matched content to a log.
 REVIEW = re.compile(
     r"-----BEGIN (?:[A-Z0-9]+ )*PRIVATE KEY-----|(?:github_pat_|gh[pousr]_)[A-Za-z0-9_]{28,}"
@@ -119,8 +121,8 @@ def check(refresh=False):
             require(name == f"LICENSES/{path.stem}.txt" and path.stem in LICENSES and
                     sha256(path.read_bytes()).hexdigest() == LICENSES[path.stem], f"license text drift: {name}")
             continue
-        if name == COVER:
-            require(sha256(path.read_bytes()).hexdigest() == COVER_SHA256,
+        if name in COVERS:
+            require(sha256(path.read_bytes()).hexdigest() == COVERS[name],
                     f"unreviewed cover: {name}")
         else:
             text = listing if refresh and name == INVENTORY else path.read_text(encoding="utf-8")

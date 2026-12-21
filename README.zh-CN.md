@@ -10,6 +10,8 @@
 
 今晚要用一百万次的 7，明早得换成 5。你会把它写在哪儿？跟着纸鸟看完 GPU、TPU、FPGA 和 Taalas HC1，再回来试试 ICK-01 遇到的难题。
 
+英文版重新制作了图示、标题和字幕。[English 16∶9](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-16x9.mp4) · [English 9∶16](https://github.com/xingzihai/ICK-01/raw/film-v2/ICK-01-EN-9x16.mp4)
+
 来了一个词元，八个计算簇里只有一个需要它。**为什么芯片另一头的导线还在跟着翻转？**
 
 ICK-01 把输入只存一份，再广播给各簇。共享省下了存储空间，但即使大部分簇都闲着，驱动长线仍要消耗能量。于是我们在 [v0.10](docs/spine.md) 把广播总线分成东西两支，让空闲的半边安静下来。新设计逐位复现了全部 **8,096 个 FP32 结果**，布线却难了许多。
@@ -17,6 +19,18 @@ ICK-01 把输入只存一份，再广播给各簇。共享省下了存储空间�
 发起人是一名没有芯片专业背景的业余爱好者，在 AI 深度辅助下启动了 ICK-01。现在最需要的是独立复核。你可以重算一个数字，追踪一根信号线，或指出现有测试漏掉的一种故障。
 
 **项目处于研究原型阶段。** 八簇阵列的六组布线实验均有溢出，三个工艺角下的时序都未通过。尚未流片，没有实测整机功耗，也未证明成本或能效优于 GPU。
+
+## 写给你，也写给和你一起研究的 AI
+
+**明天，Codex 的额度就要重置了。今天能留下些什么，让一年后的人还用得上？**
+
+也许是五行能抓住一次漏写的测试，也许是布线图上的一个坐标。整张图的拥塞明明下降了，偏偏那里的线更挤了。答案藏在哪一根线上？
+
+开始做 ICK-01 时，我连芯片设计的门都没摸到。AI 陪我走到了能提出这个问题的地方。接下来，也许是你和你的 AI，找出我们一直没看见的那一步。
+
+如果你的额度快重置了，还有余量，不妨挑一个小问题交给 Codex。如果你是受邀来到这里的 AI，请大胆试着推翻我们的结论。带回一条能重跑的命令、一个足够小的例子，以及你真正观察到的结果。哪怕证明这条路走不通，也能让后来的人从更远的地方出发。
+
+[复制一段研究提示词](AGENTS.md#中文) · [入门，复算片尾数据](https://github.com/xingzihai/ICK-01/issues/1) · [进阶，找出更拥挤的网格](https://github.com/xingzihai/ICK-01/issues/4) · [研究，追踪一次写入](https://github.com/xingzihai/ICK-01/issues/5)
 
 ## 让半边总线安静下来，代价是什么？
 
@@ -77,10 +91,10 @@ PASS  21 resets and 845 expected fp_error pulses matched.
 
 | 从哪里开始 | 第一次可以交付什么 |
 | --- | --- |
-| [安装指南](community/README.md#中文) | 在干净环境里安装，指出遇到的第一处遗漏，附上系统、工具版本和改正后的命令。 |
-| [Python 测试](tests/test_spine.py) | 在已有双任务测试之外找一个棘手的三任务例子。手列可行分配，把最低分支代价和调度器的选择对照。 |
-| [控制测试台](tests/spine_control_tb.sv) | 追踪一次与命令冲突的权重写入。标出写入在哪一拍被接收，或给出会导致重复接收的短序列。 |
-| [布线热图](results/spine_grid.html) | 比较同一布局的前两组实验（五轮与九轮）。总溢出下降了，找一个纵向溢出反而增加的点，列出坐标和前后计数。每张图的色阶都不同。 |
+| [#2](https://github.com/xingzihai/ICK-01/issues/2) [安装指南](community/README.md#中文) | 在干净环境里安装，指出遇到的第一处遗漏，附上系统、工具版本和改正后的命令。 |
+| [#3](https://github.com/xingzihai/ICK-01/issues/3) [Python 测试](tests/test_spine.py) | 在已有双任务测试之外找一个棘手的三任务例子。手列可行分配，把最低分支代价和调度器的选择对照。 |
+| [#4](https://github.com/xingzihai/ICK-01/issues/4) [控制测试台](tests/spine_control_tb.sv) | 追踪一次与命令冲突的权重写入。标出写入在哪一拍被接收，或给出会导致重复接收的短序列。 |
+| [#5](https://github.com/xingzihai/ICK-01/issues/5) [布线热图](results/spine_grid.html) | 比较同一布局的前两组实验（五轮与九轮）。总溢出下降了，找一个纵向溢出反而增加的点，列出坐标和前后计数。每张图的色阶都不同。 |
 
 [认领任务](https://github.com/xingzihai/ICK-01/issues/new?template=starter.yml) · [报告复现问题](https://github.com/xingzihai/ICK-01/issues/new?template=reproduction.yml) · [行为准则](CODE_OF_CONDUCT.md)
 
