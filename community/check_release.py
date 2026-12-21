@@ -24,6 +24,7 @@ LICENSES = {
 REQUIRED = {"REUSE.toml", "LICENSE", "LICENSING.md", "THIRD_PARTY.md", "COMMERCIAL.md",
             "README.md", "README.zh-CN.md", "CLA.md", "CONTRIBUTING.md", "SECURITY.md",
             INVENTORY, "community/check_release.py", "community/smoke.py",
+            ".github/workflows/cla.yml", "community/cla.py", "tests/test_cla.py",
             "docs/assets/ick-architecture.svg", "rtl/ick_pipe_array.sv", "results/pipe_summary.json",
             "rtl/ick_spine_array.sv", "results/spine.json", "results/spine_grid.json",
             "CODE_OF_CONDUCT.md", "community/RELEASE.md", "community/film_check.py",

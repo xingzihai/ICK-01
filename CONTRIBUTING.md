@@ -17,9 +17,13 @@ Share only details cleared for publication. Redact personal paths, private ident
 1. Work in a branch based on `main`. Open a PR to `main` from your fork or an authorized branch. Start from a specific commit. Keep one hypothesis per change. For RTL, state the handshake and reset behavior, include a regression and distinguish bit accuracy from timing. For physical results, record the baseline, clock, corners, routing stage and what worsened. Label any estimates. Do not present a partial run as signoff.
 2. Preserve notices and add a dated description of changes to covered designs. Check [file licenses](REUSE.toml). Stage source files explicitly. Run `python3 community/check_release.py --refresh` after staging added or removed files and stage the resulting `community/source-files.txt`. Run the [offline checks](#offline-checks) and describe skips. Changes to fingerprinted inputs need corresponding evidence or a clearly labeled new experiment. Do not weaken a hash check to make an old result pass.
 3. Disclose significant AI assistance, external sources and their licenses. Check [third-party boundaries](THIRD_PARTY.md). Keep models, PDKs, keys, raw logs and customer material out of submissions.
-4. For material to merge, read [CLA v1.0](CLA.md). Each author who agrees posts this statement from their own account in the PR conversation, replacing both placeholders.
+4. For material to merge, first read [CLA v1.0](CLA.md). Each author who agrees posts this statement from their own account in the PR conversation, replacing both placeholders.
 
 > I accept the ICK-01 Contributor License Agreement v1.0 for my contributions in PR #NUMBER through commit FULL_SHA. I have authority to grant these rights.
+
+**How to confirm.** Open **ICK-01 CLA → Details** and copy the statement for the PR's current 40-character head SHA. Use a plain, separate comment with no quote marker or other text. Everyone confirms only their own material. Never have an agent accept for you. The check looks for the PR opener and all GitHub-linked commit authors and co-authors. Use an account-linked commit address, such as your GitHub noreply address. A bot or unlinked author needs human attribution review. Do not erase authorship to get a green check.
+
+Every push needs fresh confirmation from all detected contributors, including after a rebase. Edited or deleted comments trigger a recheck. The sole exception is an owner-only maintenance PR opened by the owner from this repository. No exception applies to a fork or a mixed team. Missing an author? Flag them in the PR and ask them to confirm too. Ask a maintainer to rerun the check if GitHub is slow. See [review limits and recovery](community/MAINTAINING.md#confirmation-check).
 
 The extra permission enables paid proprietary sublicensing without an automatic revenue share. It is separate from your rights to use or distribute ICK-01. Reports and discussion need no agreement. If you lack authority, restrict your submission to a description of the problem. For organizational work, arrange verification of the represented entity and authority privately before acceptance. Do not post identity documents.
 
@@ -54,7 +58,11 @@ git diff HEAD -- results
 1. 从 `main` 建立工作分支，在自己的分叉或有权限的分支中修改，向 `main` 提交 PR。一次验证一个假设。写清提交版本、命令、工具版本、预期与实测。硬件改动补上握手、复位和逐位回归。物理实验注明基线、时钟、工艺角、布线阶段和退化项，区分估算与签核。
 2. 保留原声明，给受覆盖的硬件修改标注日期和内容。核对[文件许可](REUSE.toml)，按文件暂存。增删文件后用 Python 3.11 或更高版本执行 `python3 community/check_release.py --refresh`，再暂存 `community/source-files.txt`。按[上方命令](#offline-checks)跑离线检查，说明跳过项。修改带指纹的设计后须更新相应证据或另建实验，不要放宽校验条件。
 3. 说明实质性 AI 辅助、外部来源及许可，遵守[第三方边界](THIRD_PARTY.md)。禁止上传模型、工艺库、密钥、原始日志或客户材料。
-4. 希望合入的每位作者先阅读 [CLA v1.0](CLA.md)。同意后用自己的账号在 PR 评论中逐字引用上方英文声明，替换 PR 编号和完整提交哈希。新增贡献须重新确认。授权包括收费闭源转授权，没有自动收入分成。组织身份和权限另行私下核实。无授权时请只描述问题。
+4. 希望合入的每位作者先阅读 [CLA v1.0](CLA.md)。同意后用自己的账号在 PR 评论中逐字引用上方英文声明，替换 PR 编号和完整提交哈希。每次推送后请所有人重新确认。授权包括收费闭源转授权，没有自动收入分成。组织身份和权限另行私下核实。无授权时请只描述问题。
+
+**如何确认。** 打开 PR 的 **ICK-01 CLA → Details**，复制附有当前 40 位提交号的完整英文声明，用本人账号单独发一条纯文本评论，不加引用符号或其他文字。只确认自己的贡献，不让 AI 代签。检查覆盖 PR 发起人和 GitHub 识别的提交作者、共同作者。提交邮箱须关联本人账号，可用 GitHub 的 noreply 地址。身份未关联或机器人署名时请联系维护者核实，保留真实作者信息。
+
+每次推送（包括变基）须所有人重新确认。编辑或删除评论会触发复查。只有仓库所有者在本仓库分支发起且独自署名的维护 PR 豁免。分叉或多人贡献均须确认。遗漏的作者也需逐人确认。详情见[核验和恢复](community/MAINTAINING.md#confirmation-check)。
 
 [维护者合入前](community/MAINTAINING.md)逐人核查，留存账号、评论链接、PR、提交、协议版本和授权依据，核实第三方材料。CI 通过、勾选框或普通签名均不能替代明确授权。
 

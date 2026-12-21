@@ -6,6 +6,7 @@
 .github/ISSUE_TEMPLATE/reproduction.yml
 .github/ISSUE_TEMPLATE/starter.yml
 .github/PULL_REQUEST_TEMPLATE.md
+.github/workflows/cla.yml
 .github/workflows/verify.yml
 .gitignore
 CITATION.cff
@@ -30,6 +31,7 @@ community/README.md
 community/RELEASE.md
 community/__init__.py
 community/check_release.py
+community/cla.py
 community/film_check.py
 community/smoke.py
 community/source-files.txt
@@ -385,6 +387,7 @@ tests/test_array_buffer.py
 tests/test_array_dispatch.py
 tests/test_array_fixtures.py
 tests/test_array_schedule.py
+tests/test_cla.py
 tests/test_community.py
 tests/test_compact_store.py
 tests/test_decode_schedule.py

@@ -1,0 +1,47 @@
+name: Contributor confirmations
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize, edited, ready_for_review]
+  issue_comment:
+    types: [created, edited, deleted]
+  workflow_dispatch:
+    inputs:
+      number:
+        description: 'Open pull request number to recheck'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+  statuses: write
+
+jobs:
+  confirm:
+    if: >-
+      github.repository == 'xingzihai/ICK-01' &&
+      (github.event_name != 'issue_comment' || github.event.issue.pull_request) &&
+      (github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main')
+    concurrency:
+      group: confirmations-${{ github.event.pull_request.number || github.event.issue.number || inputs.number }}
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      # Privileged metadata job. Never fetch or run the contributor's revision.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/heads/main
+          sparse-checkout: |
+            community/cla.py
+            CLA.md
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Evaluate the current PR and publish its commit status
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number || github.event.issue.number || inputs.number }}
+        run: python3 -I community/cla.py
