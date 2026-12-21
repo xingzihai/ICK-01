@@ -9,6 +9,7 @@
 .github/workflows/cla.yml
 .github/workflows/verify.yml
 .gitignore
+AGENTS.md
 CITATION.cff
 CLA.md
 CODE_OF_CONDUCT.md

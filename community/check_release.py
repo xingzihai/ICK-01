@@ -21,7 +21,7 @@ LICENSES = {
     "Apache-2.0": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
     "CC-BY-4.0": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
 }
-REQUIRED = {"REUSE.toml", "LICENSE", "LICENSING.md", "THIRD_PARTY.md", "COMMERCIAL.md",
+REQUIRED = {"AGENTS.md", "REUSE.toml", "LICENSE", "LICENSING.md", "THIRD_PARTY.md", "COMMERCIAL.md",
             "README.md", "README.zh-CN.md", "CLA.md", "CONTRIBUTING.md", "SECURITY.md",
             INVENTORY, "community/check_release.py", "community/smoke.py",
             ".github/workflows/cla.yml", "community/cla.py", "tests/test_cla.py",
