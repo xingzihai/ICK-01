@@ -85,10 +85,11 @@ class Confirmations(TestCase):
             with patch.object(cla, "snapshot", return_value=incomplete), self.assertRaises(cla.Blocked):
                 list(cla.pages(7, PR, "comments"))
 
-    def run_status(self, folder, snapshot, result):
-        env = dict(PR_NUMBER="7", GITHUB_STEP_SUMMARY=folder + "/summary", GITHUB_RUN_ID="13",
+    def run_status(self, folder, snapshot, result, verified="", matches=None):
+        env = dict(PR_NUMBER="" if verified else "7", VERIFY_HEAD=verified, GITHUB_STEP_SUMMARY=folder + "/summary", GITHUB_RUN_ID="13",
                    GITHUB_REPOSITORY=cla.REPO)
         with patch.dict(os.environ, env), patch.object(cla, "api") as api, \
+                patch.object(cla, "open_heads", return_value={HEAD: matches or [7]}), \
                 patch.object(cla, "snapshot", side_effect=snapshot), patch.object(cla, "evaluate", side_effect=result):
             try:
                 cla.main()
@@ -114,10 +115,25 @@ class Confirmations(TestCase):
             with self.assertRaises(RuntimeError):
                 self.run_status(folder, [PR], [RuntimeError("API error")])
 
+    def test_verify_event_resolves_forks_and_skips_stale_heads(self):
+        with TemporaryDirectory() as folder:
+            self.assertEqual(self.run_status(folder, [PR, PR], [(True, "msg", "")], HEAD),
+                             ["pending", "success"])
+            self.assertEqual(self.run_status(folder, [], [], OLD), [])
+            self.assertEqual(self.run_status(folder, [dict(PR, headRefOid=OLD)], [], HEAD), [])
+            with self.assertRaises(cla.Blocked):
+                self.run_status(folder, [PR], [], HEAD, [7, 8])
+
+    def test_head_map_uses_all_pages_and_does_not_conflate_prs(self):
+        with patch.object(cla.subprocess, "check_output",
+                          return_value=f"7\t{HEAD}\n8\t{HEAD}\n9\t{OLD}\n") as runner:
+            self.assertEqual(cla.open_heads(), {HEAD: [7, 8], OLD: [9]})
+            self.assertIn("--paginate", runner.call_args.args[0])
+
     def test_privileged_job_reads_the_default_branch_only(self):
         yml = (Path(__file__).resolve().parents[1] / ".github/workflows/cla.yml").read_text()
         for value in ("ref: refs/heads/main", "statuses: write", "persist-credentials: false",
                       "python3 -I community/cla.py", "created, edited, deleted"):
             self.assertIn(value, yml)
-        for value in ("head.sha", "head.ref", "comment.body", "contents: write", "pull-requests: write"):
+        for value in ("pull_request_target", "download-artifact", "head.sha", "head.ref", "comment.body", "contents: write", "pull-requests: write"):
             self.assertNotIn(value, yml)
