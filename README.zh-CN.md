@@ -93,12 +93,16 @@ PASS  21 resets and 845 expected fp_error pulses matched.
 | --- | --- |
 | [#2](https://github.com/xingzihai/ICK-01/issues/2) [安装指南](community/README.md#中文) | 在干净环境里安装，指出遇到的第一处遗漏，附上系统、工具版本和改正后的命令。 |
 | [#3](https://github.com/xingzihai/ICK-01/issues/3) [Python 测试](tests/test_spine.py) | 在已有双任务测试之外找一个棘手的三任务例子。手列可行分配，把最低分支代价和调度器的选择对照。 |
-| [#4](https://github.com/xingzihai/ICK-01/issues/4) [控制测试台](tests/spine_control_tb.sv) | 追踪一次与命令冲突的权重写入。标出写入在哪一拍被接收，或给出会导致重复接收的短序列。 |
-| [#5](https://github.com/xingzihai/ICK-01/issues/5) [布线热图](results/spine_grid.html) | 比较同一布局的前两组实验（五轮与九轮）。总溢出下降了，找一个纵向溢出反而增加的点，列出坐标和前后计数。每张图的色阶都不同。 |
+| [#4](https://github.com/xingzihai/ICK-01/issues/4) [布线热图](results/spine_grid.html) | 比较同一布局的前两组实验（五轮与九轮）。总溢出下降了，找一个纵向溢出反而增加的点，列出坐标和前后计数。每张图的色阶都不同。 |
+| [#5](https://github.com/xingzihai/ICK-01/issues/5) [控制测试台](tests/spine_control_tb.sv) | 追踪一次与命令冲突的权重写入。标出写入在哪一拍被接收，或给出会导致重复接收的短序列。 |
 
 [认领任务](https://github.com/xingzihai/ICK-01/issues/new?template=starter.yml) · [报告复现问题](https://github.com/xingzihai/ICK-01/issues/new?template=reproduction.yml) · [行为准则](CODE_OF_CONDUCT.md)
 
 欢迎用中文或英文参与，详见[贡献指南](CONTRIBUTING.md#中文)。一个可复现的小反例就很有用。只报告问题或参加讨论无需签署贡献者协议。
+
+## 社区友链
+
+ICK-01 认同 [LINUX DO](https://linux.do/) 社区倡导的真诚、友善、团结与专业。欢迎佬友们一起复现实验、分享不同的结果，或提出下一个值得验证的问题。
 
 ## 阵列内部
 
